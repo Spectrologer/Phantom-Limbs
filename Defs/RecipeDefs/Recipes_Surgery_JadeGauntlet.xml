@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>PLP_InstallJadeGauntlet</defName>
+    <label>install jade gauntlet</label>
+    <description>Install a jade gauntlet in place of a hand. Needs a Projector. It cannot be removed.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_JadeGauntlet</ThingDef>
+      <HediffDef>PLP_JadeGauntlet</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing jade gauntlet.</jobString>
+    <workerClass>PhantomLimbsProjectors.Recipe_InstallJadeLimb</workerClass>
+    <workAmount>2000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PLP_JadeGauntlet</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PLP_JadeGauntlet</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Hand</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PLP_JadeGauntlet</addsHediff>
+  </RecipeDef>
+
+</Defs>

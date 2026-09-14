@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Jade gauntlet: a prosthetic hand of metal and jade, installed one per hand, Projector-only,
+       never removed. One gives the finger gun; two give the knife and the hand cannon as well,
+       and free ammo under Combat Extended. -->
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>PLP_JadeGauntlet</defName>
+    <label>jade gauntlet</label>
+    <description>A prosthetic hand of metal set with jade. Installed in place of a hand, it is a working hand on anyone. A Projector animates it: one gauntlet lets them shoot a finger gun and manifest a psychic knife; two let them fire the jeno cannon (which blows a gauntlet off; it can be put back, and the other can still be fired) and pinch a distant target between two fingers as well, and their guns never run dry. All of it grows with psylink level, up to level 5. Only a Projector can have one installed, and it never comes out.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>PLP_InstallJadeGauntlet</RecipeDef>
+      <HediffDef>PLP_JadeGauntlet</HediffDef>
+      <AbilityDef>PLP_ManifestFinger</AbilityDef>
+      <AbilityDef>PLP_ManifestKnife</AbilityDef>
+      <AbilityDef>PLP_JenoCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <thingCategories>
+      <li>BodyPartsProsthetic</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+      <color>(120,190,140)</color>
+    </graphicData>
+    <!-- Not made from stuff: a blown-off gauntlet is remade from the hediff, which cannot
+         remember a stuff, and the item keeps its jade tint. -->
+    <costList>
+      <Steel>20</Steel>
+      <Jade>40</Jade>
+    </costList>
+    <tradeTags>
+      <li>Prosthetic</li>
+    </tradeTags>
+    <statBases>
+      <MarketValue>450</MarketValue>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>PLP_BallisticProjection</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>303</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

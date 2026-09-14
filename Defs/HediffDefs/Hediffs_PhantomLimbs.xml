@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Projector implant (installed in the brain; lose the head and you lose the projector) -->
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>PLP_Projector</defName>
+    <label>psy projector</label>
+    <labelNoun>a psy projector</labelNoun>
+    <description>A band of jade around the skull and over the eyes, its needles just through the bone and resting on the brain. It projects a phantom in place of any lost limb or part. The bearer is a Projector, and the projection is only as steady as their psyfocus and psychic sensitivity.\n\nIt never comes off. If it is ever torn loose, the bearer dies with it.</description>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>PLP_Projector</spawnThingOnRemoved>
+    <!-- Survives RestorePart on its body part (a prosthetic installed over the part, dev-tool
+         added parts): the projector only ever leaves by surgery or by losing the head. -->
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+    <!-- And never by surgery: the remove-implant worker skips it (Patches/Core_RemoveImplant_NoPhantoms.xml). -->
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.Unremovable" />
+    </modExtensions>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomProjector">
+        <tickInterval>250</tickInterval>
+        <!-- Major limbs: anyone with the projector -->
+        <projectableParts>
+          <li>Shoulder</li>
+          <li>Arm</li>
+          <li>Leg</li>
+        </projectableParts>
+        <!-- Smaller parts: anyone with the projector. Cheaper to hold than a whole limb. -->
+        <minorParts>
+          <li><part>Hand</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Foot</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Humerus</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Radius</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Femur</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Tibia</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Clavicle</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Eye</part><hediff>PLP_EyeManifestation</hediff></li>
+          <li><part>Ear</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Jaw</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Finger</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Toe</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Nose</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Tongue</part><hediff>PLP_FeatureManifestation</hediff></li>
+        </minorParts>
+        <!-- Overlay: a phantom laid over a prosthetic, adding to its efficiency. overlayParts empty = every projectable and minor part. -->
+        <overlayHediff>PLP_OverlayManifestation</overlayHediff>
+        <!-- Weapon overlay: a phantom over a jade weapon in hand (jade bow, jade knife, jade club). -->
+        <weaponOverlayHediff>PLP_WeaponOverlayManifestation</weaponOverlayHediff>
+        <!-- The needles are through the skull: if the implant ever leaves a living head, the bearer dies. -->
+        <lethalOnRemoval>true</lethalOnRemoval>
+        <regenPerInterval>0.06</regenPerInterval>
+        <neuralHeatPerSeverityHealed>8</neuralHeatPerSeverityHealed>
+        <psyfocusPerSeverityHealed>0.005</psyfocusPerSeverityHealed>
+        <psyfocusPerDamage>0.004</psyfocusPerDamage>
+        <psyfocusPerBleedRate>0.01</psyfocusPerBleedRate>
+        <restingPsyfocusPerDay>0.1</restingPsyfocusPerDay>
+        <downedPsyfocusPerDay>0.3</downedPsyfocusPerDay>
+        <recoveryLatchSeverity>0.25</recoveryLatchSeverity>
+        <recoveryReleaseSeverity>0.75</recoveryReleaseSeverity>
+        <minSeverity>0.0</minSeverity>
+        <maxSeverity>3.0</maxSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- Anchor: present on a phantom-blood pawn while they hold enough psyfocus. -->
+  <!-- preventsDeath is what lets them survive losing a vital organ until it is projected. -->
+
+  <HediffDef>
+    <defName>PLP_Anchor</defName>
+    <label>phantom anchor</label>
+    <labelNoun>a phantom anchor</labelNoun>
+    <description>Psyfocus is holding this body together. If a vital organ is destroyed, a phantom is projected in its place instead of death, as long as psyfocus holds. Never the head.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <preventsDeath>true</preventsDeath>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomAnchor" />
+    </comps>
+  </HediffDef>
+
+  <!-- Base for every manifestation: non-solid and organic so it bleeds, with the phantom pain class. -->
+  <!-- Severity tracks psyfocus and psychic sensitivity: 0 = 0% efficient, 1 = 80%, 1.5 = 110%, 2 = 130%, 3 = 160%. -->
+  <!-- Every part that gets projected carries its own capacity tag, so partEfficiencyOffset scales it. -->
+
+  <HediffDef Name="PhantomManifestationBase" ParentName="AddedBodyPartBase" Abstract="True">
+    <hediffClass>PhantomLimbsProjectors.Hediff_PhantomLimb</hediffClass>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <organicAddedBodypart>true</organicAddedBodypart>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <addedPartProps>
+      <solid>false</solid>
+      <partEfficiency>1.0</partEfficiency>
+      <betterThanNatural>false</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <!-- 0.0 -> 1.0: fading in, 0% up to 80% -->
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>faded</label>
+        <partEfficiencyOffset>-1.0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.25</minSeverity>
+        <label>faint</label>
+        <partEfficiencyOffset>-0.8</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>flickering</label>
+        <partEfficiencyOffset>-0.6</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>unsteady</label>
+        <partEfficiencyOffset>-0.4</partEfficiencyOffset>
+      </li>
+      <!-- 1.0 -> 2.0: 80% (stable) through 110% (vivid, under bionic) to 130% (intense, under archotech) -->
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>stable</label>
+        <partEfficiencyOffset>-0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.125</minSeverity>
+        <label>steady</label>
+        <partEfficiencyOffset>-0.1</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.25</minSeverity>
+        <label>vivid</label>
+        <partEfficiencyOffset>-0.05</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>vivid</label>
+        <partEfficiencyOffset>0.1</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.75</minSeverity>
+        <label>intense</label>
+        <partEfficiencyOffset>0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.0</minSeverity>
+        <label>intense</label>
+        <partEfficiencyOffset>0.3</partEfficiencyOffset>
+      </li>
+      <!-- 2.0 -> 3.0: hypersensitive, 140% up to 160% -->
+      <li>
+        <minSeverity>2.25</minSeverity>
+        <label>searing</label>
+        <partEfficiencyOffset>0.4</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>searing</label>
+        <partEfficiencyOffset>0.5</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.75</minSeverity>
+        <label>overwhelming</label>
+        <partEfficiencyOffset>0.55</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>3.0</minSeverity>
+        <label>overwhelming</label>
+        <partEfficiencyOffset>0.6</partEfficiencyOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Whole limbs: shoulder, arm, leg -->
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_Manifestation</defName>
+    <label>phantom limb</label>
+    <labelNoun>a phantom limb</labelNoun>
+    <description>A limb projected in place of a lost one. It can be hurt like flesh. Its strength follows the bearer's psyfocus and psychic sensitivity.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.13</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <!-- Eyes: demanding to hold for their size -->
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_EyeManifestation</defName>
+    <label>phantom eye</label>
+    <labelNoun>a phantom eye</labelNoun>
+    <description>An eye projected in place of a lost one. It can be hurt like flesh, and costs more focus to hold than its size suggests.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.08</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <!-- Smaller parts: hand, foot, long bones, ear, jaw -->
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_PartManifestation</defName>
+    <label>phantom part</label>
+    <labelNoun>a phantom part</labelNoun>
+    <description>A body part projected in place of a lost one. It can be hurt like flesh. Its strength follows the bearer's psyfocus and psychic sensitivity.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.04</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <!-- Fine features: fingers, toes, nose, tongue -->
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_FeatureManifestation</defName>
+    <label>phantom feature</label>
+    <labelNoun>a phantom feature</labelNoun>
+    <description>A small feature projected in place of a lost one. It can be hurt like flesh and costs little to hold.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.02</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <!-- Vital organs: spine, heart, liver, lungs, kidneys, stomach (phantom blood only) -->
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_OrganManifestation</defName>
+    <label>phantom organ</label>
+    <labelNoun>a phantom organ</labelNoun>
+    <description>A vital organ projected in place of a destroyed one, held together by psyfocus. Only a Phantom can carry one. If it fades, the organ fails.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.15</psyfocusCost>
+        <vital>true</vital>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <!-- Overlay: a phantom laid over a prosthetic (Projectors only). Not an added part: it shares the
+       prosthetic's body part and its partEfficiencyOffset is added on top of the prosthetic's own
+       efficiency. Same severity ladder as every other phantom, but the offsets are all bonus:
+       faded adds nothing, stable +15%, vivid +25%, up to +50% when overwhelming. -->
+
+  <HediffDef>
+    <defName>PLP_OverlayManifestation</defName>
+    <label>phantom overlay</label>
+    <labelNoun>a phantom overlay</labelNoun>
+    <description>A phantom laid over a prosthetic, adding to its efficiency by as much as psyfocus and psychic sensitivity allow. Costs upkeep like any phantom. Projectors only; taking phantom blood ends it for good.</description>
+    <hediffClass>PhantomLimbsProjectors.Hediff_PhantomOverlay</hediffClass>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.10</psyfocusCost>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>faded</label>
+        <partEfficiencyOffset>0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.25</minSeverity>
+        <label>faint</label>
+        <partEfficiencyOffset>0.04</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>flickering</label>
+        <partEfficiencyOffset>0.08</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>unsteady</label>
+        <partEfficiencyOffset>0.12</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>stable</label>
+        <partEfficiencyOffset>0.15</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.125</minSeverity>
+        <label>steady</label>
+        <partEfficiencyOffset>0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.25</minSeverity>
+        <label>vivid</label>
+        <partEfficiencyOffset>0.25</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>vivid</label>
+        <partEfficiencyOffset>0.3</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.75</minSeverity>
+        <label>intense</label>
+        <partEfficiencyOffset>0.35</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.0</minSeverity>
+        <label>intense</label>
+        <partEfficiencyOffset>0.4</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.25</minSeverity>
+        <label>searing</label>
+        <partEfficiencyOffset>0.44</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>searing</label>
+        <partEfficiencyOffset>0.47</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.75</minSeverity>
+        <label>overwhelming</label>
+        <partEfficiencyOffset>0.49</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>3.0</minSeverity>
+        <label>overwhelming</label>
+        <partEfficiencyOffset>0.5</partEfficiencyOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

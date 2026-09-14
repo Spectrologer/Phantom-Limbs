@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- With Ideology loaded, the phantom mask takes the visage mask's look: the stylized-face icon
+       and its three worn variants. Coverage, layer, cost and effect are unchanged. -->
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Ideology</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="PLP_Mask"]/apparel/wornGraphicPath</xpath>
+          <value>
+            <wornGraphicPaths>
+              <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskA</li>
+              <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskB</li>
+              <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskC</li>
+            </wornGraphicPaths>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

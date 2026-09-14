@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Amputate a healthy limb so the psy projector can put a phantom in its place
+       (Recipe_AmputateLimb.cs). Offered only on a pawn with a psy projector, on the limb defs
+       below, and only where vanilla's remove-part isn't already offering the same limb. Work,
+       success chance and medicine as vanilla's remove-part. -->
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>PLP_AmputateLimb</defName>
+    <label>amputate limb</label>
+    <description>Amputate a healthy arm or leg so the psy projector can put a phantom in its place.</description>
+    <workerClass>PhantomLimbsProjectors.Recipe_AmputateLimb</workerClass>
+    <jobString>Amputating limb.</jobString>
+    <workAmount>2000</workAmount>
+    <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+    <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    <recipeUsers>
+      <li>Human</li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">CreepJoiner</li>
+    </recipeUsers>
+    <appliedOnFixedBodyParts>
+      <li>Arm</li>
+      <li>Leg</li>
+    </appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>

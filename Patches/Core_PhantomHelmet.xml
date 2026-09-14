@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- The phantom helmet's redirect lives on the pawn (only the pawn's own comps can move where a
+       hit lands; see PhantomHelmet.cs). Races that inherit from Human get it too. It does nothing
+       unless a phantom helmet is worn. -->
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Human"]/comps</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Human"]/comps</xpath>
+      <value>
+        <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetDivert" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Human"]</xpath>
+      <value>
+        <comps>
+          <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetDivert" />
+        </comps>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

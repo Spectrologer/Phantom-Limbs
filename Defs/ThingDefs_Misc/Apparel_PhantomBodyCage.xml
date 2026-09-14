@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Body cage: a jade-set metal cuirass for a Wraith's now-unguarded organs. Anyone can wear it.
+       Its real gift is psychic: it lets the wearer bank far more neural heat and bleed it off slowly,
+       so a Wraith can throw several Mangles before the heat catches up with them. -->
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>PLP_BodyCage</defName>
+    <label>body cage</label>
+    <description>A jade-set cuirass of metal ribs. It holds far more neural heat and sheds it more slowly. Made for Wraiths, worn by anyone.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+      <AbilityDef>PhantomMangle</AbilityDef>
+    </descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PlateArmor/PlateArmor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>75</costStuffCount>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <WorkToMake>24000</WorkToMake>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Mass>9</Mass>
+      <StuffEffectMultiplierArmor>0.75</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>10</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicEntropyMax>100</PsychicEntropyMax>
+      <PsychicEntropyRecoveryRate>-0.15</PsychicEntropyRecoveryRate>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PlateArmor/PlateArmor</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>PLP_BodyCasings</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <researchPrerequisite>PLP_BodyCasings</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>167</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

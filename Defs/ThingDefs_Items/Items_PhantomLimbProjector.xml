@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Psy Projector: tribal-tech implant, crafted by hand at a crafting spot -->
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>PLP_Projector</defName>
+    <label>psy projector</label>
+    <description>A wide band of carved jade made to sit around the skull and over the eyes. Its inner face is set with needles that only just trepan the bone. Once it is on, it projects a phantom in place of any lost limb or part. \n\nIt cannot be taken off again. Prising it loose kills the wearer.</description>
+    <descriptionHyperlinks><RecipeDef>PLP_InstallProjector</RecipeDef></descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <thingCategories>
+      <li>BodyPartsProsthetic</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Special/PsylinkNeuroformer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+    <costList>
+      <Jade>150</Jade>
+      <Gold>25</Gold>
+    </costList>
+    <tradeTags>
+      <li>Prosthetic</li>
+    </tradeTags>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+    <statBases>
+      <WorkToMake>26000</WorkToMake>
+      <Mass>1.5</Mass>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>PLP_Projection</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>300</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

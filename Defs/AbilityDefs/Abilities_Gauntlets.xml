@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Granted by installed jade gauntlets to a Projector (see Hediffs_JadeGauntlet.xml): one gauntlet
+       gives the finger gun, the knife and the hand cannon; two give the far pinch as well. The
+       manifest abilities put a phantom weapon in hand; the hand cannon is a psycast projectile.
+       Every one of them scales with psylink level and caps at level 5: the manifest abilities pick a
+       weapon tier (level 1, 3, 5), the pinch reads a damage curve, the cannon picks a shot. -->
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_ManifestKnife</defName>
+    <label>manifest knife</label>
+    <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
+    <description>Manifest a psychic knife in hand. It ignores armor, draws blood to call up, costs psyfocus and a little neural heat with every swing, and dissipates when dropped or when its bearer can no longer pay. Whatever was held goes to inventory. It grows with psylink level, up to level 5: a knife at 1, a gladius at 3, a longsword at 5.</description>
+    <level>0</level>
+    <iconPath>UI/Commands/Attack</iconPath>
+    <hostile>false</hostile>
+    <targetRequired>false</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>120</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>5</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityManifestWeapon">
+        <weaponDef>PLP_PsychicKnife</weaponDef>
+        <maxLevel>5</maxLevel>
+        <tiers>
+          <li><minLevel>3</minLevel><def>PLP_PsychicKnifeThree</def></li>
+          <li><minLevel>5</minLevel><def>PLP_PsychicKnifeFive</def></li>
+        </tiers>
+      </li>
+      <!-- Calling it up draws blood: three percent toward bleeding out. -->
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.03</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_ManifestFinger</defName>
+    <label>manifest finger gun</label>
+    <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
+    <description>Manifest a finger gun. Its bolts ignore armor, at half a pistol's reach. Calling it up draws blood, and every shot costs psyfocus, a good deal of neural heat and more blood; it dissipates when dropped or when its bearer can no longer pay. Whatever was held goes to inventory. It grows with psylink level, up to level 5: a poor handgun at 1, a three-round burst at 3, a charge rifle's bolts at 5.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Stun</iconPath>
+    <hostile>false</hostile>
+    <targetRequired>false</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>120</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>5</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityManifestWeapon">
+        <weaponDef>PLP_FingerPistol</weaponDef>
+        <maxLevel>5</maxLevel>
+        <!-- One gun a level: pistol, SMG, shotgun, sniper, minigun. A psylink opens a tier
+             without closing the ones below it; the gizmo's right-click menu picks between them.
+             The Three and Five defNames are the old level 3 and 5 tiers, kept for saves. -->
+        <tiers>
+          <li><minLevel>2</minLevel><def>PLP_FingerSmg</def></li>
+          <li><minLevel>3</minLevel><def>PLP_FingerShotgun</def></li>
+          <li><minLevel>4</minLevel><def>PLP_FingerSniper</def></li>
+          <li><minLevel>5</minLevel><def>PLP_FingerMinigun</def></li>
+        </tiers>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.03</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_JenoCannon</defName>
+    <label>jeno cannon</label>
+    <description>Fire a bolt of manifested force from the palm that bursts where it lands, and blow the gauntlet off with it. The gauntlet lands where the shot does and can be installed again; until it is, the abilities it earned are gone and a phantom hand fills in. Costs a lot of psyfocus and neural heat, and blood. It grows with psylink level, up to level 5: a grenade's worth at 1, well past it at 3, a small bombardment at 5.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/Flashstorm</iconPath>
+    <hostile>true</hostile>
+    <targetRequired>true</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>30</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.15</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <range>23.9</range>
+      <warmupTime>1.2</warmupTime>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawAimPie>true</drawAimPie>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityTieredProjectile">
+        <projectileDef>PLP_Proj_JenoCannon</projectileDef>
+        <maxLevel>5</maxLevel>
+        <!-- The shot takes the gauntlet with it. -->
+        <detachGauntlet>true</detachGauntlet>
+        <tiers>
+          <li><minLevel>3</minLevel><def>PLP_Proj_JenoCannonThree</def></li>
+          <li><minLevel>5</minLevel><def>PLP_Proj_JenoCannonFive</def></li>
+        </tiers>
+      </li>
+      <!-- And blood: fifteen percent toward bleeding out per shot, enough to show as minor blood loss. -->
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.15</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+</Defs>

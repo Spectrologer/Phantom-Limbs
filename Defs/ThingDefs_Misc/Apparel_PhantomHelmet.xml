@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Phantom helmet: the head is a Phantom's one unguarded spot. On a wearer with a psy projector,
+       a hit that would land on the head or torso may be pulled into a limb instead, where a
+       phantom takes it (PhantomHelmet.cs; the redirect is a comp on the human race, added by
+       Patches/Core_PhantomHelmet.xml). The chance follows quality. Otherwise a simple helmet in
+       stats and look; sits on the upper head, so it goes with the phantom mask. Made at a smithy
+       under the body cage research. -->
+
+  <ThingDef ParentName="ArmorHelmetMakeableBase">
+    <defName>PLP_Helmet</defName>
+    <label>phantom helmet</label>
+    <description>A jade-set metal helmet. On a wearer with a psy projector, a blow that would land on the head or torso can be pulled into a limb instead, more often the better it is made.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+      <ThingDef>PLP_BodyCage</ThingDef>
+    </descriptionHyperlinks>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SimpleHelmet/SimpleHelmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <Jade>5</Jade>
+    </costList>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <statBases>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>2</Mass>
+      <StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>PLP_BodyCasings</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>168</displayPriority>
+    </recipeMaker>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SimpleHelmet/SimpleHelmet</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PhantomHelmet</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
+    </comps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">
+        <!-- Chance a head or torso hit goes into a limb: awful 35% up to legendary 95%. -->
+        <divertChanceByQuality>
+          <points>
+            <li>(0, 0.35)</li>
+            <li>(1, 0.45)</li>
+            <li>(2, 0.55)</li>
+            <li>(3, 0.65)</li>
+            <li>(4, 0.75)</li>
+            <li>(5, 0.85)</li>
+            <li>(6, 0.95)</li>
+          </points>
+        </divertChanceByQuality>
+        <divertTo>
+          <li>Shoulder</li>
+          <li>Arm</li>
+          <li>Leg</li>
+        </divertTo>
+        <requiresProjector>true</requiresProjector>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

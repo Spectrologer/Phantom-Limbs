@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Phantom mask: a carved focus worn over the face that steadies the projector's work. -->
+  <!-- Looks like a tribal war mask; Patches/Ideology_PhantomMaskGraphic.xml swaps in the visage mask with Ideology. -->
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>PLP_Mask</defName>
+    <label>phantom mask</label>
+    <description>A hard mask of metal and jade that steadies a psy projector and lowers phantom upkeep. Better quality, greater effect.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+    </descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WarMask/WarMask</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>10</costStuffCount>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <MaxHitPoints>90</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.05</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomMaskExtension">
+        <!-- x = quality (0 awful .. 6 legendary), y = fraction of upkeep removed -->
+        <reductionByQuality>
+          <points>
+            <li>(0, 0.15)</li>
+            <li>(1, 0.25)</li>
+            <li>(2, 0.33)</li>
+            <li>(3, 0.40)</li>
+            <li>(4, 0.47)</li>
+            <li>(5, 0.55)</li>
+            <li>(6, 0.66)</li>
+          </points>
+        </reductionByQuality>
+      </li>
+    </modExtensions>
+    <apparel>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Mouth</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WarMask/WarMask</wornGraphicPath>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <drawData>
+        <dataNorth>
+          <layer>-3</layer>
+        </dataNorth>
+      </drawData>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PhantomMask</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <researchPrerequisite>PLP_Masks</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <displayPriority>166</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

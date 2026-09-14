@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Installed jade gauntlet: a hand prosthesis on the jade-limb framework, one per hand,
+       Projector-only to install, never removed. A plain working hand on anyone; animated by a
+       Projector it follows psyfocus like every phantom (ladder 100% to 115%) at a small upkeep,
+       and hands out abilities by count (JadeGauntletExtension): one gauntlet gives the finger gun, the
+       knife and the hand cannon; two give the far pinch as well, and free ammo under Combat Extended.
+       Not a jade arm for the Tulpa's purposes (countsAsArm false). -->
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PLP_JadeGauntlet</defName>
+    <label>jade gauntlet</label>
+    <labelNoun>a jade gauntlet</labelNoun>
+    <description>A hand of metal set with jade, fitted in place of the flesh one. On anyone it is a working hand. A Projector animates it, and with one gauntlet can shoot a finger gun and manifest a psychic knife; with two, fire the jeno cannon (which blows the gauntlet off; it can be put back) and pinch a distant target between two fingers as well, and never run a gun dry. All of it grows with psylink level, up to level 5. It never comes out.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_JadeGauntlet</ThingDef>
+      <AbilityDef>PLP_ManifestFinger</AbilityDef>
+      <AbilityDef>PLP_ManifestKnife</AbilityDef>
+      <AbilityDef>PLP_JenoCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <hediffClass>PhantomLimbsProjectors.Hediff_JadeLimb</hediffClass>
+    <spawnThingOnRemoved>PLP_JadeGauntlet</spawnThingOnRemoved>
+    <defaultLabelColor>(0.5, 0.85, 0.6)</defaultLabelColor>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.0</partEfficiency>
+      <betterThanNatural>false</betterThanNatural>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.03</psyfocusCost>
+        <unremovable>true</unremovable>
+      </li>
+      <li Class="PhantomLimbsProjectors.JadeGauntletExtension">
+        <abilitiesOne>
+          <li>PLP_ManifestFinger</li>
+          <li>PLP_ManifestKnife</li>
+          <li>PLP_JenoCannon</li>
+        </abilitiesOne>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_JadeLimb">
+        <tickInterval>250</tickInterval>
+        <!-- A plain working hand on anyone who isn't a Projector. -->
+        <inertSeverity>1.0</inertSeverity>
+        <countsAsArm>false</countsAsArm>
+      </li>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>fist</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>9</power>
+            <cooldownTime>2</cooldownTime>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>limp</label>
+        <partEfficiencyOffset>-1.0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.25</minSeverity>
+        <label>faint</label>
+        <partEfficiencyOffset>-0.75</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>flickering</label>
+        <partEfficiencyOffset>-0.5</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>unsteady</label>
+        <partEfficiencyOffset>-0.25</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>stable</label>
+        <partEfficiencyOffset>0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.125</minSeverity>
+        <label>steady</label>
+        <partEfficiencyOffset>0.05</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.25</minSeverity>
+        <label>vivid</label>
+        <partEfficiencyOffset>0.1</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.25</minSeverity>
+        <label>searing</label>
+        <partEfficiencyOffset>0.15</partEfficiencyOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

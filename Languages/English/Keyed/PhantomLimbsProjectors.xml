@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+
+  <PLP_PhantomUpkeep>Psyfocus upkeep</PLP_PhantomUpkeep>
+  <PLP_Efficiency>Efficiency</PLP_Efficiency>
+  <PLP_OverlayBonus>Efficiency bonus</PLP_OverlayBonus>
+  <PLP_OverlayOver>over {0}</PLP_OverlayOver>
+  <PLP_WeaponOverlayPsylink>Psylink level {0}: reads {1} higher on the ladder</PLP_WeaponOverlayPsylink>
+  <PLP_Considered>Neo organ generation</PLP_Considered>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_PhantomsCount>{0} phantoms</PLP_PhantomsCount>
+  <PLP_PhantomCountOne>1 phantom</PLP_PhantomCountOne>
+
+  <PLP_GizmoLabel>Phantom upkeep</PLP_GizmoLabel>
+  <PLP_GizmoNoPhantoms>No phantoms</PLP_GizmoNoPhantoms>
+  <PLP_GizmoRegen>Regen</PLP_GizmoRegen>
+  <PLP_GizmoRegenTip>Regenerate phantom injuries.\n\nWhile on, wounds on phantoms heal on their own, but every point healed costs neural heat and psyfocus. Healing pauses when heat is full or psyfocus is empty. Turn it off to keep focus and heat for psycasts.</PLP_GizmoRegenTip>
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_GizmoRecovering>Recovering — stands at {0}</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\nRecovering: the phantoms faded and are held dark until psyfocus reaches {0}, so this pawn gets up once instead of collapsing repeatedly. Downed pawns regain focus faster than in bed.</PLP_GizmoTipRecovering>
+  <PLP_GizmoDiesBelow>Dies below {0}</PLP_GizmoDiesBelow>
+  <PLP_GizmoTipDiesBelow>\n\nLiving on phantom organs. Below {0} psyfocus they fade and the pawn dies. The red line marks it.</PLP_GizmoTipDiesBelow>
+  <PLP_GizmoTip>Psyfocus holds this pawn's phantoms together.\n\nPsyfocus: {0}\nUpkeep of current phantoms: {1}\nProjection: {2} ({3} efficiency)\nMax: {4}\n\nBelow upkeep, every phantom weakens towards 0%. Above it, they strengthen towards the maximum. Damage and bleeding drain psyfocus; meditation restores it, and resting in bed or lying downed restores a trickle.</PLP_GizmoTip>
+
+
+  <PLP_Helmet_DivertStat>Diverted hits</PLP_Helmet_DivertStat>
+  <PLP_Helmet_DivertStatDesc>Chance that a hit landing on the head or torso of a wearer with a psy projector goes into a limb instead. Follows quality.</PLP_Helmet_DivertStatDesc>
+
+  <!-- Psychic ammo toggle (Combat Extended only). -->
+
+
+
+
+  <PLP_Hollowed>Hollowed: upkeep at {0}</PLP_Hollowed>
+
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}'s {0} dissipates.</PLP_Weapon_Dissipates>
+  <PLP_Weapon_CostTip>Each use: {0} psyfocus, {1} neural heat, {2} blood.</PLP_Weapon_CostTip>
+  <PLP_Ability_BloodCost>Costs {0} blood per cast.</PLP_Ability_BloodCost>
+  <PLP_Blood_Float>-{0} blood</PLP_Blood_Float>
+  <PLP_Manifest_PickCurrent>{0} (current)</PLP_Manifest_PickCurrent>
+  <PLP_Manifest_Tier>Manifests: {0} (psylink level {1} of {2}).</PLP_Manifest_Tier>
+  <PLP_FarPinch_Tip>Hits for {0} (psylink level {1} of {2}).</PLP_FarPinch_Tip>
+  <PLP_HandCannon_Tip>Bursts for {0} over {1} cells (psylink level {2} of {3}).</PLP_HandCannon_Tip>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}'s jade gauntlet flies off with the shot.</PLP_JenoCannon_Detached>
+  <PLP_Manifest_Already>already in hand</PLP_Manifest_Already>
+  <PLP_Manifest_NoHands>no hands to hold it</PLP_Manifest_NoHands>
+
+
+
+  <PLP_AlertFadingLabel>Phantoms fading</PLP_AlertFadingLabel>
+  <PLP_AlertFadingDesc>These colonists no longer hold enough psyfocus to keep their phantoms at full strength. A faded phantom organ is a failed organ.\n\nGet them meditating, tended and resting.</PLP_AlertFadingDesc>
+
+  <PLP_JadeArm_NoProjector>needs a psy projector</PLP_JadeArm_NoProjector>
+  <PLP_JadeArm_Limp>Limp: nobody is animating it.</PLP_JadeArm_Limp>
+
+
+
+
+
+
+</LanguageData>

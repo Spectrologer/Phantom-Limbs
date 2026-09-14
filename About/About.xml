@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Phantom Limbs: Projectors</name>
+  <author>Hauntologist</author>
+  <packageId>Hauntologist.PhantomLimbsProjectors</packageId>
+  <description>Phantom limbs held together by psyfocus.
+
+The psy projector is a brain implant that projects a phantom in place of any lost limb or part. Phantoms work like flesh and fade when psyfocus runs low. Damage drains focus, rest and meditation restore it, and a phantom mask lowers the upkeep. A phantom can also be laid over a prosthetic, adding to what it can do.
+
+Jade gauntlets let a Projector manifest weapons out of nothing: a knife, a finger gun that grows with psylink level, and the jeno cannon.
+
+The projector half of Phantom Limbs, without phantom blood, the anima rites, Wraiths, Liches or the Tulpa. Cannot be run alongside Phantom Limbs.
+
+Requires Royalty and Harmony. Ideology is supported but optional.</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>Ludeon.RimWorld</packageId>
+      <displayName>RimWorld</displayName>
+    </li>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>Royalty</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/1149640</steamWorkshopUrl>
+      <downloadUrl>https://rimworldgame.com/getroyalty</downloadUrl>
+    </li>
+  </modDependencies>
+  <incompatibleWith>
+    <li>Hauntologist.PhantomLimbs</li>
+  </incompatibleWith>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+</ModMetaData>

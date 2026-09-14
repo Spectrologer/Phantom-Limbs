@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The mod's own research tab. Psy projection is the root; everything else hangs off it in
+       three branches, plus the masks:
+
+         psy projection ─┬─ ballistic projection   the jade gauntlet and its guns
+                         ├─ animation              the jade arm and the jaws of life
+                         ├─ body casings           the phantom helmet and the body cage
+                         └─ phantom masks          the phantom mask
+
+       Simple mode keeps the tab, psy projection, ballistic projection, body casings and the
+       masks, and removes animation with the arm and jaws it unlocks
+       (Patches/Settings_SimpleMode.xml). -->
+
+  <ResearchTabDef>
+    <defName>PLP_Research</defName>
+    <label>phantom limbs</label>
+    <generalTitle>Phantom limbs</generalTitle>
+    <generalDescription>Projecting limbs that are not there, and the jade that steadies the projection.</generalDescription>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_Projection</defName>
+    <label>psy projection</label>
+    <description>Shape jade into a focus that projects a phantom limb in place of a lost one. Allows crafting the psy projector at a crafting spot.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>1000</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>0.50</researchViewX>
+    <researchViewY>2.20</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->phantom limbs</li>
+
+        <li>subject_story->lost an arm and learned to feel it again</li>
+        <li>subject_story->carved jade foci for maimed hunters</li>
+        <li>subject_story->studied the ghost-sensations of the maimed</li>
+
+        <li>subject_gerund->projecting phantom limbs</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <!-- Branch: ballistic projection. The gauntlet and the guns it manifests. -->
+
+  <ResearchProjectDef>
+    <defName>PLP_BallisticProjection</defName>
+    <label>ballistic projection</label>
+    <description>A jade hand that a Projector can fire through, throwing manifested force instead of shot. Allows crafting the jade gauntlet.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.80</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->ballistic projection</li>
+
+        <li>subject_story->learned to throw a projection hard enough to kill</li>
+        <li>subject_story->fired a gun that was never there</li>
+
+        <li>subject_gerund->projecting ballistics</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <!-- Branch: body casings. Worn jade and iron: the helmet that moves a hit into a limb, and the
+       cage that banks neural heat. Needs a smith. -->
+
+  <ResearchProjectDef>
+    <defName>PLP_BodyCasings</defName>
+    <label>body casings</label>
+    <description>Jade set in iron and worn: a helmet that moves a blow off the head and into a limb, and a ribbed cuirass that soaks up neural heat and lets it out slowly. Allows crafting the phantom helmet and the body cage.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>3.00</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->body casings</li>
+
+        <li>subject_story->forged a cage of jade and iron to bank a psycaster's heat</li>
+        <li>subject_story->learned to hold neural heat in stone</li>
+
+        <li>subject_gerund->forging body casings</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_Masks</defName>
+    <label>phantom masks</label>
+    <description>A jade-set mask that steadies a psy projector's work and lowers phantom upkeep. Allows crafting the phantom mask. Better quality, greater effect.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>4.10</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->phantom masks</li>
+
+        <li>subject_story->wove masks for hunters who fought on with phantom arms</li>
+        <li>subject_story->found that a hidden face steadies a projection</li>
+
+        <li>subject_gerund->weaving phantom masks</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+</Defs>

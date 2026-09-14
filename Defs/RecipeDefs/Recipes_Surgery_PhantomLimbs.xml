@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Surgical installation of the projector into the brain -->
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>PLP_InstallProjector</defName>
+    <label>install psy projector</label>
+    <description>Install a psy projector in the brain.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+      <HediffDef>PLP_Projector</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing psy projector.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PLP_Projector</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PLP_Projector</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PLP_Projector</addsHediff>
+  </RecipeDef>
+
+</Defs>
