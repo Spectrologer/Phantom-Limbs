@@ -5,7 +5,7 @@
     <defName>PLP_ManifestKnife</defName>
     <label>manifest melee weapon</label>
     <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
-    <description>Project a psychic weapon from your gauntlet. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new weapons with tiered research and psylink levels. You'll learn how to make a light sword eventually.</description>
+    <description>Project a psychic weapon from your gauntlet. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new weapons with tiered research and psylink levels.</description>
     <level>0</level>
     <iconPath>UI/Commands/Attack</iconPath>
     <hostile>false</hostile>
@@ -53,7 +53,7 @@
     <defName>PLP_ManifestFinger</defName>
     <label>manifest ranged weapon</label>
     <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
-    <description>Project tiny jade pebbles from the forefinger of your gauntlet with psychic force. Making a finger gun only feels natural. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new guns with tiered research and psylink levels.</description>
+    <description>Project tiny jade pebbles from the forefinger of your gauntlet with psychic force. Making a finger gun only feels natural. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new shot styles with tiered research and psylink levels.</description>
     <level>0</level>
     <iconPath>UI/Abilities/Stun</iconPath>
     <hostile>false</hostile>

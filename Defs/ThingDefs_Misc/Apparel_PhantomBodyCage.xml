@@ -4,7 +4,7 @@
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>PLP_BodyCage</defName>
     <label>body cage</label>
-    <description>A jade-set cuirass of metal ribs. It holds far more neural heat and sheds it more slowly. Made for Wraiths, worn by anyone.</description>
+    <description>A jade-set cuirass of metal ribs. It holds far more neural heat and sheds it more slowly.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_Projector</ThingDef>
     </descriptionHyperlinks>

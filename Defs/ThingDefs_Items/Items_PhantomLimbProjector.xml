@@ -11,7 +11,7 @@
       <li>BodyPartsProsthetic</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/Special/PsylinkNeuroformer</texPath>
+      <texPath>Things/Item/PhantomLimbs/PsyProjector</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>0.85</drawSize>
     </graphicData>

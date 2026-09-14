@@ -14,6 +14,25 @@
     <modExtensions>
       <li Class="PhantomLimbsProjectors.Unremovable" />
     </modExtensions>
+    <renderNodeProperties>
+      <li>
+        <texPath>Things/Pawn/Humanlike/PsyProjector/PsyProjector</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <drawSize>(0.45, 0.55)</drawSize>
+        <drawData>
+          <defaultData>
+            <layer>57</layer>
+            <offset>(0, 0, -0.05)</offset>
+          </defaultData>
+          <dataEast>
+            <offset>(0, 0, -0.07)</offset>
+          </dataEast>
+          <dataWest>
+            <offset>(0, 0, -0.07)</offset>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
     <comps>
       <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomProjector">
         <tickInterval>250</tickInterval>
@@ -154,7 +173,7 @@
     <defName>PLP_Manifestation</defName>
     <label>phantom limb</label>
     <labelNoun>a phantom limb</labelNoun>
-    <description>A limb projected in place of a lost one. It can be hurt like flesh. Its strength follows the bearer's psyfocus and psychic sensitivity.</description>
+    <description>A limb projected in place of a lost one. It can be hurt like flesh. It's as strong as the bearer's psyfocus and psychic sensitivity.</description>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomPartExtension">
         <psyfocusCost>0.13</psyfocusCost>
@@ -166,7 +185,7 @@
     <defName>PLP_EyeManifestation</defName>
     <label>phantom eye</label>
     <labelNoun>a phantom eye</labelNoun>
-    <description>An eye projected in place of a lost one. It can be hurt like flesh, and costs more focus to hold than its size suggests.</description>
+    <description>An eye projected in place of a lost one. It can be hurt like flesh, and costs more focus to maintain than some limbs.</description>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomPartExtension">
         <psyfocusCost>0.08</psyfocusCost>
@@ -202,7 +221,7 @@
     <defName>PLP_OverlayManifestation</defName>
     <label>phantom overlay</label>
     <labelNoun>a phantom overlay</labelNoun>
-    <description>A phantom laid over a prosthetic, adding to its efficiency by as much as psyfocus and psychic sensitivity allow. Costs upkeep like any phantom. Projectors only; taking phantom blood ends it for good.</description>
+    <description>A phantom laid over a prosthetic, adding to its efficiency by as much as psyfocus and psychic sensitivity allow. Costs upkeep like any phantom.</description>
     <hediffClass>PhantomLimbsProjectors.Hediff_PhantomOverlay</hediffClass>
     <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
     <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>

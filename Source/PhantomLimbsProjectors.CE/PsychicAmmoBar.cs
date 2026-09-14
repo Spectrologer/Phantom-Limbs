@@ -84,7 +84,7 @@ namespace PhantomLimbsProjectors.CE
 
         private static HediffComp_PhantomAmmo SelectedPsychic()
         {
-            if (Find.Selector == null || WorldRendererUtility.WorldSelected)
+            if (Current.ProgramState != ProgramState.Playing || Find.Selector == null || WorldRendererUtility.WorldSelected)
             {
                 return null;
             }
