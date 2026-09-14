@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_BodyCasings.description>Débloque le casque fantôme (détourne les coups à la tête et au torse vers les membres) et la cage corporelle (contient plus d&apos;échauffement neuronal, le dissipe plus lentement).</PLP_BodyCasings.description>
+  <PLP_Projection.description>Débloque le projecteur psy, fabricable sur un lieu d&apos;assemblage.</PLP_Projection.description>
+  <PLP_Masks.description>Débloque le masque fantôme, qui réduit l&apos;entretien des fantômes. Meilleure qualité, effet plus fort.</PLP_Masks.description>
+  <PLP_Projection.label>projection psy</PLP_Projection.label>
+  <PLP_BodyCasings.label>enveloppes corporelles</PLP_BodyCasings.label>
+  <PLP_BallisticProjection.label>projection balistique</PLP_BallisticProjection.label>
+  <PLP_Masks.label>masques fantômes</PLP_Masks.label>
+  <PLP_BallisticProjection.description>Débloque le gantelet de jade, qui permet à un Projecteur de manifester des armes.</PLP_BallisticProjection.description>
+
+</LanguageData>

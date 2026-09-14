@@ -1,24 +1,12 @@
 using System.Collections.Generic;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // ---------------------------------------------------------------------------------------
-    // Picking which tier of a manifested weapon to call up. A psylink opens tiers rather than
-    // replacing them: a level 5 Projector still knows the level 1 and level 3 finger guns, and
-    // the short one is the better tool at times. Right-clicking the gizmo lists everything their
-    // psylink has reached; left-clicking manifests whatever is picked, the top tier until they
-    // pick otherwise. With only one tier open there is nothing to list and the gizmo behaves as
-    // it always did.
-    //
-    // The choice lives on the ability, not the pawn, so each manifest ability keeps its own.
-    // Set as abilityClass on the manifest abilities in Abilities_Gauntlets.xml; it has to derive
-    // from Psycast, since Verb_CastPsycast casts to that type every frame while targeting.
-    // ---------------------------------------------------------------------------------------
     public class Psycast_ManifestWeapon : Psycast
     {
-        // The tier the player picked, or null to follow psylink level.
         public ThingDef chosen;
 
         public Psycast_ManifestWeapon(Pawn pawn) : base(pawn)
@@ -58,6 +46,27 @@ namespace PhantomLimbsProjectors
             manifest = ability;
         }
 
+        private bool HasMenu => (manifest.CompOfType<CompAbilityEffect_ManifestWeapon>()?.AllTiers().Count ?? 0) >= 2;
+
+        protected override GizmoResult GizmoOnGUIInt(Rect butRect, GizmoRenderParms parms)
+        {
+            GizmoResult result = base.GizmoOnGUIInt(butRect, parms);
+            if (!parms.shrunk && HasMenu)
+            {
+                float y = butRect.y + 3f;
+                string topRight = TopRightLabel;
+                if (!topRight.NullOrEmpty())
+                {
+                    GameFont font = Text.Font;
+                    Text.Font = GameFont.Tiny;
+                    y += Text.CalcSize(topRight).y + 1f;
+                    Text.Font = font;
+                }
+                GUI.DrawTexture(new Rect(butRect.xMax - 19f, y, 16f, 16f), TexButton.ReorderDown);
+            }
+            return result;
+        }
+
         public override IEnumerable<FloatMenuOption> RightClickFloatMenuOptions
         {
             get
@@ -67,15 +76,21 @@ namespace PhantomLimbsProjectors
                 {
                     yield break;
                 }
-                List<ThingDef> available = comp.AvailableFor(manifest.pawn);
-                if (available.Count < 2)
+                List<PsylinkTier> tiers = comp.AllTiers();
+                if (tiers.Count < 2)
                 {
                     yield break;
                 }
                 ThingDef current = comp.WeaponFor(manifest.pawn);
-                for (int i = 0; i < available.Count; i++)
+                for (int i = 0; i < tiers.Count; i++)
                 {
-                    ThingDef def = available[i];
+                    ThingDef def = tiers[i].def;
+                    string locked = comp.LockedReason(manifest.pawn, tiers[i]);
+                    if (locked != null)
+                    {
+                        yield return new FloatMenuOption(locked, null, def);
+                        continue;
+                    }
                     string label = def == current
                         ? "PLP_Manifest_PickCurrent".Translate(def.LabelCap).Resolve()
                         : def.LabelCap.Resolve();

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>entretien des fantômes</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>Multiplicateur de la concentration psychique nécessaire pour maintenir les fantômes de ce personnage. Plus bas, c&apos;est mieux.</PLP_UpkeepFactor.description>
+
+</LanguageData>

@@ -4,13 +4,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // For Phantom's sake: vanilla only offers a limb for amputation when it is diseased or holds
-    // a prosthetic. This surgery offers a healthy one (the limb defs the recipe lists in
-    // appliedOnFixedBodyParts) on anyone with a psy projector, so a phantom can take its place.
-    // The rest is vanilla's remove-part: the surgery can fail, a prosthetic further down the limb
-    // drops, and cutting a guest or prisoner is a violation. Left off: Liches, limbs vanilla
-    // already offers (no duplicate bills), limbs under anything that never comes out (a jade
-    // gauntlet on the hand), and vanilla's organ-harvest mood hits.
     public class Recipe_AmputateLimb : Recipe_RemoveBodyPart
     {
         public override IEnumerable<BodyPartRecord> GetPartsToApplyOn(Pawn pawn, RecipeDef recipe)
@@ -40,12 +33,10 @@ namespace PhantomLimbsProjectors
             return "Amputate".Translate();
         }
 
-        // The limb is the pawn's to give; nobody feels an organ was harvested.
         public override void ApplyThoughts(Pawn pawn, Pawn billDoer)
         {
         }
 
-        // Vanilla's remove-part already lists this part.
         private static bool VanillaOffers(Pawn pawn, BodyPartRecord part)
         {
             HediffSet set = pawn.health.hediffSet;
@@ -69,7 +60,6 @@ namespace PhantomLimbsProjectors
             return false;
         }
 
-        // Something on the limb or further down it that no surgery takes out.
         private static bool HoldsUnremovable(Pawn pawn, BodyPartRecord part)
         {
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;

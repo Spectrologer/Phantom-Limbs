@@ -5,10 +5,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors.CE
 {
-    // ---------------------------------------------------------------------------------------
-    // Combat Extended patches. This assembly loads only alongside CE (LoadFolders.xml), so the
-    // main assembly never references CE types.
-    // ---------------------------------------------------------------------------------------
     [StaticConstructorOnStartup]
     public static class HarmonyPatches
     {
@@ -18,15 +14,6 @@ namespace PhantomLimbsProjectors.CE
         }
     }
 
-    // Equipping a magazine weapon with an empty magazine makes CE call TryStartReload, which
-    // reads only the pack: CurMagCount is never consulted, so a gun full of psychic rounds still
-    // counts as out of ammo. It then calls DoOutOfAmmoAction, which stows or drops the gun. The
-    // magazine can't be filled ahead of that — it all happens inside the equip.
-    //
-    // So the action itself is skipped while a wielder's psychic bullets cover the gun. This also
-    // covers the shot path: when the wielder can't pay for the next round the comp empties the
-    // magazine deliberately, and CE would otherwise read that as running dry and swap the weapon
-    // away instead of leaving it silent until they can pay again.
     [HarmonyPatch]
     public static class Patch_CompAmmoUser_DoOutOfAmmoAction
     {
@@ -51,7 +38,37 @@ namespace PhantomLimbsProjectors.CE
         }
     }
 
-    // The ammo bar's tint is set just before the gizmo grid draws (PsychicAmmoBar).
+    [HarmonyPatch]
+    public static class Patch_CompAmmoUser_TryUnload
+    {
+        public static MethodBase TargetMethod()
+        {
+            return AccessTools.Method(typeof(CompAmmoUser), "TryUnload", new[] { typeof(Thing).MakeByRefType(), typeof(bool) });
+        }
+
+        public static bool Prefix(CompAmmoUser __instance, ref Thing droppedAmmo, ref bool __result)
+        {
+            HediffComp_PhantomAmmo comp = HediffComp_PhantomAmmo.For(__instance.Holder);
+            if (comp == null || !comp.VanishOnUnload(__instance))
+            {
+                return true;
+            }
+            droppedAmmo = null;
+            __result = true;
+            return false;
+        }
+    }
+
+    [HarmonyPatch(typeof(CompAmmoUser), nameof(CompAmmoUser.LoadAmmo))]
+    public static class Patch_CompAmmoUser_LoadAmmo
+    {
+        public static bool Prefix(CompAmmoUser __instance)
+        {
+            HediffComp_PhantomAmmo comp = HediffComp_PhantomAmmo.For(__instance.Holder);
+            return comp == null || !comp.BlocksLoad(__instance);
+        }
+    }
+
     [HarmonyPatch(typeof(GizmoGridDrawer), nameof(GizmoGridDrawer.DrawGizmoGrid))]
     public static class Patch_GizmoGridDrawer_DrawGizmoGrid
     {

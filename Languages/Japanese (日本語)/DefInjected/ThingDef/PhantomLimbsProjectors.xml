@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PsychicMonosword.tools.1.label>先端</PLP_PsychicMonosword.tools.1.label>
+  <PLP_FingerSmg.tools.0.label>手</PLP_FingerSmg.tools.0.label>
+  <PLP_PsychicPersonaMonosword.tools.2.label>刃</PLP_PsychicPersonaMonosword.tools.2.label>
+  <PLP_FingerSniper.label>指鉄砲(チャージ)</PLP_FingerSniper.label>
+  <PLP_PsychicPersonaMonosword.description>具現化したペルソナモノソードで,モノソードより高速です.斬撃と刺突攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル9.</PLP_PsychicPersonaMonosword.description>
+  <PLP_Helmet.label>ファントムヘルメット</PLP_Helmet.label>
+  <PLP_PsychicPersonaMonosword.tools.1.label>先端</PLP_PsychicPersonaMonosword.tools.1.label>
+  <PLP_Projector.label>サイプロジェクター</PLP_Projector.label>
+  <PLP_Mask.label>ファントムマスク</PLP_Mask.label>
+  <PLP_Proj_JenoCannonFive.label>ジェノ砲弾</PLP_Proj_JenoCannonFive.label>
+  <PLP_PsychicIkwa.description>具現化したイクワです.刺突攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル1.</PLP_PsychicIkwa.description>
+  <PLP_Proj_JenoCannonThree.label>ジェノ砲弾</PLP_Proj_JenoCannonThree.label>
+  <PLP_PsychicMace.tools.0.label>頭</PLP_PsychicMace.tools.0.label>
+  <PLP_FingerPistol.label>指鉄砲</PLP_FingerPistol.label>
+  <PLP_PsychicGladius.description>具現化したグラディウスです.斬撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル3.</PLP_PsychicGladius.description>
+  <PLP_PsychicPersonaMonosword.tools.0.label>柄</PLP_PsychicPersonaMonosword.tools.0.label>
+  <PLP_PsychicGladius.tools.0.label>刃</PLP_PsychicGladius.tools.0.label>
+  <PLP_FingerShotgun.description>防具を無視する重い散弾を至近距離で1発撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerShotgun.description>
+  <PLP_FingerPistol.description>防具を無視するヒスイの礫を短射程で撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerPistol.description>
+  <PLP_BodyCage.description>ヒスイをはめ込んだ金属製の胸甲です.ニューラルヒートの許容量が大幅に増えますが,放熱は遅くなります.</PLP_BodyCage.description>
+  <PLP_JadeGauntlet.label>ヒスイガントレット</PLP_JadeGauntlet.label>
+  <PLP_FingerSniper.tools.0.label>手</PLP_FingerSniper.tools.0.label>
+  <PLP_Helmet.description>ヒスイをはめ込んだ金属製のヘルメットです.サイプロジェクターを持つ着用者の場合,頭部や胴体への攻撃を四肢へ逸らすことがあります.品質が高いほど頻度が上がります.</PLP_Helmet.description>
+  <PLP_FingerSniper.description>防具を無視する重い弾を,長い照準の後に長射程で1発撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerSniper.description>
+  <PLP_PsychicMonosword.description>具現化したモノソードです.斬撃と刺突攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル7.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.2.label>刃</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicMonosword.tools.0.label>柄</PLP_PsychicMonosword.tools.0.label>
+  <PLP_FingerShotgun.label>指鉄砲(散弾)</PLP_FingerShotgun.label>
+  <PLP_PsychicMonosword.label>サイキックモノソード</PLP_PsychicMonosword.label>
+  <PLP_Bullet_Finger.label>指鉄砲の弾</PLP_Bullet_Finger.label>
+  <PLP_JadeGauntlet.description>ヒスイ製の義手です.誰にでも移植できますが,動かして使えるのはプロジェクターだけです.それ以外の者では力なく垂れ下がります.取り外せません.</PLP_JadeGauntlet.description>
+  <PLP_PsychicGladius.label>サイキックグラディウス</PLP_PsychicGladius.label>
+  <PLP_Bullet_Sniper.label>チャージ指弾</PLP_Bullet_Sniper.label>
+  <PLP_PsychicPersonaMonosword.label>サイキックペルソナモノソード</PLP_PsychicPersonaMonosword.label>
+  <PLP_BodyCage.label>ボディケージ</PLP_BodyCage.label>
+  <PLP_PsychicMace.label>サイキックメイス</PLP_PsychicMace.label>
+  <PLP_FingerSmg.label>指鉄砲(連射)</PLP_FingerSmg.label>
+  <PLP_Mask.description>ファントムの維持コストを下げる,ヒスイと金属製の仮面です.品質が高いほど効果が大きくなります.</PLP_Mask.description>
+  <PLP_Proj_JenoCannon.label>ジェノ砲弾</PLP_Proj_JenoCannon.label>
+  <PLP_FingerMinigun.label>指鉄砲(嵐)</PLP_FingerMinigun.label>
+  <PLP_PsychicMace.description>具現化したメイスです.打撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル2.</PLP_PsychicMace.description>
+  <PLP_PsychicIkwa.label>サイキックイクワ</PLP_PsychicIkwa.label>
+  <PLP_FingerPistol.tools.0.label>手</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerShotgun.tools.0.label>手</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSmg.description>防具を無視する3点バーストを短射程で撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerSmg.description>
+  <PLP_PsychicIkwa.tools.0.label>頭</PLP_PsychicIkwa.tools.0.label>
+  <PLP_FingerMinigun.tools.0.label>手</PLP_FingerMinigun.tools.0.label>
+  <PLP_Projector.description>頭蓋に巻き付けるヒスイの環で,針が骨を貫いています.移植すると,失った四肢や部位の代わりにファントムを投影します.取り外せず,取り外すと装着者は死亡します.</PLP_Projector.description>
+  <PLP_FingerMinigun.description>防具を無視する弱い弾を1回の連射で20発ばらまく指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerMinigun.description>
+  <PLP_Bullet_Spray.label>指鉄砲の火花</PLP_Bullet_Spray.label>
+  <PLP_Bullet_Shot.label>指鉄砲の散弾</PLP_Bullet_Shot.label>
+
+</LanguageData>

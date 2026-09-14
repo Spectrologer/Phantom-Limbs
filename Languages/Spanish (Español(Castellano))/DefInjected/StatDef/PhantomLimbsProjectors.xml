@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>mantenimiento fantasma</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>Multiplicador del psifoco necesario para mantener los fantasmas de esta persona. Cuanto menor, mejor.</PLP_UpkeepFactor.description>
+
+</LanguageData>

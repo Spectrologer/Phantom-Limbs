@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_ManifestFinger.label>遠距離武器を具現化</PLP_ManifestFinger.label>
+  <PLP_ManifestKnife.label>近接武器を具現化</PLP_ManifestKnife.label>
+  <PLP_JenoCannon.label>ジェノ砲</PLP_JenoCannon.label>
+  <PLP_ManifestKnife.description>サイキック近接武器を手に具現化します.一振りごとにサイフォーカスを少し消費し,具現化には血液を消費し,保持中はファントムの維持コストが増加します.サイリンクレベルと研究に応じて武器が追加で解放されます.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.description>ヒスイの礫を撃つ指鉄砲を具現化します.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費し,保持中はファントムの維持コストが増加します.サイリンクレベルと研究に応じて銃が追加で解放されます.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.description>ヒスイガントレットを標的に向けて発射し,着弾時に爆発させます.ガントレットは標的の近くに落ち,再移植できます.大量のサイフォーカス,ニューラルヒート,血液を消費します.サイリンクレベルに応じて強化されます(最大レベル5).</PLP_JenoCannon.description>
+
+</LanguageData>

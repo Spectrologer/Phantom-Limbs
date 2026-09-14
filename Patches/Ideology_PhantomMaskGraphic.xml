@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- With Ideology loaded, the phantom mask takes the visage mask's look: the stylized-face icon
-       and its three worn variants. Coverage, layer, cost and effect are unchanged. -->
-
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Ideology</li>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>ファントム維持コスト</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>このポーンのファントムを維持するのに必要なサイフォーカスの乗数です.低いほど良好です.</PLP_UpkeepFactor.description>
+
+</LanguageData>

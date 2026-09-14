@@ -3,19 +3,8 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // ---------------------------------------------------------------------------------------
-    // Weapon overlay: a Projector holding a jade weapon (the jade bow, or a knife or club made of
-    // jade: the same things a Lich can inhabit) lays a phantom over it. The overlay is a hediff
-    // on the wielder carrying PhantomPartExtension, so the projector scales it with every other
-    // phantom (psyfocus and sensitivity set its severity, it costs upkeep) and its stages carry
-    // the combat stats: harder melee blows, quicker aim, faster shots. On top of the ladder,
-    // every psylink level above the first pushes the stage up a little. It exists only while a
-    // Projector (never a Phantom, Wraith or Lich) has such a weapon in hand.
-    // ---------------------------------------------------------------------------------------
     public class WeaponOverlayExtension : DefModExtension
     {
-        // Severity added per psylink level above 1 when choosing the stage (0.1 = level 6 reads
-        // half a ladder higher than the psyfocus alone would put it).
         public float psylinkLevelSeverity = 0.1f;
     }
 
@@ -87,7 +76,6 @@ namespace PhantomLimbsProjectors
 
     public static class PhantomWeaponOverlay
     {
-        // The weapon in hand a phantom can be laid over.
         public static Thing Weapon(Pawn pawn)
         {
             return pawn.equipment?.Primary;
@@ -99,10 +87,10 @@ namespace PhantomLimbsProjectors
             {
                 return false;
             }
-            return Weapon(pawn) != null;
+            Thing weapon = Weapon(pawn);
+            return weapon != null && weapon.TryGetComp<CompPhantomWeapon>() == null;
         }
 
-        // Lay the overlay when a jade weapon is in a Projector's hand; it removes itself otherwise.
         public static void Update(Pawn pawn, HediffCompProperties_PhantomProjector props)
         {
             if (props?.weaponOverlayHediff == null || !Allowed(pawn, props))

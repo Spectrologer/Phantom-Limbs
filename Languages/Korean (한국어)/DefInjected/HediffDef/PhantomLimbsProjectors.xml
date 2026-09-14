@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_OverlayManifestation.description>보철물 위에 덧씌운 환영으로, 초집중과 정신 감응력에 따라 보철물의 능률을 높입니다. 유지비가 듭니다. 투영자 전용입니다.</PLP_OverlayManifestation.description>
+  <PLP_Manifestation.stages.5.label>견고함</PLP_Manifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.5.label>견고함</PLP_EyeManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.0.label>흐려짐</PLP_FeatureManifestation.stages.0.label>
+  <PLP_Manifestation.stages.11.label>작열</PLP_Manifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.2.label>깜빡임</PLP_EyeManifestation.stages.2.label>
+  <PLP_Manifestation.stages.10.label>작열</PLP_Manifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>압도적</PLP_WeaponOverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.stages.5.label>견고함</PLP_JadeGauntlet.stages.5.label>
+  <PLP_OverlayManifestation.stages.10.label>작열</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.label>환영 덧씌움</PLP_OverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>작열</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.2.label>깜빡임</PLP_PartManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>불안정</PLP_FeatureManifestation.stages.3.label>
+  <PLP_Projector.description>비취옥 뇌 이식물입니다. 잃은 팔다리와 신체 부위(내부 장기 제외)를 대신할 환영을 투영하며, 환영의 강도는 초집중과 정신 감응력에 따릅니다. 이식자는 투영자가 됩니다. 제거할 수 없으며, 뜯어내면 이식자가 사망합니다.</PLP_Projector.description>
+  <PLP_JadeGauntlet.label>비취옥 건틀릿</PLP_JadeGauntlet.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>강렬함</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_PartManifestation.label>환영 부위</PLP_PartManifestation.label>
+  <PLP_Manifestation.stages.13.label>압도적</PLP_Manifestation.stages.13.label>
+  <PLP_JadeGauntlet.labelNoun>비취옥 건틀릿</PLP_JadeGauntlet.labelNoun>
+  <PLP_Manifestation.stages.3.label>불안정</PLP_Manifestation.stages.3.label>
+  <PLP_PartManifestation.stages.13.label>압도적</PLP_PartManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.10.label>작열</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.13.label>압도적</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.stages.4.label>안정</PLP_PartManifestation.stages.4.label>
+  <PLP_Projector.label>정신 투영기</PLP_Projector.label>
+  <PLP_EyeManifestation.label>환영 눈</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>잃은 눈을 대신하는 투영체입니다. 부상을 입을 수 있습니다. 크기에 비해 유지비가 많이 듭니다.</PLP_EyeManifestation.description>
+  <PLP_OverlayManifestation.stages.6.label>선명함</PLP_OverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.description>잃은 신체 부위를 대신하는 투영체입니다. 부상을 입을 수 있습니다. 강도는 초집중과 정신 감응력에 따릅니다.</PLP_PartManifestation.description>
+  <PLP_WeaponOverlayManifestation.label>환영 무기 덧씌움</PLP_WeaponOverlayManifestation.label>
+  <PLP_Manifestation.stages.7.label>선명함</PLP_Manifestation.stages.7.label>
+  <PLP_PartManifestation.stages.9.label>강렬함</PLP_PartManifestation.stages.9.label>
+  <PLP_Manifestation.stages.2.label>깜빡임</PLP_Manifestation.stages.2.label>
+  <PLP_JadeGauntlet.stages.4.label>안정</PLP_JadeGauntlet.stages.4.label>
+  <PLP_OverlayManifestation.stages.9.label>강렬함</PLP_OverlayManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.7.label>선명함</PLP_EyeManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.4.label>안정</PLP_FeatureManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.description>투영자가 손에 든 무기에 덧씌운 환영입니다. 타격이 강해지고 조준과 사격이 빨라지며, 초집중과 정신력 증폭 단계에 따라 효과가 커집니다. 유지비가 듭니다. 무기가 손을 떠나면 사라집니다.</PLP_WeaponOverlayManifestation.description>
+  <PLP_OverlayManifestation.stages.2.label>깜빡임</PLP_OverlayManifestation.stages.2.label>
+  <PLP_FeatureManifestation.label>환영 소부위</PLP_FeatureManifestation.label>
+  <PLP_OverlayManifestation.labelNoun>환영 덧씌움</PLP_OverlayManifestation.labelNoun>
+  <PLP_Manifestation.stages.12.label>압도적</PLP_Manifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>압도적</PLP_FeatureManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.1.label>희미함</PLP_EyeManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.11.label>작열</PLP_FeatureManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.7.label>선명함</PLP_OverlayManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.0.label>흐려짐</PLP_PartManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>희미함</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_Manifestation.stages.6.label>선명함</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.8.label>강렬함</PLP_Manifestation.stages.8.label>
+  <PLP_FeatureManifestation.labelNoun>환영 소부위</PLP_FeatureManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.6.label>선명함</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.8.label>강렬함</PLP_PartManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.7.label>선명함</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.description>잃은 작은 부위(손가락, 발가락, 코, 혀)를 대신하는 투영체입니다. 부상을 입을 수 있습니다. 유지비가 적습니다.</PLP_FeatureManifestation.description>
+  <PLP_PartManifestation.stages.6.label>선명함</PLP_PartManifestation.stages.6.label>
+  <PLP_Manifestation.stages.0.label>흐려짐</PLP_Manifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.5.label>견고함</PLP_FeatureManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>선명함</PLP_EyeManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.3.label>불안정</PLP_PartManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.6.label>선명함</PLP_FeatureManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.3.label>불안정</PLP_OverlayManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>안정</PLP_EyeManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.1.label>희미함</PLP_PartManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.8.label>강렬함</PLP_FeatureManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>압도적</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>안정</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.10.label>작열</PLP_FeatureManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.12.label>압도적</PLP_EyeManifestation.stages.12.label>
+  <PLP_JadeGauntlet.stages.1.label>희미함</PLP_JadeGauntlet.stages.1.label>
+  <PLP_EyeManifestation.labelNoun>환영 눈</PLP_EyeManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.13.label>압도적</PLP_OverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.description>비취옥 의수입니다. 누구나 이식할 수 있지만 투영자만 움직이고 사용할 수 있으며, 그 외의 사람에게는 축 늘어져 있습니다. 제거할 수 없습니다.</PLP_JadeGauntlet.description>
+  <PLP_Manifestation.stages.9.label>강렬함</PLP_Manifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>작열</PLP_PartManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.9.label>강렬함</PLP_EyeManifestation.stages.9.label>
+  <PLP_Manifestation.description>잃은 팔다리를 대신하는 투영체입니다. 부상을 입을 수 있습니다. 강도는 초집중과 정신 감응력에 따릅니다.</PLP_Manifestation.description>
+  <PLP_Projector.labelNoun>정신 투영기</PLP_Projector.labelNoun>
+  <PLP_JadeGauntlet.stages.3.label>불안정</PLP_JadeGauntlet.stages.3.label>
+  <PLP_EyeManifestation.stages.3.label>불안정</PLP_EyeManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>안정</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>견고함</PLP_OverlayManifestation.stages.5.label>
+  <PLP_JadeGauntlet.stages.7.label>작열</PLP_JadeGauntlet.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>불안정</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>안정</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.1.label>희미함</PLP_Manifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.1.label>희미함</PLP_FeatureManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>깜빡임</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.0.label>흐려짐</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.8.label>강렬함</PLP_OverlayManifestation.stages.8.label>
+  <PLP_PartManifestation.labelNoun>환영 부위</PLP_PartManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.9.label>강렬함</PLP_FeatureManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>견고함</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_Manifestation.label>환영 팔다리</PLP_Manifestation.label>
+  <PLP_OverlayManifestation.stages.1.label>희미함</PLP_OverlayManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.11.label>작열</PLP_PartManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>선명함</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.2.label>깜빡임</PLP_FeatureManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.11.label>작열</PLP_EyeManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>압도적</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.0.label>흐려짐</PLP_OverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>강렬함</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_JadeGauntlet.stages.0.label>늘어짐</PLP_JadeGauntlet.stages.0.label>
+  <PLP_EyeManifestation.stages.8.label>강렬함</PLP_EyeManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.12.label>압도적</PLP_PartManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.0.label>흐려짐</PLP_EyeManifestation.stages.0.label>
+  <PLP_JadeGauntlet.stages.2.label>깜빡임</PLP_JadeGauntlet.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>작열</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.12.label>압도적</PLP_FeatureManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.11.label>작열</PLP_OverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.5.label>견고함</PLP_PartManifestation.stages.5.label>
+  <PLP_Manifestation.labelNoun>환영 팔다리</PLP_Manifestation.labelNoun>
+  <PLP_JadeGauntlet.stages.6.label>선명함</PLP_JadeGauntlet.stages.6.label>
+  <PLP_WeaponOverlayManifestation.labelNoun>환영 무기 덧씌움</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_PartManifestation.stages.7.label>선명함</PLP_PartManifestation.stages.7.label>
+
+</LanguageData>

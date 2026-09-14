@@ -4,10 +4,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // Phantoms are invisible. A phantom nose works, but the face still has no nose on it, so the
-    // vanilla "disfigured" opinion should keep applying. Vanilla only counts missing parts and
-    // injuries, and a phantom is neither, so this mirrors ThoughtWorker_Disfigured for phantoms
-    // on beauty-related parts. It stands down whenever vanilla's own thought already applies.
     public class ThoughtWorker_PhantomDisfigured : ThoughtWorker
     {
         protected override ThoughtState CurrentSocialStateInternal(Pawn pawn, Pawn other)

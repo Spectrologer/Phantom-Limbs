@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>Phantomunterhalt</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>Multiplikator auf den Psyfokus, den diese Person zum Halten ihrer Phantome braucht. Niedriger ist besser.</PLP_UpkeepFactor.description>
+
+</LanguageData>

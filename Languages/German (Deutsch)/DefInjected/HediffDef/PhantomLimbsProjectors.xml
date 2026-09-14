@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_OverlayManifestation.description>Phantom über einer Prothese, das ihre Effizienz mit Psyfokus und mentaler Sensibilität steigert. Kostet Unterhalt. Nur für Projektoren.</PLP_OverlayManifestation.description>
+  <PLP_Manifestation.stages.5.label>beständig</PLP_Manifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.5.label>beständig</PLP_EyeManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.0.label>verblasst</PLP_FeatureManifestation.stages.0.label>
+  <PLP_Manifestation.stages.11.label>sengend</PLP_Manifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.2.label>flackernd</PLP_EyeManifestation.stages.2.label>
+  <PLP_Manifestation.stages.10.label>sengend</PLP_Manifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>überwältigend</PLP_WeaponOverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.stages.5.label>beständig</PLP_JadeGauntlet.stages.5.label>
+  <PLP_OverlayManifestation.stages.10.label>sengend</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.label>Phantomüberlagerung</PLP_OverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>sengend</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.2.label>flackernd</PLP_PartManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>unstet</PLP_FeatureManifestation.stages.3.label>
+  <PLP_Projector.description>Hirnimplantat aus Jade. Projiziert Phantome anstelle verlorener Gliedmaßen und Körperteile (nie innere Organe); ihre Stärke richtet sich nach Psyfokus und mentaler Sensibilität. Der Träger ist ein Projektor. Nicht entfernbar; Herausreißen tötet den Träger.</PLP_Projector.description>
+  <PLP_JadeGauntlet.label>Jade-Panzerhandschuh</PLP_JadeGauntlet.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>intensiv</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_PartManifestation.label>Phantomteil</PLP_PartManifestation.label>
+  <PLP_Manifestation.stages.13.label>überwältigend</PLP_Manifestation.stages.13.label>
+  <PLP_JadeGauntlet.labelNoun>ein Jade-Panzerhandschuh</PLP_JadeGauntlet.labelNoun>
+  <PLP_Manifestation.stages.3.label>unstet</PLP_Manifestation.stages.3.label>
+  <PLP_PartManifestation.stages.13.label>überwältigend</PLP_PartManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.10.label>sengend</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.13.label>überwältigend</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.stages.4.label>stabil</PLP_PartManifestation.stages.4.label>
+  <PLP_Projector.label>Psyprojektor</PLP_Projector.label>
+  <PLP_EyeManifestation.label>Phantomauge</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Projizierter Ersatz für ein verlorenes Auge. Kann verletzt werden. Kostet mehr Unterhalt, als seine Größe vermuten lässt.</PLP_EyeManifestation.description>
+  <PLP_OverlayManifestation.stages.6.label>lebhaft</PLP_OverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.description>Projizierter Ersatz für einen verlorenen Körperteil. Kann verletzt werden. Stärke richtet sich nach Psyfokus und mentaler Sensibilität.</PLP_PartManifestation.description>
+  <PLP_WeaponOverlayManifestation.label>Phantom-Waffenüberlagerung</PLP_WeaponOverlayManifestation.label>
+  <PLP_Manifestation.stages.7.label>lebhaft</PLP_Manifestation.stages.7.label>
+  <PLP_PartManifestation.stages.9.label>intensiv</PLP_PartManifestation.stages.9.label>
+  <PLP_Manifestation.stages.2.label>flackernd</PLP_Manifestation.stages.2.label>
+  <PLP_JadeGauntlet.stages.4.label>stabil</PLP_JadeGauntlet.stages.4.label>
+  <PLP_OverlayManifestation.stages.9.label>intensiv</PLP_OverlayManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.7.label>lebhaft</PLP_EyeManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.4.label>stabil</PLP_FeatureManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.description>Phantom über der Waffe in der Hand eines Projektors: härtere Treffer, schnelleres Zielen und schnellere Schüsse, steigend mit Psyfokus und Psylinkstufe. Kostet Unterhalt. Endet, wenn die Waffe die Hand verlässt.</PLP_WeaponOverlayManifestation.description>
+  <PLP_OverlayManifestation.stages.2.label>flackernd</PLP_OverlayManifestation.stages.2.label>
+  <PLP_FeatureManifestation.label>Phantom-Kleinteil</PLP_FeatureManifestation.label>
+  <PLP_OverlayManifestation.labelNoun>eine Phantomüberlagerung</PLP_OverlayManifestation.labelNoun>
+  <PLP_Manifestation.stages.12.label>überwältigend</PLP_Manifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>überwältigend</PLP_FeatureManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.1.label>schwach</PLP_EyeManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.11.label>sengend</PLP_FeatureManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.7.label>lebhaft</PLP_OverlayManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.0.label>verblasst</PLP_PartManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>schwach</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_Manifestation.stages.6.label>lebhaft</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.8.label>intensiv</PLP_Manifestation.stages.8.label>
+  <PLP_FeatureManifestation.labelNoun>ein Phantom-Kleinteil</PLP_FeatureManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.6.label>lebhaft</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.8.label>intensiv</PLP_PartManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.7.label>lebhaft</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.description>Projizierter Ersatz für einen verlorenen kleinen Körperteil (Finger, Zeh, Nase, Zunge). Kann verletzt werden. Geringer Unterhalt.</PLP_FeatureManifestation.description>
+  <PLP_PartManifestation.stages.6.label>lebhaft</PLP_PartManifestation.stages.6.label>
+  <PLP_Manifestation.stages.0.label>verblasst</PLP_Manifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.5.label>beständig</PLP_FeatureManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>lebhaft</PLP_EyeManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.3.label>unstet</PLP_PartManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.6.label>lebhaft</PLP_FeatureManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.3.label>unstet</PLP_OverlayManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>stabil</PLP_EyeManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.1.label>schwach</PLP_PartManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.8.label>intensiv</PLP_FeatureManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>überwältigend</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>stabil</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.10.label>sengend</PLP_FeatureManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.12.label>überwältigend</PLP_EyeManifestation.stages.12.label>
+  <PLP_JadeGauntlet.stages.1.label>schwach</PLP_JadeGauntlet.stages.1.label>
+  <PLP_EyeManifestation.labelNoun>ein Phantomauge</PLP_EyeManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.13.label>überwältigend</PLP_OverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.description>Handprothese aus Jade. Jeder kann sie implantiert bekommen, aber nur ein Projektor kann sie beleben und benutzen; bei allen anderen hängt sie schlaff herab. Nicht entfernbar.</PLP_JadeGauntlet.description>
+  <PLP_Manifestation.stages.9.label>intensiv</PLP_Manifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>sengend</PLP_PartManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.9.label>intensiv</PLP_EyeManifestation.stages.9.label>
+  <PLP_Manifestation.description>Projizierter Ersatz für eine verlorene Gliedmaße. Kann verletzt werden. Stärke richtet sich nach Psyfokus und mentaler Sensibilität.</PLP_Manifestation.description>
+  <PLP_Projector.labelNoun>ein Psyprojektor</PLP_Projector.labelNoun>
+  <PLP_JadeGauntlet.stages.3.label>unstet</PLP_JadeGauntlet.stages.3.label>
+  <PLP_EyeManifestation.stages.3.label>unstet</PLP_EyeManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>stabil</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>beständig</PLP_OverlayManifestation.stages.5.label>
+  <PLP_JadeGauntlet.stages.7.label>sengend</PLP_JadeGauntlet.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>unstet</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>stabil</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.1.label>schwach</PLP_Manifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.1.label>schwach</PLP_FeatureManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>flackernd</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.0.label>verblasst</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.8.label>intensiv</PLP_OverlayManifestation.stages.8.label>
+  <PLP_PartManifestation.labelNoun>ein Phantomteil</PLP_PartManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.9.label>intensiv</PLP_FeatureManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>beständig</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_Manifestation.label>Phantomglied</PLP_Manifestation.label>
+  <PLP_OverlayManifestation.stages.1.label>schwach</PLP_OverlayManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.11.label>sengend</PLP_PartManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>lebhaft</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.2.label>flackernd</PLP_FeatureManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.11.label>sengend</PLP_EyeManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>überwältigend</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.0.label>verblasst</PLP_OverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>intensiv</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_JadeGauntlet.stages.0.label>schlaff</PLP_JadeGauntlet.stages.0.label>
+  <PLP_EyeManifestation.stages.8.label>intensiv</PLP_EyeManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.12.label>überwältigend</PLP_PartManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.0.label>verblasst</PLP_EyeManifestation.stages.0.label>
+  <PLP_JadeGauntlet.stages.2.label>flackernd</PLP_JadeGauntlet.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>sengend</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.12.label>überwältigend</PLP_FeatureManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.11.label>sengend</PLP_OverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.5.label>beständig</PLP_PartManifestation.stages.5.label>
+  <PLP_Manifestation.labelNoun>ein Phantomglied</PLP_Manifestation.labelNoun>
+  <PLP_JadeGauntlet.stages.6.label>lebhaft</PLP_JadeGauntlet.stages.6.label>
+  <PLP_WeaponOverlayManifestation.labelNoun>eine Phantom-Waffenüberlagerung</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_PartManifestation.stages.7.label>lebhaft</PLP_PartManifestation.stages.7.label>
+
+</LanguageData>

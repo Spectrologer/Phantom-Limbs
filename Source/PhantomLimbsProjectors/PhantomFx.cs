@@ -4,7 +4,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // A little wisp of blue-purple smoke where a phantom appears or fades.
     public static class PhantomFx
     {
         private static readonly Color WispBlue = new Color(0.45f, 0.4f, 0.95f, 0.8f);

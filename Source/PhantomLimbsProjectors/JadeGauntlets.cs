@@ -1,46 +1,28 @@
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using Verse;
 using Verse.Sound;
 
 namespace PhantomLimbsProjectors
 {
-    // ---------------------------------------------------------------------------------------
-    // Jade gauntlets: hand prostheses on the jade-limb framework (Hediffs_JadeGauntlet.xml), one
-    // per hand, Projector-only to install and never removed. Animated by a Projector, they hand
-    // out abilities by count: one gauntlet gives the finger gun, the psychic knife and the jeno
-    // cannon; two give the far pinch as well, and
-    // (under Combat Extended) free ammo for any gun. The manifested
-    // weapons are real ThingDefs (so vanilla and Combat Extended both treat them as weapons) that
-    // only exist in a hand: they self-destroy when dropped, and every use costs psyfocus and
-    // neural heat through the weapon's own comp, which the verb system notifies after each shot
-    // or swing. When the wielder can't pay for the next use, the weapon dissipates.
-    //
-    // A jade arm replaces the whole arm, hand included, so a gauntlet can never sit under one.
-    // ---------------------------------------------------------------------------------------
-
-    // On the gauntlet hediff def: what one gauntlet grants, and what two grant on top.
     public class JadeGauntletExtension : DefModExtension
     {
         public List<AbilityDef> abilitiesOne = new List<AbilityDef>();
         public List<AbilityDef> abilitiesTwo = new List<AbilityDef>();
-        // Earned at two gauntlets, kept while one remains (the jeno cannon: fire one off, then the
-        // other). Gone at none, and not back until both are.
         public List<AbilityDef> abilitiesTwoKept = new List<AbilityDef>();
 
-        // Retired: never granted, and taken off anyone still holding it from an older save.
         public List<AbilityDef> abilitiesShelved = new List<AbilityDef>();
     }
 
-    // On the manifested weapon defs.
     public class CompProperties_PhantomWeapon : CompProperties
     {
-        // Charged on every shot or swing.
         public float psyfocusPerUse = 0.01f;
         public float heatPerUse = 0f;
 
-        // Blood loss severity per use (0.01 = one percent of the way to bleeding out).
         public float bloodLossPerUse = 0f;
+
+        public float upkeep = 0.3f;
 
         public CompProperties_PhantomWeapon()
         {
@@ -52,7 +34,6 @@ namespace PhantomLimbsProjectors
     {
         public CompProperties_PhantomWeapon Props => (CompProperties_PhantomWeapon)props;
 
-        // Whether this pawn can pay for one more use.
         public bool CanAfford(Pawn pawn)
         {
             if (pawn?.psychicEntropy == null)
@@ -66,7 +47,6 @@ namespace PhantomLimbsProjectors
             return Props.heatPerUse <= 0f || !pawn.psychicEntropy.WouldOverflowEntropy(Props.heatPerUse);
         }
 
-        // Called by the verb after every shot or melee swing made with this weapon.
         public override void Notify_UsedWeapon(Pawn pawn)
         {
             base.Notify_UsedWeapon(pawn);
@@ -95,13 +75,11 @@ namespace PhantomLimbsProjectors
             if (pawn != null && pawn.Spawned)
             {
                 PhantomFx.Puff(pawn);
-                Messages.Message("PLP_Weapon_Dissipates".Translate(pawn.Named("PAWN"), parent.LabelShort), pawn, MessageTypeDefOf.NeutralEvent, historical: false);
+                Messages.Message("PLP_Weapon_Dissipates".Translate(parent.LabelShort, pawn.Named("PAWN")), pawn, MessageTypeDefOf.NeutralEvent, historical: false);
             }
             parent.Destroy();
         }
 
-        // Phantom weapons that ended up in a pack anyway (saves from before the pocketing patch,
-        // or a mod that moves things between containers directly) dissipate on the next check.
         public static void DissipatePocketed(Pawn pawn)
         {
             ThingOwner pack = pawn.inventory?.innerContainer;
@@ -115,16 +93,24 @@ namespace PhantomLimbsProjectors
             }
         }
 
+        public float Upkeep => Props.upkeep * PhantomLimbsProjectorsMod.UpkeepScale;
+
+        public static float HeldUpkeep(Pawn pawn)
+        {
+            return pawn.equipment?.Primary?.TryGetComp<CompPhantomWeapon>()?.Upkeep ?? 0f;
+        }
+
         public override string CompInspectStringExtra()
         {
-            return "PLP_Weapon_CostTip".Translate(Props.psyfocusPerUse.ToStringPercent(), Props.heatPerUse.ToString("0"), Props.bloodLossPerUse.ToStringPercent());
+            string tip = "PLP_Weapon_CostTip".Translate(Props.psyfocusPerUse.ToStringPercent(), Props.heatPerUse.ToString("0"), Props.bloodLossPerUse.ToStringPercent());
+            if (Upkeep > 0f)
+            {
+                tip += "\n" + "PLP_PhantomUpkeep".Translate() + ": " + Upkeep.ToStringPercent();
+            }
+            return tip;
         }
     }
 
-    // ---------------------------------------------------------------------------------------
-    // Blood: every gauntlet weapon draws some. Vanilla blood loss stays invisible under fifteen
-    // percent, so each draw also floats a red number over the pawn to show it happened.
-    // ---------------------------------------------------------------------------------------
     public static class PhantomBloodCost
     {
         private static readonly UnityEngine.Color BloodRed = new UnityEngine.Color(0.85f, 0.15f, 0.15f);
@@ -143,10 +129,8 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // Blood cost on a psycast: the manifests, the far pinch and the jeno cannon.
     public class CompProperties_AbilityBloodCost : CompProperties_AbilityEffect
     {
-        // Blood loss severity per cast.
         public float bloodLoss = 0.08f;
 
         public CompProperties_AbilityBloodCost()
@@ -171,20 +155,14 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // ---------------------------------------------------------------------------------------
-    // Far pinch: the Projector holds a distant target between thumb and forefinger and presses
-    // them together. A sniper's reach, the finger gun's hit, one wound wherever the pinch lands.
-    // ---------------------------------------------------------------------------------------
     public class CompProperties_AbilityFarPinch : CompProperties_AbilityEffect
     {
         public DamageDef damageDef;
         public float damageAmount = 10f;
         public float armorPenetration = 10f;
 
-        // The part the pinch lands on; a random part if the target has none left.
         public BodyPartDef hitPart;
 
-        // Damage by psylink level (x = level, capped at maxLevel); damageAmount if no curve.
         public SimpleCurve damageByLevel;
         public int maxLevel = 5;
 
@@ -267,17 +245,12 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // ---------------------------------------------------------------------------------------
-    // A launched shot chosen by psylink level: the hand cannon's three loads.
-    // ---------------------------------------------------------------------------------------
     public class CompProperties_AbilityTieredProjectile : CompProperties_AbilityEffect
     {
         public ThingDef projectileDef;
         public List<PsylinkTier> tiers;
         public int maxLevel = 5;
 
-        // The jeno cannon: the shot takes a gauntlet with it. It lands beside the caster and can
-        // be installed again; the abilities it earned go until it is.
         public bool detachGauntlet;
 
         public CompProperties_AbilityTieredProjectile()
@@ -328,10 +301,6 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // ---------------------------------------------------------------------------------------
-    // Manifest: put a phantom weapon in the caster's hands. Whatever they held goes to inventory.
-    // ---------------------------------------------------------------------------------------
-    // A tier of a manifested weapon or a launched shot: what a psylink level reaches.
     public class PsylinkTier
     {
         public int minLevel = 1;
@@ -340,14 +309,11 @@ namespace PhantomLimbsProjectors
 
     public static class PsylinkTiers
     {
-        // The caster's psylink level for tier purposes, capped (level 5 is the ceiling of every
-        // gauntlet weapon).
         public static int Level(Pawn pawn, int maxLevel)
         {
             return UnityEngine.Mathf.Clamp(pawn.GetPsylinkLevel(), 1, UnityEngine.Mathf.Max(1, maxLevel));
         }
 
-        // The highest tier the level reaches, or the fallback.
         public static ThingDef Pick(List<PsylinkTier> tiers, int level, ThingDef fallback)
         {
             ThingDef best = fallback;
@@ -390,12 +356,47 @@ namespace PhantomLimbsProjectors
         }
     }
 
+    public static class ColonyTech
+    {
+        private static TechLevel cached = TechLevel.Undefined;
+        private static int cachedTick = -1;
+        private static Game cachedGame;
+
+        public static TechLevel For(Pawn pawn)
+        {
+            if (pawn?.Faction != null && !pawn.Faction.IsPlayer)
+            {
+                return pawn.Faction.def.techLevel > TechLevel.Neolithic ? pawn.Faction.def.techLevel : TechLevel.Neolithic;
+            }
+            int tick = Find.TickManager?.TicksGame ?? -1;
+            if (cached == TechLevel.Undefined || tick != cachedTick || Current.Game != cachedGame)
+            {
+                TechLevel best = TechLevel.Neolithic;
+                List<ResearchProjectDef> research = DefDatabase<ResearchProjectDef>.AllDefsListForReading;
+                for (int i = 0; i < research.Count; i++)
+                {
+                    if (research[i].techLevel > best && research[i].IsFinished)
+                    {
+                        best = research[i].techLevel;
+                    }
+                }
+                cached = best;
+                cachedTick = tick;
+                cachedGame = Current.Game;
+            }
+            return cached;
+        }
+
+        public static bool Allows(Pawn pawn, ThingDef def)
+        {
+            return def != null && def.techLevel <= For(pawn);
+        }
+    }
+
     public class CompProperties_AbilityManifestWeapon : CompProperties_AbilityEffect
     {
-        // The weapon below the first tier (and the only one if no tiers are given).
         public ThingDef weaponDef;
 
-        // Weapons by psylink level; the highest minLevel the caster reaches is manifested.
         public List<PsylinkTier> tiers;
         public int maxLevel = 5;
 
@@ -409,26 +410,50 @@ namespace PhantomLimbsProjectors
     {
         public new CompProperties_AbilityManifestWeapon Props => (CompProperties_AbilityManifestWeapon)props;
 
-        // The weapon this caster manifests right now: the one they picked off the gizmo's
-        // right-click menu, or the highest tier their psylink has reached.
         public ThingDef WeaponFor(Pawn pawn)
         {
+            List<ThingDef> available = AvailableFor(pawn);
             ThingDef chosen = (parent as Psycast_ManifestWeapon)?.chosen;
-            if (chosen != null && AvailableFor(pawn).Contains(chosen))
+            if (chosen != null && available.Contains(chosen))
             {
                 return chosen;
             }
-            return PsylinkTiers.Pick(Props.tiers, PsylinkTiers.Level(pawn, Props.maxLevel), Props.weaponDef);
+            return available.Count > 0 ? available[available.Count - 1] : null;
         }
 
-        // Every tier the caster's psylink has reached, weakest first. One entry means no choice.
         public List<ThingDef> AvailableFor(Pawn pawn)
         {
-            int level = PsylinkTiers.Level(pawn, Props.maxLevel);
             List<ThingDef> available = new List<ThingDef>();
+            foreach (ThingDef def in ReachedFor(pawn))
+            {
+                if (ColonyTech.Allows(pawn, def))
+                {
+                    available.Add(def);
+                }
+            }
+            return available;
+        }
+
+        private List<ThingDef> ReachedFor(Pawn pawn)
+        {
+            int level = PsylinkTiers.Level(pawn, Props.maxLevel);
+            List<ThingDef> reached = new List<ThingDef>();
+            foreach (PsylinkTier tier in AllTiers())
+            {
+                if (tier.minLevel <= level)
+                {
+                    reached.Add(tier.def);
+                }
+            }
+            return reached;
+        }
+
+        public List<PsylinkTier> AllTiers()
+        {
+            List<PsylinkTier> all = new List<PsylinkTier>();
             if (Props.weaponDef != null)
             {
-                available.Add(Props.weaponDef);
+                all.Add(new PsylinkTier { minLevel = 1, def = Props.weaponDef });
             }
             if (Props.tiers != null)
             {
@@ -436,19 +461,38 @@ namespace PhantomLimbsProjectors
                 sorted.Sort((a, b) => a.minLevel.CompareTo(b.minLevel));
                 for (int i = 0; i < sorted.Count; i++)
                 {
-                    if (sorted[i].def != null && sorted[i].minLevel <= level && !available.Contains(sorted[i].def))
+                    if (sorted[i].def != null && !all.Any(t => t.def == sorted[i].def))
                     {
-                        available.Add(sorted[i].def);
+                        all.Add(sorted[i]);
                     }
                 }
             }
-            return available;
+            return all;
+        }
+
+        public string LockedReason(Pawn pawn, PsylinkTier tier)
+        {
+            if (tier.minLevel > PsylinkTiers.Level(pawn, Props.maxLevel))
+            {
+                return "PLP_Manifest_LevelLocked".Translate(tier.def.LabelCap, tier.minLevel).Resolve();
+            }
+            if (!ColonyTech.Allows(pawn, tier.def))
+            {
+                return "PLP_Manifest_TechLocked".Translate(tier.def.LabelCap, tier.def.techLevel.ToStringHuman()).Resolve();
+            }
+            return null;
         }
 
         public override bool GizmoDisabled(out string reason)
         {
             Pawn pawn = parent.pawn;
-            if (pawn.equipment?.Primary != null && pawn.equipment.Primary.def == WeaponFor(pawn))
+            ThingDef weapon = WeaponFor(pawn);
+            if (weapon == null)
+            {
+                reason = "PLP_Manifest_NoTech".Translate(ColonyTech.For(pawn).ToStringHuman());
+                return true;
+            }
+            if (pawn.equipment?.Primary != null && pawn.equipment.Primary.def == weapon)
             {
                 reason = "PLP_Manifest_Already".Translate();
                 return true;
@@ -463,8 +507,18 @@ namespace PhantomLimbsProjectors
 
         public override string ExtraTooltipPart()
         {
-            ThingDef weapon = WeaponFor(parent.pawn);
-            return weapon == null ? null : "PLP_Manifest_Tier".Translate(weapon.LabelCap, PsylinkTiers.Level(parent.pawn, Props.maxLevel), Props.maxLevel);
+            Pawn pawn = parent.pawn;
+            ThingDef weapon = WeaponFor(pawn);
+            string tip = weapon == null ? null : "PLP_Manifest_Tier".Translate(weapon.LabelCap, PsylinkTiers.Level(pawn, Props.maxLevel), Props.maxLevel).Resolve();
+            foreach (ThingDef def in ReachedFor(pawn))
+            {
+                if (!ColonyTech.Allows(pawn, def))
+                {
+                    string line = "PLP_Manifest_TechLocked".Translate(def.LabelCap, def.techLevel.ToStringHuman()).Resolve();
+                    tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
+                }
+            }
+            return tip;
         }
 
         public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
@@ -483,7 +537,6 @@ namespace PhantomLimbsProjectors
                 {
                     return;
                 }
-                // A phantom weapon can't be pocketed; it just goes.
                 if (held.TryGetComp<CompPhantomWeapon>() != null)
                 {
                     held.Destroy();
@@ -503,12 +556,8 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // ---------------------------------------------------------------------------------------
-    // Gauntlet bookkeeping, run from the projector comp every interval.
-    // ---------------------------------------------------------------------------------------
     public static class JadeGauntlets
     {
-        // Gauntlets in place, and (animatedOnly) held live by a Projector.
         public static int Count(Pawn pawn, bool animatedOnly)
         {
             int count = 0;
@@ -532,10 +581,6 @@ namespace PhantomLimbsProjectors
             return count;
         }
 
-        // Blow a gauntlet off: the hediff goes, the hand under it is missing (the projector puts a
-        // phantom hand there on its next pass), the gauntlet item lands beside the pawn to be
-        // installed again where the shot landed, and the projector drops the abilities the lost
-        // count no longer earns.
         public static void Detach(Pawn pawn, IntVec3 landing)
         {
             List<Hediff> hediffs = pawn.health?.hediffSet?.hediffs;
@@ -579,15 +624,11 @@ namespace PhantomLimbsProjectors
             Update(pawn);
         }
 
-        // Two animated gauntlets on a Projector: their guns never run dry (Combat Extended reads this).
         public static bool FreeAmmo(Pawn pawn)
         {
             return !pawn.Dead && PhantomProjection.IsProjectorTier(pawn) && Count(pawn, animatedOnly: true) >= 2;
         }
 
-        // The gauntlet extensions, found once. This runs for every Projector every interval, and
-        // walking the whole hediff database each time to find the one def that carries one was
-        // most of the cost of the projector's tick.
         private static List<JadeGauntletExtension> cachedExtensions;
 
         private static List<JadeGauntletExtension> Extensions
@@ -611,7 +652,6 @@ namespace PhantomLimbsProjectors
             }
         }
 
-        // Grant the abilities the animated gauntlets earn, take away the rest.
         public static void Update(Pawn pawn)
         {
             if (pawn.abilities == null)
@@ -653,8 +693,6 @@ namespace PhantomLimbsProjectors
             {
                 pawn.abilities.RemoveAbility(ability);
             }
-            // Abilities are saved by their runtime class, so one granted before its def named a
-            // class of its own comes back as the old type. Swap it for the current one.
             else if (wanted && ability.abilityClass != null && has.GetType() != ability.abilityClass)
             {
                 pawn.abilities.RemoveAbility(ability);

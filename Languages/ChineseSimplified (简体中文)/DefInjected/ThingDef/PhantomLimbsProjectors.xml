@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PsychicMonosword.tools.1.label>剑尖</PLP_PsychicMonosword.tools.1.label>
+  <PLP_FingerSmg.tools.0.label>手</PLP_FingerSmg.tools.0.label>
+  <PLP_PsychicPersonaMonosword.tools.2.label>剑刃</PLP_PsychicPersonaMonosword.tools.2.label>
+  <PLP_FingerSniper.label>指枪（蓄力）</PLP_FingerSniper.label>
+  <PLP_PsychicPersonaMonosword.description>显化的Δ&apos;单分子剑，比单分子剑更快。劈砍和穿刺；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级9。</PLP_PsychicPersonaMonosword.description>
+  <PLP_Helmet.label>幻影头盔</PLP_Helmet.label>
+  <PLP_PsychicPersonaMonosword.tools.1.label>剑尖</PLP_PsychicPersonaMonosword.tools.1.label>
+  <PLP_Projector.label>心灵投射器</PLP_Projector.label>
+  <PLP_Mask.label>幻影面具</PLP_Mask.label>
+  <PLP_Proj_JenoCannonFive.label>杰诺炮弹</PLP_Proj_JenoCannonFive.label>
+  <PLP_PsychicIkwa.description>显化的短矛。穿刺；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级1。</PLP_PsychicIkwa.description>
+  <PLP_Proj_JenoCannonThree.label>杰诺炮弹</PLP_Proj_JenoCannonThree.label>
+  <PLP_PsychicMace.tools.0.label>前端</PLP_PsychicMace.tools.0.label>
+  <PLP_FingerPistol.label>指枪</PLP_FingerPistol.label>
+  <PLP_PsychicGladius.description>显化的短剑。劈砍；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级3。</PLP_PsychicGladius.description>
+  <PLP_PsychicPersonaMonosword.tools.0.label>剑柄</PLP_PsychicPersonaMonosword.tools.0.label>
+  <PLP_PsychicGladius.tools.0.label>剑刃</PLP_PsychicGladius.tools.0.label>
+  <PLP_FingerShotgun.description>发射一次无视护甲的重型散射的指枪，射程近。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerShotgun.description>
+  <PLP_FingerPistol.description>发射无视护甲的翡翠弹丸的指枪，射程短。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerPistol.description>
+  <PLP_BodyCage.description>镶嵌翡翠的金属胸甲。可容纳多得多的心灵熵，但消散更慢。</PLP_BodyCage.description>
+  <PLP_JadeGauntlet.label>翡翠护手</PLP_JadeGauntlet.label>
+  <PLP_FingerSniper.tools.0.label>手</PLP_FingerSniper.tools.0.label>
+  <PLP_Helmet.description>镶嵌翡翠的金属头盔。佩戴者装有心灵投射器时，头部或躯干受到的命中可转移至肢体；品质越高，几率越大。</PLP_Helmet.description>
+  <PLP_FingerSniper.description>发射一枚无视护甲的重型弹丸的指枪，长时间瞄准后可远距离射击。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerSniper.description>
+  <PLP_PsychicMonosword.description>显化的单分子剑。劈砍和穿刺；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级7。</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.2.label>剑刃</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicMonosword.tools.0.label>剑柄</PLP_PsychicMonosword.tools.0.label>
+  <PLP_FingerShotgun.label>指枪（散射）</PLP_FingerShotgun.label>
+  <PLP_PsychicMonosword.label>心灵单分子剑</PLP_PsychicMonosword.label>
+  <PLP_Bullet_Finger.label>指枪弹</PLP_Bullet_Finger.label>
+  <PLP_JadeGauntlet.description>翡翠假手。任何人都可安装，但只有投射者能驱动并使用它；装在其他人身上则瘫软无力。无法移除。</PLP_JadeGauntlet.description>
+  <PLP_PsychicGladius.label>心灵短剑</PLP_PsychicGladius.label>
+  <PLP_Bullet_Sniper.label>蓄力指弹</PLP_Bullet_Sniper.label>
+  <PLP_PsychicPersonaMonosword.label>心灵Δ&apos;单分子剑</PLP_PsychicPersonaMonosword.label>
+  <PLP_BodyCage.label>躯体笼</PLP_BodyCage.label>
+  <PLP_PsychicMace.label>心灵钉头锤</PLP_PsychicMace.label>
+  <PLP_FingerSmg.label>指枪（连发）</PLP_FingerSmg.label>
+  <PLP_Mask.description>翡翠与金属制成的面具，可降低幻影维持。品质越高，效果越强。</PLP_Mask.description>
+  <PLP_Proj_JenoCannon.label>杰诺炮弹</PLP_Proj_JenoCannon.label>
+  <PLP_FingerMinigun.label>指枪（风暴）</PLP_FingerMinigun.label>
+  <PLP_PsychicMace.description>显化的钉头锤。钝击；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级2。</PLP_PsychicMace.description>
+  <PLP_PsychicIkwa.label>心灵短矛</PLP_PsychicIkwa.label>
+  <PLP_FingerPistol.tools.0.label>手</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerShotgun.tools.0.label>手</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSmg.description>发射无视护甲的三连发的指枪，射程短。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerSmg.description>
+  <PLP_PsychicIkwa.tools.0.label>前端</PLP_PsychicIkwa.tools.0.label>
+  <PLP_FingerMinigun.tools.0.label>手</PLP_FingerMinigun.tools.0.label>
+  <PLP_Projector.description>戴在头骨上的翡翠环带，针刺穿骨骼。安装后，以幻影代替缺失的肢体和部件。无法移除；移除会导致佩戴者死亡。</PLP_Projector.description>
+  <PLP_FingerMinigun.description>每轮连射喷出二十发无视护甲的弱弹的指枪。每次射击消耗少量精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerMinigun.description>
+  <PLP_Bullet_Spray.label>指枪火花</PLP_Bullet_Spray.label>
+  <PLP_Bullet_Shot.label>指枪散弹</PLP_Bullet_Shot.label>
+
+</LanguageData>

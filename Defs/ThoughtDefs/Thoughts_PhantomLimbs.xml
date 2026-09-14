@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Phantoms are invisible: a phantom nose, eye, ear, jaw or tongue restores function but not
-       looks. Mirrors the vanilla Disfigured opinion for phantoms on beauty-related parts. -->
-
   <ThoughtDef>
     <defName>PLP_Disfigured</defName>
     <thoughtClass>Thought_SituationalSocial</thoughtClass>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_GizmoState>{0}({1})</PLP_GizmoState>
+  <PLP_PsychicAmmo_ToggleDesc>オンにすると,弾倉は常にサイキック弾で満たされ,実弾は所持品に戻されます.\n\n1発ごとにサイフォーカス{0},ニューラルヒート{1},失血{2}を消費します.いずれかが尽きると射撃が止まり,失血が{3}を超えることはありません.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_Helmet_DivertStat>攻撃転移率</PLP_Helmet_DivertStat>
+  <PLP_Efficiency>効率</PLP_Efficiency>
+  <PLP_PhantomUpkeep>サイフォーカス維持コスト</PLP_PhantomUpkeep>
+  <PLP_Settings_UpkeepScaleDesc>すべてのファントム維持コストを調整します: 四肢,部位,オーバーレイ,ヒスイの義肢,具現化した武器.デフォルトは100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_JadeArm_Limp>弛緩: 誰も動かしていません.</PLP_JadeArm_Limp>
+  <PLP_PsychicAmmo_Toggle>サイキック弾を使用?</PLP_PsychicAmmo_Toggle>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_Weapon_CostTip>1回ごと: サイフォーカス{0},ニューラルヒート{1},血液{2}.</PLP_Weapon_CostTip>
+  <PLP_Blood_Float>血液 -{0}</PLP_Blood_Float>
+  <PLP_Manifest_NoTech>{0}の技術では具現化できるものがない</PLP_Manifest_NoTech>
+  <PLP_GizmoLabel>ファントム維持コスト</PLP_GizmoLabel>
+  <PLP_PhantomCountOne>ファントム1体</PLP_PhantomCountOne>
+  <PLP_Settings_Reset>デフォルトに戻す</PLP_Settings_Reset>
+  <PLP_HandCannon_Tip>{1}マスの範囲に{0}ダメージの爆発(サイリンクレベル{2}/{3}).</PLP_HandCannon_Tip>
+  <PLP_FarPinch_Tip>{0}ダメージ(サイリンクレベル{1}/{2}).</PLP_FarPinch_Tip>
+  <PLP_GizmoNoPhantoms>ファントムなし</PLP_GizmoNoPhantoms>
+  <PLP_Settings_UpkeepScale>維持コスト倍率: {0}</PLP_Settings_UpkeepScale>
+  <PLP_OverlayBonus>効率ボーナス</PLP_OverlayBonus>
+  <PLP_Manifest_Tier>具現化: {0}(サイリンクレベル{1}/{2}).</PLP_Manifest_Tier>
+  <PLP_Helmet_DivertStatDesc>サイプロジェクターを持つ着用者の頭部や胴体への攻撃が,代わりに四肢に当たる確率です.品質に応じて変化します.</PLP_Helmet_DivertStatDesc>
+  <PLP_Manifest_LevelLocked>{0}: サイリンクレベル{1}が必要です.</PLP_Manifest_LevelLocked>
+  <PLP_GizmoTip>サイフォーカス: {0}\nファントム維持コスト: {1}\n投影: {2}(効率{3})\n最大: {4}\n\n維持コストを下回るとファントムは弱まり,上回ると強まります.ダメージと出血でサイフォーカスが減少し,瞑想と休息で回復します.</PLP_GizmoTip>
+  <PLP_GizmoRegen>再生</PLP_GizmoRegen>
+  <PLP_Ability_BloodCost>1回の使用ごとに血液{0}を消費します.</PLP_Ability_BloodCost>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}のヒスイガントレットが射撃とともに飛んでいきました.</PLP_JenoCannon_Detached>
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}の{0}が消滅しました.</PLP_Weapon_Dissipates>
+  <PLP_WeaponOverlayPsylink>サイリンクレベル{0}: 段階ボーナス{1}</PLP_WeaponOverlayPsylink>
+  <PLP_PsychicAmmo_BadWeapon>弾倉式の武器が必要です(グレネードとランチャーを除く).</PLP_PsychicAmmo_BadWeapon>
+  <PLP_GizmoRecovering>回復中: 現在{0}</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\n回復中: サイフォーカスが{0}に達するまで,ファントムは褪色状態のままです.</PLP_GizmoTipRecovering>
+  <PLP_PhantomsCount>ファントム{0}体</PLP_PhantomsCount>
+  <PLP_AlertFadingLabel>ファントム減衰中</PLP_AlertFadingLabel>
+  <PLP_Manifest_TechLocked>{0}: 研究「{1}」が必要です.</PLP_Manifest_TechLocked>
+  <PLP_OverlayOver>{0}に重ねがけ</PLP_OverlayOver>
+  <PLP_Manifest_Already>すでに手にしている</PLP_Manifest_Already>
+  <PLP_PsychicAmmo_CostFactor>{0}弾: コスト×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_AlertFadingDesc>これらの入植者は,ファントムを最大強度で維持するためのサイフォーカスが不足しています.\n\n瞑想,治療,休息をさせてください.</PLP_AlertFadingDesc>
+  <PLP_Manifest_PickCurrent>{0}(現在)</PLP_Manifest_PickCurrent>
+  <PLP_GizmoRegenTip>ファントムの負傷を再生します.\n\n治癒にはニューラルヒートとサイフォーカスを消費します.ニューラルヒートが満杯か,サイフォーカスが空になると一時停止します.</PLP_GizmoRegenTip>
+  <PLP_Manifest_NoHands>持つための手がない</PLP_Manifest_NoHands>
+
+</LanguageData>

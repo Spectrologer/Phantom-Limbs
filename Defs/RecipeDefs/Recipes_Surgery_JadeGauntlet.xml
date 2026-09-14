@@ -10,7 +10,6 @@
       <HediffDef>PLP_JadeGauntlet</HediffDef>
     </descriptionHyperlinks>
     <jobString>Installing jade gauntlet.</jobString>
-    <workerClass>PhantomLimbsProjectors.Recipe_InstallJadeLimb</workerClass>
     <workAmount>2000</workAmount>
     <ingredients>
       <li>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_BodyCasings.description>解锁幻影头盔（将头部和躯干受到的命中转移至肢体）和躯体笼（可容纳更多心灵熵，但消散更慢）。</PLP_BodyCasings.description>
+  <PLP_Projection.description>解锁心灵投射器，可在手工加工点制作。</PLP_Projection.description>
+  <PLP_Masks.description>解锁幻影面具，可降低幻影维持。品质越高，效果越强。</PLP_Masks.description>
+  <PLP_Projection.label>心灵投射</PLP_Projection.label>
+  <PLP_BodyCasings.label>躯体外壳</PLP_BodyCasings.label>
+  <PLP_BallisticProjection.label>弹道投射</PLP_BallisticProjection.label>
+  <PLP_Masks.label>幻影面具</PLP_Masks.label>
+  <PLP_BallisticProjection.description>解锁翡翠护手，使投射者能够显化武器。</PLP_BallisticProjection.description>
+
+</LanguageData>

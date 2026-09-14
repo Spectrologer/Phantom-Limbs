@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_AmputateLimb.description>Retirer un bras ou une jambe sain afin que le projecteur psy le remplace par un fantôme.</PLP_AmputateLimb.description>
+  <PLP_InstallJadeGauntlet.description>Installer un gantelet de jade à la place d&apos;une main. Ne peut pas être retiré.</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallProjector.label>installer un projecteur psy</PLP_InstallProjector.label>
+  <PLP_InstallJadeGauntlet.jobString>Installe un gantelet de jade.</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.description>Installer un projecteur psy dans le cerveau.</PLP_InstallProjector.description>
+  <PLP_AmputateLimb.jobString>Ampute un membre.</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>installer un gantelet de jade</PLP_InstallJadeGauntlet.label>
+  <PLP_AmputateLimb.label>amputer un membre</PLP_AmputateLimb.label>
+  <PLP_InstallProjector.jobString>Installe un projecteur psy.</PLP_InstallProjector.jobString>
+
+</LanguageData>

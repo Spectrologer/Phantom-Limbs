@@ -1,19 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Weapons the jade gauntlets manifest. Real weapon defs so vanilla and Combat Extended treat
-       them normally, but: not craftable or tradeable, destroyed the moment they leave a hand, and
-       every shot or swing costs psyfocus and neural heat (and blood, for the guns) through
-       CompPhantomWeapon. When the bearer can't pay for the next use the weapon dissipates.
-
-       Each weapon comes in three tiers by the caster's psylink level, capped at 5 (the manifest
-       ability picks the highest tier the level reaches): level 1, 3 and 5. Finger gun: a bad
-       handgun, a three-round SMG, a weaker charge rifle. Melee: ikwa (piercing) at 1, mace
-       (crushing) at 2, gladius (slashing) at 3, monosword at 7, persona monosword at 9.
-       Combat Extended stats are applied in CE/Patches/PhantomWeapons_CE.xml. -->
-
-  <!-- ===== Psychic melee: one weapon per damage type, by psylink level ===== -->
-
   <ThingDef ParentName="BaseMeleeWeapon" Name="PLP_PsychicMeleeBase" Abstract="True">
     <techLevel>Neolithic</techLevel>
     <destroyOnDrop>true</destroyOnDrop>
@@ -34,17 +21,16 @@
     </weaponClasses>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.01</psyfocusPerUse>
-        <heatPerUse>2</heatPerUse>
       </li>
     </comps>
   </ThingDef>
 
-  <!-- Level 1: ikwa, piercing. Vanilla ikwa's head, ignoring armor. -->
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicIkwa</defName>
     <label>psychic ikwa</label>
-    <description>A manifested ikwa. Piercing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 1.</description>
+    <description>A manifested ikwa. Piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 1.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Ikwa</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -68,11 +54,11 @@
     </tools>
   </ThingDef>
 
-  <!-- Level 2: mace, crushing. Vanilla mace's head, ignoring armor. -->
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicMace</defName>
+    <techLevel>Medieval</techLevel>
     <label>psychic mace</label>
-    <description>A manifested mace. Crushing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 2.</description>
+    <description>A manifested mace. Crushing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 2.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Mace</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -96,11 +82,11 @@
     </tools>
   </ThingDef>
 
-  <!-- Level 3: gladius, slashing. Vanilla gladius's edge, ignoring armor. -->
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicGladius</defName>
+    <techLevel>Medieval</techLevel>
     <label>psychic gladius</label>
-    <description>A manifested gladius. Slashing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 3.</description>
+    <description>A manifested gladius. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 3.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Gladius</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -124,12 +110,11 @@
     </tools>
   </ThingDef>
 
-  <!-- Level 7: monosword. Vanilla monosword's tools, ignoring armor. Psylink past 6 needs
-       Vanilla Psycasts Expanded. -->
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicMonosword</defName>
+    <techLevel>Ultra</techLevel>
     <label>psychic monosword</label>
-    <description>A manifested monosword. Slashing and piercing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 7.</description>
+    <description>A manifested monosword. Slashing and piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 7.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -172,13 +157,11 @@
     </tools>
   </ThingDef>
 
-  <!-- Level 9: persona monosword. Vanilla persona monosword's tools, look and sounds, ignoring
-       armor. No bond and no weapon traits: the weapon is remade on every manifest and destroyed
-       when it leaves the hand, which a persona bond can't survive. -->
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicPersonaMonosword</defName>
+    <techLevel>Ultra</techLevel>
     <label>psychic persona monosword</label>
-    <description>A manifested persona monosword. Slashing and piercing, faster than the monosword. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 9.</description>
+    <description>A manifested persona monosword. Slashing and piercing, faster than the monosword. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 9.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -221,8 +204,6 @@
     </tools>
   </ThingDef>
 
-  <!-- ===== Finger gun ===== -->
-
   <ThingDef ParentName="BaseGun" Name="PLP_FingerBase" Abstract="True">
     <techLevel>Neolithic</techLevel>
     <graphicData>
@@ -258,7 +239,6 @@
     </tools>
   </ThingDef>
 
-  <!-- Level 1: a bad handgun, one bolt at a time. -->
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerPistol</defName>
     <label>finger gun</label>
@@ -284,6 +264,7 @@
     </verbs>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.01</psyfocusPerUse>
         <heatPerUse>8</heatPerUse>
         <bloodLossPerUse>0.02</bloodLossPerUse>
@@ -291,11 +272,9 @@
     </comps>
   </ThingDef>
 
-  <!-- Level 2 (defName kept from when this was the level 3 tier, so old saves still load): an
-       SMG, a three-round burst. Each bolt costs less than a pistol's, so the burst costs a
-       little more than one pistol shot. -->
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerSmg</defName>
+    <techLevel>Industrial</techLevel>
     <label>finger gun (burst)</label>
     <uiIconPath>Things/Item/Equipment/WeaponRanged/MachinePistol</uiIconPath>
     <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
@@ -322,6 +301,7 @@
     </verbs>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.006</psyfocusPerUse>
         <heatPerUse>4</heatPerUse>
         <bloodLossPerUse>0.01</bloodLossPerUse>
@@ -329,9 +309,9 @@
     </comps>
   </ThingDef>
 
-  <!-- Level 3: a shotgun. Close work, one heavy shot, accuracy falling off a cliff past short. -->
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerShotgun</defName>
+    <techLevel>Industrial</techLevel>
     <label>finger gun (shot)</label>
     <uiIconPath>Things/Item/Equipment/WeaponRanged/Shotgun</uiIconPath>
     <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
@@ -356,6 +336,7 @@
     </verbs>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.015</psyfocusPerUse>
         <heatPerUse>10</heatPerUse>
         <bloodLossPerUse>0.025</bloodLossPerUse>
@@ -363,10 +344,9 @@
     </comps>
   </ThingDef>
 
-  <!-- Level 4 (defName kept from when this was the level 5 tier, so old saves still load): a
-       sniper. One heavy bolt, a long aim, the longest reach of any tier. -->
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerSniper</defName>
+    <techLevel>Spacer</techLevel>
     <label>finger gun (charged)</label>
     <uiIconPath>Things/Item/Equipment/WeaponRanged/SniperRifle</uiIconPath>
     <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
@@ -391,6 +371,7 @@
     </verbs>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.02</psyfocusPerUse>
         <heatPerUse>14</heatPerUse>
         <bloodLossPerUse>0.03</bloodLossPerUse>
@@ -398,10 +379,9 @@
     </comps>
   </ThingDef>
 
-  <!-- Level 5: a minigun. Twenty weak bolts a burst, each one cheap: the whole burst costs about
-       what three pistol shots do, and the wielder can't hold the aim. -->
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerMinigun</defName>
+    <techLevel>Industrial</techLevel>
     <label>finger gun (storm)</label>
     <uiIconPath>Things/Item/Equipment/WeaponRanged/Minigun</uiIconPath>
     <description>A finger gun at a level 5 psylink: twenty weak bolts of manifested force in one long burst, ignoring armor, sprayed rather than aimed. Every shot costs psyfocus, neural heat and blood, a little each; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
@@ -428,6 +408,7 @@
     </verbs>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
         <psyfocusPerUse>0.002</psyfocusPerUse>
         <heatPerUse>1.2</heatPerUse>
         <bloodLossPerUse>0.003</bloodLossPerUse>
@@ -435,7 +416,6 @@
     </comps>
   </ThingDef>
 
-  <!-- Finger gun bolt: a handgun bullet that ignores armor. -->
   <ThingDef ParentName="BaseBullet">
     <defName>PLP_Bullet_Finger</defName>
     <label>finger gun bolt</label>
@@ -452,7 +432,6 @@
     </projectile>
   </ThingDef>
 
-  <!-- Level 5 bolt: a weaker charge shot, still ignoring armor. -->
   <ThingDef ParentName="BaseBullet">
     <defName>PLP_Bullet_Sniper</defName>
     <label>charged finger bolt</label>
@@ -463,14 +442,13 @@
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
-      <!-- One shot, not three: the whole burst's weight in a single bolt, a little short of it. -->
+
       <damageAmountBase>30</damageAmountBase>
       <armorPenetrationBase>12</armorPenetrationBase>
       <speed>90</speed>
     </projectile>
   </ThingDef>
 
-  <!-- Shotgun spread: heavier than a bolt, spent at close range. -->
   <ThingDef ParentName="BaseBullet">
     <defName>PLP_Bullet_Shot</defName>
     <label>finger gun spread</label>
@@ -489,7 +467,6 @@
     </projectile>
   </ThingDef>
 
-  <!-- Minigun bolt: the weakest of them, fired twenty at a time. -->
   <ThingDef ParentName="BaseBullet">
     <defName>PLP_Bullet_Spray</defName>
     <label>finger gun spark</label>
@@ -507,12 +484,9 @@
     </projectile>
   </ThingDef>
 
-  <!-- ===== Jeno cannon shots (by psylink level: 1, 3, 5): stronger than a hand cannon, since each shot costs the gauntlet ===== -->
-
   <ThingDef ParentName="BaseBullet" Name="PLP_Proj_JenoCannonBase" Abstract="True">
     <thingClass>Projectile_Explosive</thingClass>
-    <!-- A lump of jade in flight: the gauntlet itself, thrown. Vanilla jade art; a stack-count
-         graphic drawn as a projectile shows its fullest pile. -->
+
     <graphicData>
       <texPath>Things/Item/Resource/Jade</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -520,7 +494,6 @@
     </graphicData>
   </ThingDef>
 
-  <!-- Level 1: a small burst, weaker than a grenade. -->
   <ThingDef ParentName="PLP_Proj_JenoCannonBase">
     <defName>PLP_Proj_JenoCannon</defName>
     <label>jeno cannon shot</label>
@@ -534,7 +507,6 @@
     </projectile>
   </ThingDef>
 
-  <!-- Level 3: a grenade's worth. -->
   <ThingDef ParentName="PLP_Proj_JenoCannonBase">
     <defName>PLP_Proj_JenoCannonThree</defName>
     <label>jeno cannon shot</label>
@@ -548,7 +520,6 @@
     </projectile>
   </ThingDef>
 
-  <!-- Level 5: past a frag grenade. -->
   <ThingDef ParentName="PLP_Proj_JenoCannonBase">
     <defName>PLP_Proj_JenoCannonFive</defName>
     <label>jeno cannon shot</label>

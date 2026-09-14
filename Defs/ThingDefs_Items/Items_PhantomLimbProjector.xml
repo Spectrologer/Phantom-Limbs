@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Psy Projector: tribal-tech implant, crafted by hand at a crafting spot -->
-
   <ThingDef ParentName="BodyPartBase">
     <defName>PLP_Projector</defName>
     <label>psy projector</label>

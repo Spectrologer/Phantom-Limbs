@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_BodyCasings.description>ファントムヘルメット(頭部と胴体への攻撃を四肢へ逸らす)とボディケージ(ニューラルヒートの許容量が増えるが,放熱が遅くなる)を解放します.</PLP_BodyCasings.description>
+  <PLP_Projection.description>工芸作業場で製作可能なサイプロジェクターを解放します.</PLP_Projection.description>
+  <PLP_Masks.description>ファントムの維持コストを下げるファントムマスクを解放します.品質が高いほど効果が大きくなります.</PLP_Masks.description>
+  <PLP_Projection.label>サイ投影</PLP_Projection.label>
+  <PLP_BodyCasings.label>身体外装</PLP_BodyCasings.label>
+  <PLP_BallisticProjection.label>弾道投影</PLP_BallisticProjection.label>
+  <PLP_Masks.label>ファントムマスク</PLP_Masks.label>
+  <PLP_BallisticProjection.description>プロジェクターが武器を具現化できるようになるヒスイガントレットを解放します.</PLP_BallisticProjection.description>
+
+</LanguageData>

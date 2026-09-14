@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Multiplier on the psyfocus cost of holding phantoms. Worn phantom masks lower it by quality. -->
-
   <StatDef>
     <defName>PLP_UpkeepFactor</defName>
     <label>phantom upkeep</label>

@@ -1,18 +1,11 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Installed jade gauntlet: a hand prosthesis on the jade-limb framework, one per hand,
-       Projector-only to install, never removed. A plain working hand on anyone; animated by a
-       Projector it follows psyfocus like every phantom (ladder 100% to 115%) at a small upkeep,
-       and hands out abilities by count (JadeGauntletExtension): one gauntlet gives the finger gun, the
-       knife and the hand cannon; two give the far pinch as well, and free ammo under Combat Extended.
-       Not a jade arm for the Tulpa's purposes (countsAsArm false). -->
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>PLP_JadeGauntlet</defName>
     <label>jade gauntlet</label>
     <labelNoun>a jade gauntlet</labelNoun>
-    <description>A hand of metal set with jade, fitted in place of the flesh one. On anyone it is a working hand. A Projector animates it, and with one gauntlet can shoot a finger gun and manifest a psychic knife; with two, fire the jeno cannon (which blows the gauntlet off; it can be put back) and pinch a distant target between two fingers as well, and never run a gun dry. All of it grows with psylink level, up to level 5. It never comes out.</description>
+    <description>A jade hand. Can be installed on anyone, but it is useless by anyone but a Projector, who can animate it and use it to better shape psychic energy.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_JadeGauntlet</ThingDef>
       <AbilityDef>PLP_ManifestFinger</AbilityDef>
@@ -46,8 +39,7 @@
     <comps>
       <li Class="PhantomLimbsProjectors.HediffCompProperties_JadeLimb">
         <tickInterval>250</tickInterval>
-        <!-- A plain working hand on anyone who isn't a Projector. -->
-        <inertSeverity>1.0</inertSeverity>
+
         <countsAsArm>false</countsAsArm>
       </li>
       <li Class="HediffCompProperties_VerbGiver">

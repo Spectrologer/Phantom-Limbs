@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>mantenimento fantasmi</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>Moltiplicatore dello psyfocus necessario a mantenere i fantasmi di questa creatura. Più basso è meglio.</PLP_UpkeepFactor.description>
+
+</LanguageData>

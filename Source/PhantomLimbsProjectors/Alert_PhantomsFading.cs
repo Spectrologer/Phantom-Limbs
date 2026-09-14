@@ -4,7 +4,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // Fires when a colonist's psyfocus has dropped below what their phantoms cost to hold.
     public class Alert_PhantomsFading : Alert
     {
         private readonly List<Pawn> culprits = new List<Pawn>();

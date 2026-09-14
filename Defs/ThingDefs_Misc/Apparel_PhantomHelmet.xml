@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Phantom helmet: the head is a Phantom's one unguarded spot. On a wearer with a psy projector,
-       a hit that would land on the head or torso may be pulled into a limb instead, where a
-       phantom takes it (PhantomHelmet.cs; the redirect is a comp on the human race, added by
-       Patches/Core_PhantomHelmet.xml). The chance follows quality. Otherwise a simple helmet in
-       stats and look; sits on the upper head, so it goes with the phantom mask. Made at a smithy
-       under the body cage research. -->
-
   <ThingDef ParentName="ArmorHelmetMakeableBase">
     <defName>PLP_Helmet</defName>
     <label>phantom helmet</label>
@@ -73,7 +66,7 @@
     </comps>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">
-        <!-- Chance a head or torso hit goes into a limb: awful 35% up to legendary 95%. -->
+
         <divertChanceByQuality>
           <points>
             <li>(0, 0.35)</li>

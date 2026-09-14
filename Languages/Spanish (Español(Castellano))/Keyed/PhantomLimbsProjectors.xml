@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_PsychicAmmo_ToggleDesc>Si está activado, el cargador se mantiene lleno de balas psíquicas; las balas reales vuelven al inventario.\n\nCada bala disparada cuesta {0} de psifoco, {1} de calentamiento neural y {2} de pérdida de sangre. El arma se detiene si se agota cualquiera de ellos, y nunca provoca una pérdida de sangre superior a {3}.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_Helmet_DivertStat>Impactos desviados</PLP_Helmet_DivertStat>
+  <PLP_Efficiency>Eficacia</PLP_Efficiency>
+  <PLP_PhantomUpkeep>Mantenimiento de psifoco</PLP_PhantomUpkeep>
+  <PLP_Settings_UpkeepScaleDesc>Escala todo el mantenimiento fantasma: miembros, partes, capas, miembros de jade y armas manifestadas. Por defecto: 100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_JadeArm_Limp>Inerte: nadie lo está animando.</PLP_JadeArm_Limp>
+  <PLP_PsychicAmmo_Toggle>¿Balas psíquicas activadas?</PLP_PsychicAmmo_Toggle>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_Weapon_CostTip>Cada uso: {0} de psifoco, {1} de calentamiento neural, {2} de sangre.</PLP_Weapon_CostTip>
+  <PLP_Blood_Float>-{0} de sangre</PLP_Blood_Float>
+  <PLP_Manifest_NoTech>nada que manifestar con nivel tecnológico {0}</PLP_Manifest_NoTech>
+  <PLP_GizmoLabel>Mantenimiento fantasma</PLP_GizmoLabel>
+  <PLP_PhantomCountOne>1 fantasma</PLP_PhantomCountOne>
+  <PLP_Settings_Reset>Restablecer valores por defecto</PLP_Settings_Reset>
+  <PLP_HandCannon_Tip>Explosión: {0} en {1} casillas (nivel de psienlace {2} de {3}).</PLP_HandCannon_Tip>
+  <PLP_FarPinch_Tip>Impacto: {0} (nivel de psienlace {1} de {2}).</PLP_FarPinch_Tip>
+  <PLP_GizmoNoPhantoms>Sin fantasmas</PLP_GizmoNoPhantoms>
+  <PLP_Settings_UpkeepScale>Multiplicador de mantenimiento: {0}</PLP_Settings_UpkeepScale>
+  <PLP_OverlayBonus>Bonificación de eficacia</PLP_OverlayBonus>
+  <PLP_Manifest_Tier>Manifiesta: {0} (nivel de psienlace {1} de {2}).</PLP_Manifest_Tier>
+  <PLP_Helmet_DivertStatDesc>Probabilidad de que un impacto en la cabeza o el torso de un portador con psiproyector vaya a una extremidad. Aumenta con la calidad.</PLP_Helmet_DivertStatDesc>
+  <PLP_Manifest_LevelLocked>{0}: requiere nivel de psienlace {1}.</PLP_Manifest_LevelLocked>
+  <PLP_GizmoTip>Psifoco: {0}\nMantenimiento fantasma: {1}\nProyección: {2} ({3} de eficacia)\nMáx.: {4}\n\nPor debajo del mantenimiento, los fantasmas se debilitan; por encima, se fortalecen. El daño y el sangrado consumen psifoco; la meditación y el descanso lo restauran.</PLP_GizmoTip>
+  <PLP_GizmoRegen>Regenerar</PLP_GizmoRegen>
+  <PLP_Ability_BloodCost>Cuesta {0} de sangre por uso.</PLP_Ability_BloodCost>
+  <PLP_JenoCannon_Detached>El guantelete de jade de {PAWN_nameDef} sale disparado con el proyectil.</PLP_JenoCannon_Detached>
+  <PLP_Weapon_Dissipates>Se disipa el arma de {PAWN_nameDef} ({0}).</PLP_Weapon_Dissipates>
+  <PLP_WeaponOverlayPsylink>Nivel de psienlace {0}: bonificación de {1} fases</PLP_WeaponOverlayPsylink>
+  <PLP_PsychicAmmo_BadWeapon>Requiere un arma con cargador que no sea una granada ni un lanzador.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_GizmoRecovering>Recuperándose: se mantiene en {0}</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\nRecuperándose: los fantasmas siguen evanescentes hasta que el psifoco alcance {0}.</PLP_GizmoTipRecovering>
+  <PLP_PhantomsCount>{0} fantasmas</PLP_PhantomsCount>
+  <PLP_AlertFadingLabel>Fantasmas desvaneciéndose</PLP_AlertFadingLabel>
+  <PLP_Manifest_TechLocked>{0}: requiere la investigación {1}.</PLP_Manifest_TechLocked>
+  <PLP_OverlayOver>por encima de {0}</PLP_OverlayOver>
+  <PLP_Manifest_Already>ya en la mano</PLP_Manifest_Already>
+  <PLP_PsychicAmmo_CostFactor>Munición {0}: coste ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_AlertFadingDesc>Estos colonos no tienen psifoco suficiente para mantener sus fantasmas con plena fuerza.\n\nHaz que mediten, reciban atención médica y descansen.</PLP_AlertFadingDesc>
+  <PLP_Manifest_PickCurrent>{0} (actual)</PLP_Manifest_PickCurrent>
+  <PLP_GizmoRegenTip>Regenera las heridas de los fantasmas.\n\nCurar cuesta calentamiento neural y psifoco. Se detiene cuando el calentamiento está al máximo o el psifoco se agota.</PLP_GizmoRegenTip>
+  <PLP_Manifest_NoHands>sin manos para empuñarla</PLP_Manifest_NoHands>
+
+</LanguageData>

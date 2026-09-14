@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Phantom mask: a carved focus worn over the face that steadies the projector's work. -->
-  <!-- Looks like a tribal war mask; Patches/Ideology_PhantomMaskGraphic.xml swaps in the visage mask with Ideology. -->
-
   <ThingDef ParentName="HatMakeableBase">
     <defName>PLP_Mask</defName>
     <label>phantom mask</label>
@@ -36,7 +33,7 @@
     </statBases>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomMaskExtension">
-        <!-- x = quality (0 awful .. 6 legendary), y = fraction of upkeep removed -->
+
         <reductionByQuality>
           <points>
             <li>(0, 0.15)</li>

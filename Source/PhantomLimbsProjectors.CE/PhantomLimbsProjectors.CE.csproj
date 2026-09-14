@@ -1,8 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <!-- Combat Extended-only code. Built to CE/Assemblies, a folder LoadFolders.xml activates only
-       when CE is present, so the main assembly never references CE types. -->
-
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
     <LangVersion>latest</LangVersion>

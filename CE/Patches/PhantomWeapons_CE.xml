@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Combat Extended numbers for the manifested weapons and the jade gauntlets. This folder only
-       loads with CE (LoadFolders.xml), so plain operations are fine here. Vanilla operations only:
-       CE's own patch operation classes would fail to parse when CE is absent. The three tiers of
-       each weapon are patched one by one. -->
-
-  <!-- ===== Finger gun, level 1: CE verb, no ammo comp (the cost is psyfocus, heat and blood). ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_FingerPistol"]/verbs</xpath>
     <value>
@@ -52,7 +46,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Finger gun, level 3: three-round burst. ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_FingerSmg"]/verbs</xpath>
     <value>
@@ -100,7 +93,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Finger gun, level 3: a shotgun, one heavy spread at close range. ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_FingerShotgun"]/verbs</xpath>
     <value>
@@ -146,7 +138,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Finger gun, level 4 (PLP_FingerSniper): a sniper, one heavy bolt. ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_FingerSniper"]/verbs</xpath>
     <value>
@@ -192,7 +183,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Finger gun, level 5: a minigun, twenty weak bolts a burst. ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_FingerMinigun"]/verbs</xpath>
     <value>
@@ -240,8 +230,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Finger gun bolts: enough penetration to ignore any armor. ===== -->
-  <!-- thingClass is inherited from BaseBullet, so the defs have no node of their own to replace. -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="PLP_Bullet_Finger"]/thingClass</xpath>
     <match Class="PatchOperationReplace">
@@ -355,8 +343,6 @@
     </value>
   </Operation>
 
-  <!-- ===== Psychic melee: CE's main tool of each vanilla weapon, with enough penetration to
-       ignore any armor, and CE's stat offsets for that weapon. ===== -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_PsychicIkwa"]/tools</xpath>
     <value>
@@ -574,7 +560,6 @@
     </value>
   </Operation>
 
-  <!-- Jade gauntlets: CE bulk. -->
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="PLP_JadeGauntlet"]/statBases</xpath>
     <value>

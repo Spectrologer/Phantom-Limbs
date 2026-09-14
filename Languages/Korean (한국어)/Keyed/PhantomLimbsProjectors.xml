@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_PsychicAmmo_ToggleDesc>켜면 탄창이 정신 탄환으로 가득 찬 상태로 유지되며, 실제 탄환은 소지품으로 돌아갑니다.\n\n한 발 쏠 때마다 초집중 {0}, 신경열 {1}, 혈액 손실 {2}이 발생합니다. 어느 하나라도 바닥나면 사격이 멈추며, 혈액 손실은 {3}을 넘지 않습니다.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_Helmet_DivertStat>타격 전환</PLP_Helmet_DivertStat>
+  <PLP_Efficiency>능률</PLP_Efficiency>
+  <PLP_PhantomUpkeep>초집중 유지비</PLP_PhantomUpkeep>
+  <PLP_Settings_UpkeepScaleDesc>팔다리, 부위, 덧씌움, 비취옥 팔다리, 구현된 무기 등 모든 환영 유지비를 조정합니다. 기본값 100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_JadeArm_Limp>늘어짐: 움직이는 사람이 없습니다.</PLP_JadeArm_Limp>
+  <PLP_PsychicAmmo_Toggle>정신 탄환 사용?</PLP_PsychicAmmo_Toggle>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_Weapon_CostTip>사용할 때마다: 초집중 {0}, 신경열 {1}, 혈액 {2}.</PLP_Weapon_CostTip>
+  <PLP_Blood_Float>혈액 -{0}</PLP_Blood_Float>
+  <PLP_Manifest_NoTech>{0} 기술 수준에서는 구현할 것이 없음</PLP_Manifest_NoTech>
+  <PLP_GizmoLabel>환영 유지비</PLP_GizmoLabel>
+  <PLP_PhantomCountOne>환영 1개</PLP_PhantomCountOne>
+  <PLP_Settings_Reset>기본값으로 초기화</PLP_Settings_Reset>
+  <PLP_HandCannon_Tip>{1}칸 범위에 {0} 폭발 피해 (정신력 증폭 {2}/{3}단계).</PLP_HandCannon_Tip>
+  <PLP_FarPinch_Tip>{0} 피해 (정신력 증폭 {1}/{2}단계).</PLP_FarPinch_Tip>
+  <PLP_GizmoNoPhantoms>환영 없음</PLP_GizmoNoPhantoms>
+  <PLP_Settings_UpkeepScale>유지비 배율: {0}</PLP_Settings_UpkeepScale>
+  <PLP_OverlayBonus>능률 보너스</PLP_OverlayBonus>
+  <PLP_Manifest_Tier>구현: {0} (정신력 증폭 {1}/{2}단계).</PLP_Manifest_Tier>
+  <PLP_Helmet_DivertStatDesc>정신 투영기를 지닌 착용자의 머리나 몸통에 대한 타격이 대신 팔다리로 향할 확률입니다. 품질에 따라 증가합니다.</PLP_Helmet_DivertStatDesc>
+  <PLP_Manifest_LevelLocked>{0}: 정신력 증폭 {1}단계 필요.</PLP_Manifest_LevelLocked>
+  <PLP_GizmoTip>초집중: {0}\n환영 유지비: {1}\n투영: {2} (능률 {3})\n최대: {4}\n\n유지비 미만이면 환영이 약해지고, 초과하면 강해집니다. 피해와 출혈은 초집중을 소모시키고, 명상과 휴식은 초집중을 회복시킵니다.</PLP_GizmoTip>
+  <PLP_GizmoRegen>재생</PLP_GizmoRegen>
+  <PLP_Ability_BloodCost>시전할 때마다 혈액 {0} 소모.</PLP_Ability_BloodCost>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}의 비취옥 건틀릿이 발사와 함께 날아갔습니다.</PLP_JenoCannon_Detached>
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}의 {0}(이)가 소멸했습니다.</PLP_Weapon_Dissipates>
+  <PLP_WeaponOverlayPsylink>정신력 증폭 {0}단계: 단계 보너스 {1}</PLP_WeaponOverlayPsylink>
+  <PLP_PsychicAmmo_BadWeapon>수류탄이나 발사기가 아닌 탄창식 무기가 필요합니다.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_GizmoRecovering>회복 중: {0}에서 복귀</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\n회복 중: 초집중이 {0}에 도달할 때까지 환영이 흐려진 상태로 유지됩니다.</PLP_GizmoTipRecovering>
+  <PLP_PhantomsCount>환영 {0}개</PLP_PhantomsCount>
+  <PLP_AlertFadingLabel>환영 흐려짐</PLP_AlertFadingLabel>
+  <PLP_Manifest_TechLocked>{0}: {1} 연구 필요.</PLP_Manifest_TechLocked>
+  <PLP_OverlayOver>{0} 위</PLP_OverlayOver>
+  <PLP_Manifest_Already>이미 손에 들고 있음</PLP_Manifest_Already>
+  <PLP_PsychicAmmo_CostFactor>{0} 탄약: 비용 ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_AlertFadingDesc>이 정착민들은 환영을 최대 강도로 유지할 초집중이 부족합니다.\n\n명상, 치료, 휴식을 하게 하십시오.</PLP_AlertFadingDesc>
+  <PLP_Manifest_PickCurrent>{0} (현재)</PLP_Manifest_PickCurrent>
+  <PLP_GizmoRegenTip>환영의 부상을 재생합니다.\n\n치유에 신경열과 초집중이 소모됩니다. 신경열이 가득 차거나 초집중이 바닥나면 일시 중지됩니다.</PLP_GizmoRegenTip>
+  <PLP_Manifest_NoHands>들 손이 없음</PLP_Manifest_NoHands>
+
+</LanguageData>

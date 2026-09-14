@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Surgical installation of the projector into the brain -->
-
   <RecipeDef ParentName="SurgeryInstallImplantBase">
     <defName>PLP_InstallProjector</defName>
     <label>install psy projector</label>

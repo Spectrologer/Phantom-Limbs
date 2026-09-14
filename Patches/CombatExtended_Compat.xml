@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Combat Extended: hits land harder and body parts bleed several times faster, so the
-       psyfocus drain is scaled back to keep the same feel. Also gives the items CE bulk stats. -->
-
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Combat Extended</li>
@@ -28,16 +25,14 @@
             <Bulk>1</Bulk>
           </value>
         </li>
-        <!-- CE asks every caster for AimingDelayFactor when a verb starts, psycasts included. The
-             stat is disabled for pawns who can't do violent work (Liches, ghosts), which CE turns
-             into a red error. Let it simply evaluate for them. -->
+
         <li Class="PatchOperationAdd">
           <xpath>/Defs/StatDef[defName="AimingDelayFactor"]</xpath>
           <value>
             <neverDisabled>true</neverDisabled>
           </value>
         </li>
-        <!-- Body cage: CE bulk, and armour on CE's scale (between a flak vest and plate). -->
+
         <li Class="PatchOperationAdd">
           <xpath>/Defs/ThingDef[defName="PLP_BodyCage"]/statBases</xpath>
           <value>
@@ -51,7 +46,7 @@
             <StuffEffectMultiplierArmor>1.0</StuffEffectMultiplierArmor>
           </value>
         </li>
-        <!-- Phantom helmet: CE's numbers for the simple helmet it is built like. -->
+
         <li Class="PatchOperationReplace">
           <xpath>/Defs/ThingDef[defName="PLP_Helmet"]/statBases/StuffEffectMultiplierArmor</xpath>
           <value>

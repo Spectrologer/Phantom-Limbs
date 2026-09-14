@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_PsychicAmmo_ToggleDesc>Se attivo, il caricatore resta pieno di colpi psichici; i colpi reali tornano nell&apos;inventario.\n\nOgni colpo sparato costa {0} psyfocus, {1} calore neurale e {2} perdita di sangue. L&apos;arma smette di sparare quando uno di questi si esaurisce e non porta mai la perdita di sangue oltre {3}.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_Helmet_DivertStat>Colpi deviati</PLP_Helmet_DivertStat>
+  <PLP_Efficiency>Efficienza</PLP_Efficiency>
+  <PLP_PhantomUpkeep>Mantenimento psyfocus</PLP_PhantomUpkeep>
+  <PLP_Settings_UpkeepScaleDesc>Scala tutto il mantenimento dei fantasmi: arti, parti, rivestimenti, arti di giada e armi manifestate. Predefinito 100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_JadeArm_Limp>Inerte: nessuno lo anima.</PLP_JadeArm_Limp>
+  <PLP_PsychicAmmo_Toggle>Proiettili psichici attivi?</PLP_PsychicAmmo_Toggle>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_Weapon_CostTip>Ogni uso: {0} psyfocus, {1} calore neurale, {2} sangue.</PLP_Weapon_CostTip>
+  <PLP_Blood_Float>-{0} sangue</PLP_Blood_Float>
+  <PLP_Manifest_NoTech>niente da manifestare con tecnologia {0}</PLP_Manifest_NoTech>
+  <PLP_GizmoLabel>Mantenimento fantasmi</PLP_GizmoLabel>
+  <PLP_PhantomCountOne>1 fantasma</PLP_PhantomCountOne>
+  <PLP_Settings_Reset>Ripristina predefinito</PLP_Settings_Reset>
+  <PLP_HandCannon_Tip>Esplode per {0} su {1} caselle (livello di psylink {2} di {3}).</PLP_HandCannon_Tip>
+  <PLP_FarPinch_Tip>Colpisce per {0} (livello di psylink {1} di {2}).</PLP_FarPinch_Tip>
+  <PLP_GizmoNoPhantoms>Nessun fantasma</PLP_GizmoNoPhantoms>
+  <PLP_Settings_UpkeepScale>Moltiplicatore di mantenimento: {0}</PLP_Settings_UpkeepScale>
+  <PLP_OverlayBonus>Bonus efficienza</PLP_OverlayBonus>
+  <PLP_Manifest_Tier>Manifesta: {0} (livello di psylink {1} di {2}).</PLP_Manifest_Tier>
+  <PLP_Helmet_DivertStatDesc>Probabilità che un colpo alla testa o al torso di chi indossa l&apos;elmo e ha un proiettore psichico finisca invece su un arto. Aumenta con la qualità.</PLP_Helmet_DivertStatDesc>
+  <PLP_Manifest_LevelLocked>{0}: richiede livello di psylink {1}.</PLP_Manifest_LevelLocked>
+  <PLP_GizmoTip>Psyfocus: {0}\nMantenimento fantasmi: {1}\nProiezione: {2} (efficienza {3})\nMassimo: {4}\n\nSotto il mantenimento, i fantasmi si indeboliscono; sopra, si rafforzano. Danni e sanguinamento consumano psyfocus; meditazione e riposo lo ripristinano.</PLP_GizmoTip>
+  <PLP_GizmoRegen>Rigenera</PLP_GizmoRegen>
+  <PLP_Ability_BloodCost>Costa {0} sangue per utilizzo.</PLP_Ability_BloodCost>
+  <PLP_JenoCannon_Detached>Il guanto di giada di {PAWN_nameDef} vola via con il colpo.</PLP_JenoCannon_Detached>
+  <PLP_Weapon_Dissipates>L&apos;arma di {PAWN_nameDef} ({0}) si dissolve.</PLP_Weapon_Dissipates>
+  <PLP_WeaponOverlayPsylink>Livello di psylink {0}: bonus di {1} stadi</PLP_WeaponOverlayPsylink>
+  <PLP_PsychicAmmo_BadWeapon>Richiede un&apos;arma con caricatore che non sia una granata o un lanciatore.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_GizmoRecovering>In recupero: ora a {0}</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\nIn recupero: i fantasmi restano sbiaditi finché lo psyfocus non raggiunge {0}.</PLP_GizmoTipRecovering>
+  <PLP_PhantomsCount>{0} fantasmi</PLP_PhantomsCount>
+  <PLP_AlertFadingLabel>Fantasmi in dissolvenza</PLP_AlertFadingLabel>
+  <PLP_Manifest_TechLocked>{0}: richiede la ricerca {1}.</PLP_Manifest_TechLocked>
+  <PLP_OverlayOver>oltre {0}</PLP_OverlayOver>
+  <PLP_Manifest_Already>già in mano</PLP_Manifest_Already>
+  <PLP_PsychicAmmo_CostFactor>Colpi {0}: costo ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_AlertFadingDesc>Questi coloni non hanno abbastanza psyfocus per mantenere i fantasmi a piena forza.\n\nFalli meditare, curare e riposare.</PLP_AlertFadingDesc>
+  <PLP_Manifest_PickCurrent>{0} (attuale)</PLP_Manifest_PickCurrent>
+  <PLP_GizmoRegenTip>Rigenera le ferite dei fantasmi.\n\nLa guarigione costa calore neurale e psyfocus. Si interrompe quando il calore è al massimo o lo psyfocus è esaurito.</PLP_GizmoRegenTip>
+  <PLP_Manifest_NoHands>nessuna mano per impugnarla</PLP_Manifest_NoHands>
+
+</LanguageData>

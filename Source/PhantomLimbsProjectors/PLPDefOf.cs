@@ -8,7 +8,6 @@ namespace PhantomLimbsProjectors
     {
         public static HediffDef PLP_Projector;
         public static HediffDef PLP_Manifestation;
-        public static HediffDef PLP_Anchor;
         public static StatDef PLP_UpkeepFactor;
 
         static PLPDefOf()

@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Body cage: a jade-set metal cuirass for a Wraith's now-unguarded organs. Anyone can wear it.
-       Its real gift is psychic: it lets the wearer bank far more neural heat and bleed it off slowly,
-       so a Wraith can throw several Mangles before the heat catches up with them. -->
-
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>PLP_BodyCage</defName>
     <label>body cage</label>

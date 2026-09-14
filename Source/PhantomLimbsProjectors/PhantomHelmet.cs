@@ -5,27 +5,12 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // ---------------------------------------------------------------------------------------
-    // Phantom helmet (PLP_Helmet.xml): on a wearer with a psy projector, a hit that
-    // would land on the head or torso (anything outside the limbs) can be pulled into a limb
-    // instead, where a phantom takes it; the chance follows the helmet's quality.
-    //
-    // Engine notes: only the pawn's own comps get the DamageInfo by reference (worn apparel sees
-    // a copy), so the redirect is a comp patched onto the human race
-    // (Patches/Core_PhantomHelmet.xml) that looks for a worn helmet on each hit. Where a hit
-    // lands is normally rolled later by the damage worker; the comp rolls it first with that same
-    // worker (so the odds are vanilla's, or Combat Extended's), then either keeps that part or
-    // moves the hit to a limb.
-    // ---------------------------------------------------------------------------------------
     public class PhantomHelmetExtension : DefModExtension
     {
-        // x = quality (0 awful .. 6 legendary), y = chance a head or torso hit is diverted.
         public SimpleCurve divertChanceByQuality;
 
-        // The limbs a hit can be moved into: any part of these, or further down them.
         public List<BodyPartDef> divertTo;
 
-        // Only a psy projector can pull a blow into a limb.
         public bool requiresProjector = true;
 
         public float Chance(Thing helmet)
@@ -115,7 +100,6 @@ namespace PhantomLimbsProjectors
             dinfo.SetHitPart(part);
         }
 
-        // Where the damage worker itself would put this hit.
         private static BodyPartRecord RollHitPart(DamageInfo dinfo, Pawn pawn)
         {
             if (ChooseHitPartMethod != null && dinfo.Def.Worker is DamageWorker_AddInjury worker)
@@ -125,7 +109,6 @@ namespace PhantomLimbsProjectors
             return null;
         }
 
-        // An outer part of a limb, the bigger ones likelier, the way vanilla weighs a hit.
         private static BodyPartRecord RandomLimbPart(Pawn pawn, PhantomHelmetExtension ext)
         {
             List<BodyPartRecord> limbs = new List<BodyPartRecord>();
@@ -140,7 +123,6 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // On the helmet: its divert chance on the info card.
     public class CompProperties_PhantomHelmetInfo : CompProperties
     {
         public CompProperties_PhantomHelmetInfo()

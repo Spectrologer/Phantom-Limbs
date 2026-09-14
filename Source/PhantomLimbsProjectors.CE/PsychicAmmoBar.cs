@@ -7,21 +7,11 @@ using Verse;
 
 namespace PhantomLimbsProjectors.CE
 {
-    // While a gun running on psychic bullets is selected, its ammo bar is a pulsing purple.
-    //
-    // CE's ammo bar is a vanilla slider gizmo, rebuilt every frame, and every slider without its
-    // own colour paints from one shared vanilla texture. The bar can't be given a colour of its
-    // own, so the shared texture is recoloured instead: each frame, just before the gizmo grid
-    // draws (Patch_GizmoGridDrawer_DrawGizmoGrid), it is tinted if every selected pawn that shows
-    // an ammo bar is firing psychic rounds, and put back to vanilla's colour otherwise. Mixed
-    // selections stay vanilla.
     [StaticConstructorOnStartup]
     public static class PsychicAmmoBar
     {
         private static readonly Texture2D BarTex;
         private static readonly Texture2D BarHighlightTex;
-        // The opportunistic-reload marker on the bar: vanilla's pale green, which stood out
-        // against the purple.
         private static readonly Texture2D DragBarTex;
         private static readonly Color BarOriginal;
         private static readonly Color BarHighlightOriginal;
@@ -85,8 +75,6 @@ namespace PhantomLimbsProjectors.CE
             Color color = Color.Lerp(props.barColor, props.barPulseColor, t);
             Paint(BarTex, color);
             Paint(BarHighlightTex, Color.Lerp(color, Color.white, 0.2f));
-            // The marker has to stay readable against the bar it sits on, so it takes the pulse
-            // colour lightened rather than the bar colour itself.
             if (DragBarTex != null)
             {
                 Paint(DragBarTex, Color.Lerp(props.barPulseColor, Color.white, 0.45f));
@@ -94,8 +82,6 @@ namespace PhantomLimbsProjectors.CE
             tinted = true;
         }
 
-        // The psychic ammo comp of a selected pawn, when every selected pawn with an ammo bar is
-        // firing psychic rounds; null otherwise.
         private static HediffComp_PhantomAmmo SelectedPsychic()
         {
             if (Find.Selector == null || WorldRendererUtility.WorldSelected)

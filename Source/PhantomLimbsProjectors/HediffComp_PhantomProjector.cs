@@ -5,17 +5,10 @@ using Verse.Sound;
 
 namespace PhantomLimbsProjectors
 {
-    // The projector implant. Every tick interval it projects phantom limbs over missing
-    // arms/legs (and, for phantom-blood pawns, phantom body parts over missing vital parts),
-    // keeps the death-preventing anchor in step with psyfocus, scales every phantom's strength
-    // from psyfocus and psychic sensitivity, and regenerates injuries on them.
     public class HediffComp_PhantomProjector : HediffComp
     {
-        // Recovery latch: set when non-vital phantoms fade out, cleared once psyfocus would put
-        // them back at the release severity. Holds them at 0% in between.
         private bool recovering;
 
-        // Player toggle: whether phantoms knit their injuries back (costs neural heat).
         public bool regenerate = true;
 
         public HediffCompProperties_PhantomProjector Props => (HediffCompProperties_PhantomProjector)props;
@@ -27,8 +20,6 @@ namespace PhantomLimbsProjectors
             return (pawn.health?.hediffSet?.GetFirstHediffOfDef(PLPDefOf.PLP_Projector) as HediffWithComps)?.TryGetComp<HediffComp_PhantomProjector>();
         }
 
-        // Grown by the inborn psy projector gene rather than implanted: it goes when the gene does,
-        // and that takes nothing else with it.
         public bool inborn;
 
         public override void CompExposeData()
@@ -56,8 +47,6 @@ namespace PhantomLimbsProjectors
 
             PhantomProjection.ProjectLimbs(Pawn, Props.projectableParts, PLPDefOf.PLP_Manifestation);
             PhantomProjection.ProjectMapped(Pawn, Props.minorParts);
-            // The Projector's trick: phantoms over prosthetics. Overlays that are no longer
-            // allowed remove themselves.
             if (PhantomProjection.CanOverlay(Pawn, Props))
             {
                 PhantomProjection.OverlayProsthetics(Pawn, Props);
@@ -91,7 +80,6 @@ namespace PhantomLimbsProjectors
             }
         }
 
-        // Every hit strains the projection: drain psyfocus in proportion to damage taken.
         public override void Notify_PawnPostApplyDamage(DamageInfo dinfo, float totalDamageDealt)
         {
             base.Notify_PawnPostApplyDamage(dinfo, totalDamageDealt);
@@ -134,12 +122,6 @@ namespace PhantomLimbsProjectors
         public override void CompPostPostRemoved()
         {
             base.CompPostPostRemoved();
-            Hediff anchor = Pawn.health?.hediffSet?.GetFirstHediffOfDef(PLPDefOf.PLP_Anchor);
-            if (anchor != null)
-            {
-                Pawn.health.RemoveHediff(anchor);
-            }
-            // Torn loose from a living head: the needles take the brain with them.
             if (Props.lethalOnRemoval && !inborn && !Pawn.Dead && !Pawn.Destroyed)
             {
                 Pawn pawn = Pawn;

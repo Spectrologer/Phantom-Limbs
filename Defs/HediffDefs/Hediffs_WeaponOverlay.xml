@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Weapon overlay (Projectors only): a phantom laid over a jade weapon in hand (the jade bow, or
-       a knife or club made of jade). A hediff on the wielder, scaled by the projector like every
-       phantom, with the combat stats on its stages: melee damage, melee hit chance, aiming time and
-       ranged cooldown. Every psylink level above the first reads the ladder 0.1 higher. Upkeep 8%. -->
-
   <HediffDef>
     <defName>PLP_WeaponOverlayManifestation</defName>
     <label>phantom weapon overlay</label>

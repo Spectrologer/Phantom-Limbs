@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PsychicMonosword.tools.1.label>劍尖</PLP_PsychicMonosword.tools.1.label>
+  <PLP_FingerSmg.tools.0.label>手</PLP_FingerSmg.tools.0.label>
+  <PLP_PsychicPersonaMonosword.tools.2.label>劍刃</PLP_PsychicPersonaMonosword.tools.2.label>
+  <PLP_FingerSniper.label>指槍(蓄能)</PLP_FingerSniper.label>
+  <PLP_PsychicPersonaMonosword.description>顯現的單分子劍(羈絆武器)，比單分子劍更快。割傷與刺傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級9。</PLP_PsychicPersonaMonosword.description>
+  <PLP_Helmet.label>幻影頭盔</PLP_Helmet.label>
+  <PLP_PsychicPersonaMonosword.tools.1.label>劍尖</PLP_PsychicPersonaMonosword.tools.1.label>
+  <PLP_Projector.label>心靈投射器</PLP_Projector.label>
+  <PLP_Mask.label>幻影面具</PLP_Mask.label>
+  <PLP_Proj_JenoCannonFive.label>傑諾砲彈</PLP_Proj_JenoCannonFive.label>
+  <PLP_PsychicIkwa.description>顯現的短矛。刺傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級1。</PLP_PsychicIkwa.description>
+  <PLP_Proj_JenoCannonThree.label>傑諾砲彈</PLP_Proj_JenoCannonThree.label>
+  <PLP_PsychicMace.tools.0.label>錘頭</PLP_PsychicMace.tools.0.label>
+  <PLP_FingerPistol.label>指槍</PLP_FingerPistol.label>
+  <PLP_PsychicGladius.description>顯現的短劍。割傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級3。</PLP_PsychicGladius.description>
+  <PLP_PsychicPersonaMonosword.tools.0.label>劍柄</PLP_PsychicPersonaMonosword.tools.0.label>
+  <PLP_PsychicGladius.tools.0.label>劍鋒</PLP_PsychicGladius.tools.0.label>
+  <PLP_FingerShotgun.description>指槍，發射一次無視護甲的重型散射，射程極近。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerShotgun.description>
+  <PLP_FingerPistol.description>指槍，發射無視護甲的翡翠彈丸，射程短。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerPistol.description>
+  <PLP_BodyCage.description>鑲嵌翡翠的金屬胸甲。可容納多得多的神經熱，但消散較慢。</PLP_BodyCage.description>
+  <PLP_JadeGauntlet.label>翡翠手甲</PLP_JadeGauntlet.label>
+  <PLP_FingerSniper.tools.0.label>手</PLP_FingerSniper.tools.0.label>
+  <PLP_Helmet.description>鑲嵌翡翠的金屬頭盔。若佩戴者裝有心靈投射器，頭部或軀幹受到的攻擊可轉移至肢體；品質越好，機率越高。</PLP_Helmet.description>
+  <PLP_FingerSniper.description>指槍，經長時間瞄準後發射一發無視護甲的重彈，射程遠。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerSniper.description>
+  <PLP_PsychicMonosword.description>顯現的單分子劍。割傷與刺傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級7。</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.2.label>劍刃</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicMonosword.tools.0.label>劍柄</PLP_PsychicMonosword.tools.0.label>
+  <PLP_FingerShotgun.label>指槍(散射)</PLP_FingerShotgun.label>
+  <PLP_PsychicMonosword.label>心靈單分子劍</PLP_PsychicMonosword.label>
+  <PLP_Bullet_Finger.label>指槍彈</PLP_Bullet_Finger.label>
+  <PLP_JadeGauntlet.description>翡翠製的義手。任何人都能安裝，但只有投射者能驅動並使用它；裝在其他人身上則無力垂下。無法移除。</PLP_JadeGauntlet.description>
+  <PLP_PsychicGladius.label>心靈短劍</PLP_PsychicGladius.label>
+  <PLP_Bullet_Sniper.label>蓄能指槍彈</PLP_Bullet_Sniper.label>
+  <PLP_PsychicPersonaMonosword.label>心靈單分子劍(羈絆武器)</PLP_PsychicPersonaMonosword.label>
+  <PLP_BodyCage.label>軀體籠甲</PLP_BodyCage.label>
+  <PLP_PsychicMace.label>心靈錘子</PLP_PsychicMace.label>
+  <PLP_FingerSmg.label>指槍(連發)</PLP_FingerSmg.label>
+  <PLP_Mask.description>翡翠與金屬製的面具，可降低幻影維持消耗。品質越好，效果越強。</PLP_Mask.description>
+  <PLP_Proj_JenoCannon.label>傑諾砲彈</PLP_Proj_JenoCannon.label>
+  <PLP_FingerMinigun.label>指槍(風暴)</PLP_FingerMinigun.label>
+  <PLP_PsychicMace.description>顯現的錘子。鈍擊；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級2。</PLP_PsychicMace.description>
+  <PLP_PsychicIkwa.label>心靈短矛</PLP_PsychicIkwa.label>
+  <PLP_FingerPistol.tools.0.label>手</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerShotgun.tools.0.label>手</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSmg.description>指槍，發射無視護甲的三連發，射程短。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerSmg.description>
+  <PLP_PsychicIkwa.tools.0.label>端部</PLP_PsychicIkwa.tools.0.label>
+  <PLP_FingerMinigun.tools.0.label>手</PLP_FingerMinigun.tools.0.label>
+  <PLP_Projector.description>環繞頭骨佩戴的翡翠環帶，以細針穿入骨頭。安裝後會投射幻影以取代失去的肢體與部位。無法移除；移除會導致佩戴者死亡。</PLP_Projector.description>
+  <PLP_FingerMinigun.description>指槍，每輪連射噴出二十發無視護甲的弱彈。每次射擊消耗少量精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerMinigun.description>
+  <PLP_Bullet_Spray.label>指槍火花</PLP_Bullet_Spray.label>
+  <PLP_Bullet_Shot.label>指槍散射</PLP_Bullet_Shot.label>
+
+</LanguageData>

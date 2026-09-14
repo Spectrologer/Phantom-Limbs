@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- The mod's own research tab. Psy projection is the root; everything else hangs off it in
-       three branches, plus the masks:
-
-         psy projection ─┬─ ballistic projection   the jade gauntlet and its guns
-                         ├─ animation              the jade arm and the jaws of life
-                         ├─ body casings           the phantom helmet and the body cage
-                         └─ phantom masks          the phantom mask
-
-       Simple mode keeps the tab, psy projection, ballistic projection, body casings and the
-       masks, and removes animation with the arm and jaws it unlocks
-       (Patches/Settings_SimpleMode.xml). -->
-
   <ResearchTabDef>
     <defName>PLP_Research</defName>
     <label>phantom limbs</label>
@@ -42,8 +30,6 @@
     </generalRules>
   </ResearchProjectDef>
 
-  <!-- Branch: ballistic projection. The gauntlet and the guns it manifests. -->
-
   <ResearchProjectDef>
     <defName>PLP_BallisticProjection</defName>
     <label>ballistic projection</label>
@@ -67,9 +53,6 @@
       </rulesStrings>
     </generalRules>
   </ResearchProjectDef>
-
-  <!-- Branch: body casings. Worn jade and iron: the helmet that moves a hit into a limb, and the
-       cage that banks neural heat. Needs a smith. -->
 
   <ResearchProjectDef>
     <defName>PLP_BodyCasings</defName>

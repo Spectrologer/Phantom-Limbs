@@ -4,20 +4,12 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // Sits next to the vanilla psyfocus gizmo and says what that psyfocus is holding up:
-    // a bar of current psyfocus with the upkeep line and anchor line marked on it, the
-    // projection state, and a full breakdown on hover.
     [StaticConstructorOnStartup]
     public class Gizmo_PhantomStatus : Gizmo
     {
         private static readonly Texture2D BarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.45f, 0.3f, 0.7f));
         private static readonly Texture2D EmptyBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.03f, 0.035f, 0.05f));
         private static readonly Texture2D UpkeepMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.95f, 0.95f, 0.95f));
-        private static readonly Texture2D AnchorMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.95f, 0.6f, 0.2f));
-        private static readonly Texture2D DeathMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.9f, 0.15f, 0.15f));
-        // A ceiling, not a death line: the Wraith's and the Lich's psyfocus caps.
-        private static readonly Texture2D CapMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.45f, 0.75f, 1f));
-        private static readonly Texture2D TulpaMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.4f, 0.85f, 0.55f));
 
         private readonly Pawn pawn;
         private readonly HediffCompProperties_PhantomProjector props;
@@ -49,7 +41,6 @@ namespace PhantomLimbsProjectors
             Widgets.Label(new Rect(inner.x, inner.y, inner.width, 16f), "PLP_GizmoLabel".Translate());
             if (comp != null)
             {
-                // "Regen [x]" in the top-right corner.
                 Rect checkbox = new Rect(inner.xMax - 16f, inner.y, 16f, 16f);
                 Rect label = new Rect(checkbox.x - 44f, inner.y, 42f, 16f);
                 Text.Anchor = TextAnchor.MiddleRight;
@@ -70,12 +61,6 @@ namespace PhantomLimbsProjectors
             {
                 DrawMark(bar, status.upkeep, UpkeepMarkTex);
             }
-            bool vital = PhantomProjection.VitalPhantomsLethal(pawn);
-            float diesBelow = vital ? PhantomProjection.PsyfocusForSeverity(status, props.recoveryLatchSeverity) : 0f;
-            if (vital)
-            {
-                DrawMark(bar, diesBelow, DeathMarkTex);
-            }
             Text.Anchor = TextAnchor.MiddleCenter;
             Widgets.Label(bar, status.psyfocus.ToStringPercent() + " / " + status.upkeep.ToStringPercent());
             Text.Anchor = TextAnchor.UpperLeft;
@@ -93,10 +78,6 @@ namespace PhantomLimbsProjectors
             else
             {
                 line = "PLP_GizmoState".Translate(stage?.label ?? "", Efficiency(stage).ToStringPercent());
-            }
-            if (vital)
-            {
-                line += "\n" + "PLP_GizmoDiesBelow".Translate(diesBelow.ToStringPercent());
             }
             Widgets.Label(new Rect(inner.x, inner.y + 38f, inner.width, 30f), line);
             Text.Font = GameFont.Small;
@@ -132,11 +113,6 @@ namespace PhantomLimbsProjectors
             {
                 tip += "PLP_GizmoTipRecovering".Translate(
                     PhantomProjection.PsyfocusForSeverity(status, props.recoveryReleaseSeverity).ToStringPercent());
-            }
-            if (PhantomProjection.VitalPhantomsLethal(pawn))
-            {
-                tip += "PLP_GizmoTipDiesBelow".Translate(
-                    PhantomProjection.PsyfocusForSeverity(status, props.recoveryLatchSeverity).ToStringPercent());
             }
             return tip;
         }

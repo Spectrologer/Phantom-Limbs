@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_AmputateLimb.description>切除健康的手臂或腿，以便心灵投射器用幻影替代。</PLP_AmputateLimb.description>
+  <PLP_InstallJadeGauntlet.description>安装翡翠护手以替代一只手。无法移除。</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallProjector.label>安装心灵投射器</PLP_InstallProjector.label>
+  <PLP_InstallJadeGauntlet.jobString>正在安装翡翠护手。</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.description>将心灵投射器安装到大脑中。</PLP_InstallProjector.description>
+  <PLP_AmputateLimb.jobString>正在截肢。</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>安装翡翠护手</PLP_InstallJadeGauntlet.label>
+  <PLP_AmputateLimb.label>截肢</PLP_AmputateLimb.label>
+  <PLP_InstallProjector.jobString>正在安装心灵投射器。</PLP_InstallProjector.jobString>
+
+</LanguageData>

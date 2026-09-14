@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_UpkeepFactor.label>환영 유지비</PLP_UpkeepFactor.label>
+  <PLP_UpkeepFactor.description>이 인물의 환영을 유지하는 데 필요한 초집중의 배율입니다. 낮을수록 좋습니다.</PLP_UpkeepFactor.description>
+
+</LanguageData>

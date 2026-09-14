@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_OverlayManifestation.description>Fantasma sovrapposto a una protesi, ne aumenta l&apos;efficienza in base a psyfocus e sensibilità psichica. Richiede mantenimento. Solo per Proiettori.</PLP_OverlayManifestation.description>
+  <PLP_Manifestation.stages.5.label>costante</PLP_Manifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.5.label>costante</PLP_EyeManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.0.label>sbiadito</PLP_FeatureManifestation.stages.0.label>
+  <PLP_Manifestation.stages.11.label>ardente</PLP_Manifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.2.label>tremolante</PLP_EyeManifestation.stages.2.label>
+  <PLP_Manifestation.stages.10.label>ardente</PLP_Manifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>travolgente</PLP_WeaponOverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.stages.5.label>costante</PLP_JadeGauntlet.stages.5.label>
+  <PLP_OverlayManifestation.stages.10.label>ardente</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.label>rivestimento fantasma</PLP_OverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>ardente</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.2.label>tremolante</PLP_PartManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>instabile</PLP_FeatureManifestation.stages.3.label>
+  <PLP_Projector.description>Impianto cerebrale di giada. Proietta fantasmi al posto di arti e parti del corpo perduti (mai organi interni); la loro forza dipende da psyfocus e sensibilità psichica. Il portatore è un Proiettore. Non può essere rimosso; strapparlo uccide il portatore.</PLP_Projector.description>
+  <PLP_JadeGauntlet.label>guanto di giada</PLP_JadeGauntlet.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>intenso</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_PartManifestation.label>parte fantasma</PLP_PartManifestation.label>
+  <PLP_Manifestation.stages.13.label>travolgente</PLP_Manifestation.stages.13.label>
+  <PLP_JadeGauntlet.labelNoun>un guanto di giada</PLP_JadeGauntlet.labelNoun>
+  <PLP_Manifestation.stages.3.label>instabile</PLP_Manifestation.stages.3.label>
+  <PLP_PartManifestation.stages.13.label>travolgente</PLP_PartManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.10.label>ardente</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.13.label>travolgente</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.stages.4.label>stabile</PLP_PartManifestation.stages.4.label>
+  <PLP_Projector.label>proiettore psichico</PLP_Projector.label>
+  <PLP_EyeManifestation.label>occhio fantasma</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Sostituto proiettato di un occhio perduto. Può essere ferito. Costa più mantenimento di quanto suggeriscano le sue dimensioni.</PLP_EyeManifestation.description>
+  <PLP_OverlayManifestation.stages.6.label>vivido</PLP_OverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.description>Sostituto proiettato di una parte del corpo perduta. Può essere ferito. La forza dipende da psyfocus e sensibilità psichica.</PLP_PartManifestation.description>
+  <PLP_WeaponOverlayManifestation.label>rivestimento fantasma dell&apos;arma</PLP_WeaponOverlayManifestation.label>
+  <PLP_Manifestation.stages.7.label>vivido</PLP_Manifestation.stages.7.label>
+  <PLP_PartManifestation.stages.9.label>intenso</PLP_PartManifestation.stages.9.label>
+  <PLP_Manifestation.stages.2.label>tremolante</PLP_Manifestation.stages.2.label>
+  <PLP_JadeGauntlet.stages.4.label>stabile</PLP_JadeGauntlet.stages.4.label>
+  <PLP_OverlayManifestation.stages.9.label>intenso</PLP_OverlayManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.7.label>vivido</PLP_EyeManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.4.label>stabile</PLP_FeatureManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.description>Fantasma sovrapposto all&apos;arma in mano a un Proiettore: colpi più forti, mira più rapida e tiri più veloci, crescenti con psyfocus e livello di psylink. Richiede mantenimento. Termina quando l&apos;arma lascia la mano.</PLP_WeaponOverlayManifestation.description>
+  <PLP_OverlayManifestation.stages.2.label>tremolante</PLP_OverlayManifestation.stages.2.label>
+  <PLP_FeatureManifestation.label>parte fantasma minore</PLP_FeatureManifestation.label>
+  <PLP_OverlayManifestation.labelNoun>un rivestimento fantasma</PLP_OverlayManifestation.labelNoun>
+  <PLP_Manifestation.stages.12.label>travolgente</PLP_Manifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>travolgente</PLP_FeatureManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.1.label>tenue</PLP_EyeManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.11.label>ardente</PLP_FeatureManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.7.label>vivido</PLP_OverlayManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.0.label>sbiadito</PLP_PartManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>tenue</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_Manifestation.stages.6.label>vivido</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.8.label>intenso</PLP_Manifestation.stages.8.label>
+  <PLP_FeatureManifestation.labelNoun>una parte fantasma minore</PLP_FeatureManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.6.label>vivido</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.8.label>intenso</PLP_PartManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.7.label>vivido</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.description>Sostituto proiettato di una piccola parte perduta (dito, dito del piede, naso, lingua). Può essere ferito. Mantenimento basso.</PLP_FeatureManifestation.description>
+  <PLP_PartManifestation.stages.6.label>vivido</PLP_PartManifestation.stages.6.label>
+  <PLP_Manifestation.stages.0.label>sbiadito</PLP_Manifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.5.label>costante</PLP_FeatureManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>vivido</PLP_EyeManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.3.label>instabile</PLP_PartManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.6.label>vivido</PLP_FeatureManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.3.label>instabile</PLP_OverlayManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>stabile</PLP_EyeManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.1.label>tenue</PLP_PartManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.8.label>intenso</PLP_FeatureManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>travolgente</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>stabile</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.10.label>ardente</PLP_FeatureManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.12.label>travolgente</PLP_EyeManifestation.stages.12.label>
+  <PLP_JadeGauntlet.stages.1.label>tenue</PLP_JadeGauntlet.stages.1.label>
+  <PLP_EyeManifestation.labelNoun>un occhio fantasma</PLP_EyeManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.13.label>travolgente</PLP_OverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.description>Mano protesica di giada. Chiunque può farsela installare, ma solo un Proiettore può animarla e usarla; su chiunque altro pende inerte. Non può essere rimossa.</PLP_JadeGauntlet.description>
+  <PLP_Manifestation.stages.9.label>intenso</PLP_Manifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>ardente</PLP_PartManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.9.label>intenso</PLP_EyeManifestation.stages.9.label>
+  <PLP_Manifestation.description>Sostituto proiettato di un arto perduto. Può essere ferito. La forza dipende da psyfocus e sensibilità psichica.</PLP_Manifestation.description>
+  <PLP_Projector.labelNoun>un proiettore psichico</PLP_Projector.labelNoun>
+  <PLP_JadeGauntlet.stages.3.label>instabile</PLP_JadeGauntlet.stages.3.label>
+  <PLP_EyeManifestation.stages.3.label>instabile</PLP_EyeManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>stabile</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>costante</PLP_OverlayManifestation.stages.5.label>
+  <PLP_JadeGauntlet.stages.7.label>ardente</PLP_JadeGauntlet.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>instabile</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>stabile</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.1.label>tenue</PLP_Manifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.1.label>tenue</PLP_FeatureManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>tremolante</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.0.label>sbiadito</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.8.label>intenso</PLP_OverlayManifestation.stages.8.label>
+  <PLP_PartManifestation.labelNoun>una parte fantasma</PLP_PartManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.9.label>intenso</PLP_FeatureManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>costante</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_Manifestation.label>arto fantasma</PLP_Manifestation.label>
+  <PLP_OverlayManifestation.stages.1.label>tenue</PLP_OverlayManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.11.label>ardente</PLP_PartManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>vivido</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.2.label>tremolante</PLP_FeatureManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.11.label>ardente</PLP_EyeManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>travolgente</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.0.label>sbiadito</PLP_OverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>intenso</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_JadeGauntlet.stages.0.label>inerte</PLP_JadeGauntlet.stages.0.label>
+  <PLP_EyeManifestation.stages.8.label>intenso</PLP_EyeManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.12.label>travolgente</PLP_PartManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.0.label>sbiadito</PLP_EyeManifestation.stages.0.label>
+  <PLP_JadeGauntlet.stages.2.label>tremolante</PLP_JadeGauntlet.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>ardente</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.12.label>travolgente</PLP_FeatureManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.11.label>ardente</PLP_OverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.5.label>costante</PLP_PartManifestation.stages.5.label>
+  <PLP_Manifestation.labelNoun>un arto fantasma</PLP_Manifestation.labelNoun>
+  <PLP_JadeGauntlet.stages.6.label>vivido</PLP_JadeGauntlet.stages.6.label>
+  <PLP_WeaponOverlayManifestation.labelNoun>un rivestimento fantasma dell&apos;arma</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_PartManifestation.stages.7.label>vivido</PLP_PartManifestation.stages.7.label>
+
+</LanguageData>

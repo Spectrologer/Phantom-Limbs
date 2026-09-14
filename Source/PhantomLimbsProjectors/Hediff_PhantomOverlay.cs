@@ -2,10 +2,6 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // A phantom laid over a prosthetic rather than in place of a lost part. Not an added part
-    // itself: it sits on the same part as the prosthetic and its stage's partEfficiencyOffset
-    // is added to the prosthetic's efficiency by the game. Scaled with every other phantom.
-    // Dissolves when the prosthetic under it goes, or when the bearer is no longer a Projector.
     public class Hediff_PhantomOverlay : HediffWithComps
     {
         public override bool ShouldRemove

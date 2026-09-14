@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_ManifestFinger.label>显化远程武器</PLP_ManifestFinger.label>
+  <PLP_ManifestKnife.label>显化近战武器</PLP_ManifestKnife.label>
+  <PLP_JenoCannon.label>杰诺炮</PLP_JenoCannon.label>
+  <PLP_ManifestKnife.description>在手中显化一把心灵近战武器。每次挥击消耗少量精神力；显化消耗血液；持有时增加幻影维持。更多武器随启灵等级和研究解锁。</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.description>显化一把发射翡翠弹丸的指枪。每次射击消耗精神力、心灵熵和血液；持有时增加幻影维持。更多枪械随启灵等级和研究解锁。</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.description>向目标发射一只翡翠护手，命中时爆炸。护手落在目标附近，可重新安装。消耗大量精神力、心灵熵和血液。随启灵等级增强，最高5级。</PLP_JenoCannon.description>
+
+</LanguageData>

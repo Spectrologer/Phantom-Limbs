@@ -4,10 +4,8 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    // Put on apparel: how much of the wearer's phantom upkeep it removes, by quality.
     public class PhantomMaskExtension : DefModExtension
     {
-        // x = QualityCategory (0 awful .. 6 legendary), y = fraction of upkeep removed.
         public SimpleCurve reductionByQuality;
 
         public float Reduction(Thing apparel)
@@ -24,8 +22,6 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    // Lives on the PLP_UpkeepFactor stat: every worn piece with a PhantomMaskExtension
-    // multiplies the factor down by its quality-scaled reduction.
     public class StatPart_PhantomMask : StatPart
     {
         public override void TransformValue(StatRequest req, ref float val)

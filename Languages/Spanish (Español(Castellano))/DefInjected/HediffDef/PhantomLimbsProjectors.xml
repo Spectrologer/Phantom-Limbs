@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_OverlayManifestation.description>Fantasma superpuesto a una prótesis que aumenta su eficacia según el psifoco y la sensibilidad psíquica. Cuesta mantenimiento. Solo para Proyectores.</PLP_OverlayManifestation.description>
+  <PLP_Manifestation.stages.5.label>firme</PLP_Manifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.5.label>firme</PLP_EyeManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.0.label>evanescente</PLP_FeatureManifestation.stages.0.label>
+  <PLP_Manifestation.stages.11.label>ardiente</PLP_Manifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.2.label>parpadeante</PLP_EyeManifestation.stages.2.label>
+  <PLP_Manifestation.stages.10.label>ardiente</PLP_Manifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>incontenible</PLP_WeaponOverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.stages.5.label>firme</PLP_JadeGauntlet.stages.5.label>
+  <PLP_OverlayManifestation.stages.10.label>ardiente</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.label>capa fantasma</PLP_OverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>ardiente</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.2.label>parpadeante</PLP_PartManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>inestable</PLP_FeatureManifestation.stages.3.label>
+  <PLP_Projector.description>Implante cerebral de jade. Proyecta fantasmas en lugar de extremidades y partes del cuerpo perdidas (nunca órganos internos); su fuerza depende del psifoco y la sensibilidad psíquica. Su portador es un Proyector. No se puede extraer; arrancarlo mata al portador.</PLP_Projector.description>
+  <PLP_JadeGauntlet.label>guantelete de jade</PLP_JadeGauntlet.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>potente</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_PartManifestation.label>parte fantasma</PLP_PartManifestation.label>
+  <PLP_Manifestation.stages.13.label>incontenible</PLP_Manifestation.stages.13.label>
+  <PLP_JadeGauntlet.labelNoun>un guantelete de jade</PLP_JadeGauntlet.labelNoun>
+  <PLP_Manifestation.stages.3.label>inestable</PLP_Manifestation.stages.3.label>
+  <PLP_PartManifestation.stages.13.label>incontenible</PLP_PartManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.10.label>ardiente</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.13.label>incontenible</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.stages.4.label>estable</PLP_PartManifestation.stages.4.label>
+  <PLP_Projector.label>psiproyector</PLP_Projector.label>
+  <PLP_EyeManifestation.label>ojo fantasma</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Sustituto proyectado de un ojo perdido. Puede sufrir heridas. Cuesta más mantenimiento del que sugiere su tamaño.</PLP_EyeManifestation.description>
+  <PLP_OverlayManifestation.stages.6.label>vivaz</PLP_OverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.description>Sustituto proyectado de una parte del cuerpo perdida. Puede sufrir heridas. Su fuerza depende del psifoco y la sensibilidad psíquica.</PLP_PartManifestation.description>
+  <PLP_WeaponOverlayManifestation.label>capa fantasma de arma</PLP_WeaponOverlayManifestation.label>
+  <PLP_Manifestation.stages.7.label>vivaz</PLP_Manifestation.stages.7.label>
+  <PLP_PartManifestation.stages.9.label>potente</PLP_PartManifestation.stages.9.label>
+  <PLP_Manifestation.stages.2.label>parpadeante</PLP_Manifestation.stages.2.label>
+  <PLP_JadeGauntlet.stages.4.label>estable</PLP_JadeGauntlet.stages.4.label>
+  <PLP_OverlayManifestation.stages.9.label>potente</PLP_OverlayManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.7.label>vivaz</PLP_EyeManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.4.label>estable</PLP_FeatureManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.description>Fantasma superpuesto al arma en la mano de un Proyector: golpes más fuertes, apuntado y disparo más rápidos, que aumentan con el psifoco y el nivel de psienlace. Cuesta mantenimiento. Termina cuando el arma sale de la mano.</PLP_WeaponOverlayManifestation.description>
+  <PLP_OverlayManifestation.stages.2.label>parpadeante</PLP_OverlayManifestation.stages.2.label>
+  <PLP_FeatureManifestation.label>rasgo fantasma</PLP_FeatureManifestation.label>
+  <PLP_OverlayManifestation.labelNoun>una capa fantasma</PLP_OverlayManifestation.labelNoun>
+  <PLP_Manifestation.stages.12.label>incontenible</PLP_Manifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>incontenible</PLP_FeatureManifestation.stages.13.label>
+  <PLP_EyeManifestation.stages.1.label>tenue</PLP_EyeManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.11.label>ardiente</PLP_FeatureManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.7.label>vivaz</PLP_OverlayManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.0.label>evanescente</PLP_PartManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>tenue</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_Manifestation.stages.6.label>vivaz</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.8.label>potente</PLP_Manifestation.stages.8.label>
+  <PLP_FeatureManifestation.labelNoun>un rasgo fantasma</PLP_FeatureManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.6.label>vivaz</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.8.label>potente</PLP_PartManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.7.label>vivaz</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.description>Sustituto proyectado de una parte pequeña perdida (dedo, dedo del pie, nariz, lengua). Puede sufrir heridas. Mantenimiento bajo.</PLP_FeatureManifestation.description>
+  <PLP_PartManifestation.stages.6.label>vivaz</PLP_PartManifestation.stages.6.label>
+  <PLP_Manifestation.stages.0.label>evanescente</PLP_Manifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.5.label>firme</PLP_FeatureManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>vivaz</PLP_EyeManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.3.label>inestable</PLP_PartManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.6.label>vivaz</PLP_FeatureManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.3.label>inestable</PLP_OverlayManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>estable</PLP_EyeManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.1.label>tenue</PLP_PartManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.8.label>potente</PLP_FeatureManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>incontenible</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>estable</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.10.label>ardiente</PLP_FeatureManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.12.label>incontenible</PLP_EyeManifestation.stages.12.label>
+  <PLP_JadeGauntlet.stages.1.label>tenue</PLP_JadeGauntlet.stages.1.label>
+  <PLP_EyeManifestation.labelNoun>un ojo fantasma</PLP_EyeManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.13.label>incontenible</PLP_OverlayManifestation.stages.13.label>
+  <PLP_JadeGauntlet.description>Mano protésica de jade. Cualquiera puede llevarla implantada, pero solo un Proyector puede animarla y usarla; en otra persona cuelga inerte. No se puede extraer.</PLP_JadeGauntlet.description>
+  <PLP_Manifestation.stages.9.label>potente</PLP_Manifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>ardiente</PLP_PartManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.9.label>potente</PLP_EyeManifestation.stages.9.label>
+  <PLP_Manifestation.description>Sustituto proyectado de un miembro perdido. Puede sufrir heridas. Su fuerza depende del psifoco y la sensibilidad psíquica.</PLP_Manifestation.description>
+  <PLP_Projector.labelNoun>un psiproyector</PLP_Projector.labelNoun>
+  <PLP_JadeGauntlet.stages.3.label>inestable</PLP_JadeGauntlet.stages.3.label>
+  <PLP_EyeManifestation.stages.3.label>inestable</PLP_EyeManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>estable</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>firme</PLP_OverlayManifestation.stages.5.label>
+  <PLP_JadeGauntlet.stages.7.label>ardiente</PLP_JadeGauntlet.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>inestable</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>estable</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.1.label>tenue</PLP_Manifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.1.label>tenue</PLP_FeatureManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>parpadeante</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.0.label>evanescente</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.8.label>potente</PLP_OverlayManifestation.stages.8.label>
+  <PLP_PartManifestation.labelNoun>una parte fantasma</PLP_PartManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.9.label>potente</PLP_FeatureManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>firme</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_Manifestation.label>miembro fantasma</PLP_Manifestation.label>
+  <PLP_OverlayManifestation.stages.1.label>tenue</PLP_OverlayManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.11.label>ardiente</PLP_PartManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>vivaz</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.2.label>parpadeante</PLP_FeatureManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.11.label>ardiente</PLP_EyeManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>incontenible</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.0.label>evanescente</PLP_OverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>potente</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_JadeGauntlet.stages.0.label>inerte</PLP_JadeGauntlet.stages.0.label>
+  <PLP_EyeManifestation.stages.8.label>potente</PLP_EyeManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.12.label>incontenible</PLP_PartManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.0.label>evanescente</PLP_EyeManifestation.stages.0.label>
+  <PLP_JadeGauntlet.stages.2.label>parpadeante</PLP_JadeGauntlet.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>ardiente</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.12.label>incontenible</PLP_FeatureManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.11.label>ardiente</PLP_OverlayManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.5.label>firme</PLP_PartManifestation.stages.5.label>
+  <PLP_Manifestation.labelNoun>un miembro fantasma</PLP_Manifestation.labelNoun>
+  <PLP_JadeGauntlet.stages.6.label>vivaz</PLP_JadeGauntlet.stages.6.label>
+  <PLP_WeaponOverlayManifestation.labelNoun>una capa fantasma de arma</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_PartManifestation.stages.7.label>vivaz</PLP_PartManifestation.stages.7.label>
+
+</LanguageData>
