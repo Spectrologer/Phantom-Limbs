@@ -26,8 +26,8 @@
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomPartExtension">
         <psyfocusCost>0.03</psyfocusCost>
-        <unremovable>true</unremovable>
       </li>
+      <li Class="PhantomLimbsProjectors.Unremovable" />
       <li Class="PhantomLimbsProjectors.JadeGauntletExtension">
         <abilitiesOne>
           <li>PLP_ManifestFinger</li>
@@ -39,8 +39,6 @@
     <comps>
       <li Class="PhantomLimbsProjectors.HediffCompProperties_JadeLimb">
         <tickInterval>250</tickInterval>
-
-        <countsAsArm>false</countsAsArm>
       </li>
       <li Class="HediffCompProperties_VerbGiver">
         <tools>

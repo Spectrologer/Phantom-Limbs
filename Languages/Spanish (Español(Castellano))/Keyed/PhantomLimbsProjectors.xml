@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1 fantasma</PLP_PhantomCountOne>
   <PLP_Settings_Reset>Restablecer valores por defecto</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>Explosión: {0} en {1} casillas (nivel de psienlace {2} de {3}).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>Impacto: {0} (nivel de psienlace {1} de {2}).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>Sin fantasmas</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>Multiplicador de mantenimiento: {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>Bonificación de eficacia</PLP_OverlayBonus>

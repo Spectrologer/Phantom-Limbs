@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1个幻影</PLP_PhantomCountOne>
   <PLP_Settings_Reset>恢复默认</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>爆炸造成{0}伤害，范围{1}格（启灵等级{2}/{3}）。</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>造成{0}伤害（启灵等级{1}/{2}）。</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>无幻影</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>维持倍率：{0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>效率加成</PLP_OverlayBonus>

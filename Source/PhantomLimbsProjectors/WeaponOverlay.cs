@@ -57,13 +57,7 @@ namespace PhantomLimbsProjectors
         {
             get
             {
-                string tip = base.TipStringExtra;
-                PhantomPartExtension ext = def.GetModExtension<PhantomPartExtension>();
-                if (ext != null)
-                {
-                    float upkeep = ext.psyfocusCost * PhantomProjection.UpkeepFactor(pawn);
-                    tip += "\n" + "PLP_PhantomUpkeep".Translate() + ": " + upkeep.ToStringPercent();
-                }
+                string tip = base.TipStringExtra + PhantomProjection.UpkeepLine(this);
                 float bonus = PsylinkBonus;
                 if (bonus > 0f)
                 {
@@ -93,7 +87,7 @@ namespace PhantomLimbsProjectors
 
         public static void Update(Pawn pawn, HediffCompProperties_PhantomProjector props)
         {
-            if (props?.weaponOverlayHediff == null || !Allowed(pawn, props))
+            if (!Allowed(pawn, props))
             {
                 return;
             }

@@ -96,7 +96,7 @@ namespace PhantomLimbsProjectors.CE
                 {
                     continue;
                 }
-                HediffComp_PhantomAmmo comp = CompOf(pawn);
+                HediffComp_PhantomAmmo comp = HediffComp_PhantomAmmo.For(pawn);
                 if (comp != null && comp.PsychicActive)
                 {
                     found = found ?? comp;
@@ -107,24 +107,6 @@ namespace PhantomLimbsProjectors.CE
                 }
             }
             return found;
-        }
-
-        private static HediffComp_PhantomAmmo CompOf(Pawn pawn)
-        {
-            List<Hediff> hediffs = pawn.health?.hediffSet?.hediffs;
-            if (hediffs == null)
-            {
-                return null;
-            }
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                HediffComp_PhantomAmmo comp = hediffs[i].TryGetComp<HediffComp_PhantomAmmo>();
-                if (comp != null)
-                {
-                    return comp;
-                }
-            }
-            return null;
         }
 
         private static void Paint(Texture2D tex, Color color)

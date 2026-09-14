@@ -51,13 +51,7 @@ namespace PhantomLimbsProjectors
         {
             get
             {
-                string tip = base.TipStringExtra;
-                PhantomPartExtension ext = def.GetModExtension<PhantomPartExtension>();
-                if (ext != null)
-                {
-                    float upkeep = ext.psyfocusCost * PhantomProjection.UpkeepFactor(pawn);
-                    tip += "\n" + "PLP_PhantomUpkeep".Translate() + ": " + upkeep.ToStringPercent();
-                }
+                string tip = base.TipStringExtra + PhantomProjection.UpkeepLine(this);
                 float bonus = CurStage?.partEfficiencyOffset ?? 0f;
                 tip += "\n" + "PLP_OverlayBonus".Translate() + ": " + (bonus >= 0f ? "+" : "") + bonus.ToStringPercent();
                 return tip;

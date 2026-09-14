@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1 Phantom</PLP_PhantomCountOne>
   <PLP_Settings_Reset>Auf Standard zurücksetzen</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>Explodiert mit {0} Schaden über {1} Zellen (Psylinkstufe {2} von {3}).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>Trifft mit {0} Schaden (Psylinkstufe {1} von {2}).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>Keine Phantome</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>Unterhaltsmultiplikator: {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>Effizienzbonus</PLP_OverlayBonus>

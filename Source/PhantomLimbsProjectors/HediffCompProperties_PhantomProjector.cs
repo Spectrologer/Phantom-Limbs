@@ -19,8 +19,6 @@ namespace PhantomLimbsProjectors
 
         public bool lethalOnRemoval = true;
 
-        public HediffDef jadeArmHediff;
-
         public float regenPerInterval = 0.06f;
 
         public float neuralHeatPerSeverityHealed = 8f;

@@ -98,9 +98,7 @@ namespace PhantomLimbsProjectors.CE
             {
                 return true;
             }
-            psychic = false;
-            loadedWeapon = null;
-            expected = 0;
+            Reset();
             return false;
         }
 
@@ -141,9 +139,7 @@ namespace PhantomLimbsProjectors.CE
                 }
                 else if (ammo.CurMagCount > expected)
                 {
-                    psychic = false;
-                    loadedWeapon = null;
-                    expected = 0;
+                    Reset();
                 }
                 else
                 {
@@ -291,21 +287,8 @@ namespace PhantomLimbsProjectors.CE
 
         public static bool Covers(Pawn pawn, Thing weapon)
         {
-            if (pawn?.health?.hediffSet == null || weapon == null)
-            {
-                return false;
-            }
-            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                HediffComp_PhantomAmmo comp = hediffs[i].TryGetComp<HediffComp_PhantomAmmo>();
-                if (comp == null)
-                {
-                    continue;
-                }
-                return weapon == pawn.equipment?.Primary && comp.Eligible(weapon.TryGetComp<CompAmmoUser>());
-            }
-            return false;
+            HediffComp_PhantomAmmo comp = For(pawn);
+            return comp != null && weapon != null && weapon == pawn.equipment?.Primary && comp.Eligible(weapon.TryGetComp<CompAmmoUser>());
         }
 
         private bool Eligible(CompAmmoUser ammo)
@@ -349,6 +332,11 @@ namespace PhantomLimbsProjectors.CE
                     ammo.CurMagCount = 0;
                 }
             }
+            Reset();
+        }
+
+        private void Reset()
+        {
             psychic = false;
             loadedWeapon = null;
             expected = 0;

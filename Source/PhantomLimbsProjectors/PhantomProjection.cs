@@ -24,27 +24,25 @@ namespace PhantomLimbsProjectors
             return Mathf.Max(pawn.GetStatValue(PLPDefOf.PLP_UpkeepFactor), 0f) * PhantomLimbsProjectorsMod.UpkeepScale;
         }
 
-        public static void ProjectLimbs(Pawn pawn, List<BodyPartDef> parts, HediffDef manifestation)
+        public static string UpkeepLine(float upkeep)
         {
-            tmpMissing.Clear();
-            tmpMissing.AddRange(pawn.health.hediffSet.GetMissingPartsCommonAncestors());
-            for (int i = 0; i < tmpMissing.Count; i++)
-            {
-                BodyPartRecord part = tmpMissing[i].Part;
-                if (part != null && IsProjectableLimb(part, parts))
-                {
-                    Manifest(pawn, tmpMissing[i], manifestation);
-                }
-            }
-            tmpMissing.Clear();
+            return "\n" + "PLP_PhantomUpkeep".Translate() + ": " + upkeep.ToStringPercent();
         }
 
-        public static void ProjectMapped(Pawn pawn, List<PhantomBodyPartMapping> mappings)
+        public static string UpkeepLine(Hediff hediff)
         {
-            if (mappings.NullOrEmpty())
-            {
-                return;
-            }
+            PhantomPartExtension ext = hediff.def.GetModExtension<PhantomPartExtension>();
+            return ext == null ? "" : UpkeepLine(ext.psyfocusCost * UpkeepFactor(hediff.pawn));
+        }
+
+        public static string EfficiencyLine(Hediff hediff)
+        {
+            float efficiency = hediff.def.addedPartProps.partEfficiency + (hediff.CurStage?.partEfficiencyOffset ?? 0f);
+            return "\n" + "PLP_Efficiency".Translate() + ": " + efficiency.ToStringPercent();
+        }
+
+        public static void ProjectMissing(Pawn pawn, List<BodyPartDef> limbs, HediffDef limbManifestation, List<PhantomBodyPartMapping> mappings)
+        {
             tmpMissing.Clear();
             tmpMissing.AddRange(pawn.health.hediffSet.GetMissingPartsCommonAncestors());
             for (int i = 0; i < tmpMissing.Count; i++)
@@ -54,16 +52,28 @@ namespace PhantomLimbsProjectors
                 {
                     continue;
                 }
-                for (int j = 0; j < mappings.Count; j++)
+                HediffDef manifestation = IsProjectableLimb(part.def, limbs) ? limbManifestation : MappedManifestation(part.def, mappings);
+                if (manifestation != null)
                 {
-                    if (mappings[j].part == part.def && mappings[j].hediff != null)
-                    {
-                        Manifest(pawn, tmpMissing[i], mappings[j].hediff);
-                        break;
-                    }
+                    Manifest(pawn, tmpMissing[i], manifestation);
                 }
             }
             tmpMissing.Clear();
+        }
+
+        private static HediffDef MappedManifestation(BodyPartDef def, List<PhantomBodyPartMapping> mappings)
+        {
+            if (mappings != null)
+            {
+                for (int i = 0; i < mappings.Count; i++)
+                {
+                    if (mappings[i].part == def && mappings[i].hediff != null)
+                    {
+                        return mappings[i].hediff;
+                    }
+                }
+            }
+            return null;
         }
 
         public static bool CanOverlay(Pawn pawn, HediffCompProperties_PhantomProjector props)
@@ -102,7 +112,7 @@ namespace PhantomLimbsProjectors
             {
                 return props.overlayParts.Contains(def);
             }
-            if (props.projectableParts.NullOrEmpty() ? (def == BodyPartDefOf.Arm || def == BodyPartDefOf.Leg) : props.projectableParts.Contains(def))
+            if (IsProjectableLimb(def, props.projectableParts))
             {
                 return true;
             }
@@ -157,13 +167,13 @@ namespace PhantomLimbsProjectors
             return null;
         }
 
-        private static bool IsProjectableLimb(BodyPartRecord part, List<BodyPartDef> parts)
+        private static bool IsProjectableLimb(BodyPartDef def, List<BodyPartDef> parts)
         {
             if (parts.NullOrEmpty())
             {
-                return part.def == BodyPartDefOf.Arm || part.def == BodyPartDefOf.Leg;
+                return def == BodyPartDefOf.Arm || def == BodyPartDefOf.Leg;
             }
-            return parts.Contains(part.def);
+            return parts.Contains(def);
         }
 
         private static void Manifest(Pawn pawn, Hediff_MissingPart missing, HediffDef manifestation)
@@ -216,12 +226,11 @@ namespace PhantomLimbsProjectors
             status.phantomCount = tmpPhantoms.Count;
             for (int i = 0; i < tmpPhantoms.Count; i++)
             {
-                PhantomPartExtension ext = tmpPhantoms[i].def.GetModExtension<PhantomPartExtension>();
                 if (JadeLimbUtility.IsInert(tmpPhantoms[i]))
                 {
                     continue;
                 }
-                status.upkeep += ext.psyfocusCost;
+                status.upkeep += tmpPhantoms[i].def.GetModExtension<PhantomPartExtension>().psyfocusCost;
             }
             tmpPhantoms.Clear();
             status.upkeep *= UpkeepFactor(pawn);

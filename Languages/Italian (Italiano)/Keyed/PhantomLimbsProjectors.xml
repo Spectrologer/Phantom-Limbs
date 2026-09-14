@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1 fantasma</PLP_PhantomCountOne>
   <PLP_Settings_Reset>Ripristina predefinito</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>Esplode per {0} su {1} caselle (livello di psylink {2} di {3}).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>Colpisce per {0} (livello di psylink {1} di {2}).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>Nessun fantasma</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>Moltiplicatore di mantenimento: {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>Bonus efficienza</PLP_OverlayBonus>

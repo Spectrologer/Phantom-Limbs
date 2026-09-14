@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1 fantôme</PLP_PhantomCountOne>
   <PLP_Settings_Reset>Réinitialiser les valeurs par défaut</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>Explosion de {0} sur {1} cases (niveau de lien psychique {2} sur {3}).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>Inflige {0} (niveau de lien psychique {1} sur {2}).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>Aucun fantôme</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>Multiplicateur d&apos;entretien : {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>Bonus d&apos;efficacité</PLP_OverlayBonus>

@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>환영 1개</PLP_PhantomCountOne>
   <PLP_Settings_Reset>기본값으로 초기화</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>{1}칸 범위에 {0} 폭발 피해 (정신력 증폭 {2}/{3}단계).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>{0} 피해 (정신력 증폭 {1}/{2}단계).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>환영 없음</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>유지비 배율: {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>능률 보너스</PLP_OverlayBonus>

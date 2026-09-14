@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>1個幻影</PLP_PhantomCountOne>
   <PLP_Settings_Reset>重設為預設值</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>爆炸造成{0}傷害，範圍{1}格(心靈連結等級{2}/{3})。</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>造成{0}傷害(心靈連結等級{1}/{2})。</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>無幻影</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>維持消耗倍率：{0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>效率加成</PLP_OverlayBonus>

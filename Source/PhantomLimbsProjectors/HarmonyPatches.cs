@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
 using HarmonyLib;
 using RimWorld;
 using Verse;
@@ -34,29 +36,19 @@ namespace PhantomLimbsProjectors
     {
         public static IEnumerable<BodyPartRecord> Postfix(IEnumerable<BodyPartRecord> parts, RecipeDef recipe)
         {
-            if (recipe.removesHediff != null && UnremovableUtility.IsUnremovable(recipe.removesHediff))
-            {
-                yield break;
-            }
-            foreach (BodyPartRecord part in parts)
-            {
-                yield return part;
-            }
+            return recipe.removesHediff != null && UnremovableUtility.IsUnremovable(recipe.removesHediff) ? Enumerable.Empty<BodyPartRecord>() : parts;
         }
     }
 
-    [HarmonyPatch(typeof(Recipe_InstallArtificialBodyPart), nameof(Recipe_InstallArtificialBodyPart.GetPartsToApplyOn))]
-    public static class Patch_InstallArtificial_Parts
+    [HarmonyPatch]
+    public static class Patch_InstallBodyPart_Parts
     {
-        public static IEnumerable<BodyPartRecord> Postfix(IEnumerable<BodyPartRecord> parts, Pawn pawn)
+        public static IEnumerable<MethodBase> TargetMethods()
         {
-            return PhantomSurgery.WithoutUnremovable(parts, pawn);
+            yield return AccessTools.Method(typeof(Recipe_InstallArtificialBodyPart), nameof(Recipe_InstallArtificialBodyPart.GetPartsToApplyOn));
+            yield return AccessTools.Method(typeof(Recipe_InstallNaturalBodyPart), nameof(Recipe_InstallNaturalBodyPart.GetPartsToApplyOn));
         }
-    }
 
-    [HarmonyPatch(typeof(Recipe_InstallNaturalBodyPart), nameof(Recipe_InstallNaturalBodyPart.GetPartsToApplyOn))]
-    public static class Patch_InstallNatural_Parts
-    {
         public static IEnumerable<BodyPartRecord> Postfix(IEnumerable<BodyPartRecord> parts, Pawn pawn)
         {
             return PhantomSurgery.WithoutUnremovable(parts, pawn);
@@ -98,7 +90,7 @@ namespace PhantomLimbsProjectors
         {
             foreach (BodyPartRecord part in parts)
             {
-                if (!JadeLimbUtility.HasUnremovable(pawn, part))
+                if (!UnremovableUtility.OnPart(pawn, part))
                 {
                     yield return part;
                 }

@@ -10,9 +10,6 @@ namespace PhantomLimbsProjectors
     {
         public List<AbilityDef> abilitiesOne = new List<AbilityDef>();
         public List<AbilityDef> abilitiesTwo = new List<AbilityDef>();
-        public List<AbilityDef> abilitiesTwoKept = new List<AbilityDef>();
-
-        public List<AbilityDef> abilitiesShelved = new List<AbilityDef>();
     }
 
     public class CompProperties_PhantomWeapon : CompProperties
@@ -105,7 +102,7 @@ namespace PhantomLimbsProjectors
             string tip = "PLP_Weapon_CostTip".Translate(Props.psyfocusPerUse.ToStringPercent(), Props.heatPerUse.ToString("0"), Props.bloodLossPerUse.ToStringPercent());
             if (Upkeep > 0f)
             {
-                tip += "\n" + "PLP_PhantomUpkeep".Translate() + ": " + Upkeep.ToStringPercent();
+                tip += PhantomProjection.UpkeepLine(Upkeep);
             }
             return tip;
         }
@@ -152,96 +149,6 @@ namespace PhantomLimbsProjectors
         public override string ExtraTooltipPart()
         {
             return "PLP_Ability_BloodCost".Translate(Props.bloodLoss.ToStringPercent());
-        }
-    }
-
-    public class CompProperties_AbilityFarPinch : CompProperties_AbilityEffect
-    {
-        public DamageDef damageDef;
-        public float damageAmount = 10f;
-        public float armorPenetration = 10f;
-
-        public BodyPartDef hitPart;
-
-        public SimpleCurve damageByLevel;
-        public int maxLevel = 5;
-
-        public CompProperties_AbilityFarPinch()
-        {
-            compClass = typeof(CompAbilityEffect_FarPinch);
-        }
-    }
-
-    public class CompAbilityEffect_FarPinch : CompAbilityEffect
-    {
-        public new CompProperties_AbilityFarPinch Props => (CompProperties_AbilityFarPinch)props;
-
-        public float DamageFor(Pawn pawn)
-        {
-            if (Props.damageByLevel == null)
-            {
-                return Props.damageAmount;
-            }
-            return Props.damageByLevel.Evaluate(PsylinkTiers.Level(pawn, Props.maxLevel));
-        }
-
-        public override string ExtraTooltipPart()
-        {
-            return "PLP_FarPinch_Tip".Translate(DamageFor(parent.pawn).ToString("0"), PsylinkTiers.Level(parent.pawn, Props.maxLevel), Props.maxLevel);
-        }
-
-        public override bool Valid(LocalTargetInfo target, bool throwMessages = false)
-        {
-            if (!base.Valid(target, throwMessages))
-            {
-                return false;
-            }
-            return target.Pawn != null && target.Pawn != parent.pawn;
-        }
-
-        public override bool AICanTargetNow(LocalTargetInfo target)
-        {
-            Pawn victim = target.Pawn;
-            return victim != null && victim != parent.pawn && !victim.Dead && !victim.Downed && victim.HostileTo(parent.pawn);
-        }
-
-        private BodyPartRecord PartToHit(Pawn victim)
-        {
-            if (Props.hitPart == null)
-            {
-                return null;
-            }
-            foreach (BodyPartRecord part in victim.health.hediffSet.GetNotMissingParts())
-            {
-                if (part.def == Props.hitPart)
-                {
-                    return part;
-                }
-            }
-            return null;
-        }
-
-        public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
-        {
-            base.Apply(target, dest);
-            Pawn caster = parent.pawn;
-            Pawn victim = target.Pawn;
-            if (victim == null || victim.Dead || Props.damageDef == null)
-            {
-                return;
-            }
-            Map map = victim.MapHeld;
-            if (map != null)
-            {
-                PhantomFx.Puff(victim);
-            }
-            float angle = (victim.Position - caster.Position).AngleFlat;
-            DamageInfo dinfo = new DamageInfo(Props.damageDef, DamageFor(caster), Props.armorPenetration, angle, caster, PartToHit(victim), null, DamageInfo.SourceCategory.ThingOrUnknown, victim);
-            victim.TakeDamage(dinfo);
-            if (map != null)
-            {
-                SoundDefOf.Pawn_Melee_Punch_HitPawn.PlayOneShot(new TargetInfo(victim.Position, map));
-            }
         }
     }
 
@@ -331,29 +238,6 @@ namespace PhantomLimbsProjectors
             }
             return best;
         }
-
-        public static bool IsTier(List<PsylinkTier> tiers, ThingDef def, ThingDef fallback)
-        {
-            if (def == null)
-            {
-                return false;
-            }
-            if (def == fallback)
-            {
-                return true;
-            }
-            if (tiers != null)
-            {
-                for (int i = 0; i < tiers.Count; i++)
-                {
-                    if (tiers[i].def == def)
-                    {
-                        return true;
-                    }
-                }
-            }
-            return false;
-        }
     }
 
     public static class ColonyTech
@@ -410,50 +294,39 @@ namespace PhantomLimbsProjectors
     {
         public new CompProperties_AbilityManifestWeapon Props => (CompProperties_AbilityManifestWeapon)props;
 
+        private List<PsylinkTier> allTiers;
+
         public ThingDef WeaponFor(Pawn pawn)
         {
-            List<ThingDef> available = AvailableFor(pawn);
-            ThingDef chosen = (parent as Psycast_ManifestWeapon)?.chosen;
-            if (chosen != null && available.Contains(chosen))
-            {
-                return chosen;
-            }
-            return available.Count > 0 ? available[available.Count - 1] : null;
-        }
-
-        public List<ThingDef> AvailableFor(Pawn pawn)
-        {
-            List<ThingDef> available = new List<ThingDef>();
-            foreach (ThingDef def in ReachedFor(pawn))
-            {
-                if (ColonyTech.Allows(pawn, def))
-                {
-                    available.Add(def);
-                }
-            }
-            return available;
-        }
-
-        private List<ThingDef> ReachedFor(Pawn pawn)
-        {
             int level = PsylinkTiers.Level(pawn, Props.maxLevel);
-            List<ThingDef> reached = new List<ThingDef>();
-            foreach (PsylinkTier tier in AllTiers())
+            ThingDef chosen = (parent as Psycast_ManifestWeapon)?.chosen;
+            ThingDef last = null;
+            List<PsylinkTier> tiers = AllTiers();
+            for (int i = 0; i < tiers.Count; i++)
             {
-                if (tier.minLevel <= level)
+                if (tiers[i].minLevel > level || !ColonyTech.Allows(pawn, tiers[i].def))
                 {
-                    reached.Add(tier.def);
+                    continue;
                 }
+                if (tiers[i].def == chosen)
+                {
+                    return chosen;
+                }
+                last = tiers[i].def;
             }
-            return reached;
+            return last;
         }
 
         public List<PsylinkTier> AllTiers()
         {
-            List<PsylinkTier> all = new List<PsylinkTier>();
+            if (allTiers != null)
+            {
+                return allTiers;
+            }
+            allTiers = new List<PsylinkTier>();
             if (Props.weaponDef != null)
             {
-                all.Add(new PsylinkTier { minLevel = 1, def = Props.weaponDef });
+                allTiers.Add(new PsylinkTier { minLevel = 1, def = Props.weaponDef });
             }
             if (Props.tiers != null)
             {
@@ -461,13 +334,13 @@ namespace PhantomLimbsProjectors
                 sorted.Sort((a, b) => a.minLevel.CompareTo(b.minLevel));
                 for (int i = 0; i < sorted.Count; i++)
                 {
-                    if (sorted[i].def != null && !all.Any(t => t.def == sorted[i].def))
+                    if (sorted[i].def != null && !allTiers.Any(t => t.def == sorted[i].def))
                     {
-                        all.Add(sorted[i]);
+                        allTiers.Add(sorted[i]);
                     }
                 }
             }
-            return all;
+            return allTiers;
         }
 
         public string LockedReason(Pawn pawn, PsylinkTier tier)
@@ -509,10 +382,13 @@ namespace PhantomLimbsProjectors
         {
             Pawn pawn = parent.pawn;
             ThingDef weapon = WeaponFor(pawn);
-            string tip = weapon == null ? null : "PLP_Manifest_Tier".Translate(weapon.LabelCap, PsylinkTiers.Level(pawn, Props.maxLevel), Props.maxLevel).Resolve();
-            foreach (ThingDef def in ReachedFor(pawn))
+            int level = PsylinkTiers.Level(pawn, Props.maxLevel);
+            string tip = weapon == null ? null : "PLP_Manifest_Tier".Translate(weapon.LabelCap, level, Props.maxLevel).Resolve();
+            List<PsylinkTier> tiers = AllTiers();
+            for (int i = 0; i < tiers.Count; i++)
             {
-                if (!ColonyTech.Allows(pawn, def))
+                ThingDef def = tiers[i].def;
+                if (tiers[i].minLevel <= level && !ColonyTech.Allows(pawn, def))
                 {
                     string line = "PLP_Manifest_TechLocked".Translate(def.LabelCap, def.techLevel.ToStringHuman()).Resolve();
                     tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
@@ -626,7 +502,7 @@ namespace PhantomLimbsProjectors
 
         public static bool FreeAmmo(Pawn pawn)
         {
-            return !pawn.Dead && PhantomProjection.IsProjectorTier(pawn) && Count(pawn, animatedOnly: true) >= 2;
+            return PhantomProjection.IsProjectorTier(pawn) && Count(pawn, animatedOnly: true) >= 2;
         }
 
         private static List<JadeGauntletExtension> cachedExtensions;
@@ -662,15 +538,8 @@ namespace PhantomLimbsProjectors
             List<JadeGauntletExtension> exts = Extensions;
             for (int i = 0; i < exts.Count; i++)
             {
-                JadeGauntletExtension ext = exts[i];
-                Set(pawn, ext.abilitiesOne, count >= 1);
-                Set(pawn, ext.abilitiesTwo, count >= 2);
-                Set(pawn, ext.abilitiesShelved, false);
-                for (int j = 0; j < ext.abilitiesTwoKept.Count; j++)
-                {
-                    bool has = pawn.abilities.GetAbility(ext.abilitiesTwoKept[j]) != null;
-                    Set(pawn, ext.abilitiesTwoKept[j], count >= 2 || (count >= 1 && has));
-                }
+                Set(pawn, exts[i].abilitiesOne, count >= 1);
+                Set(pawn, exts[i].abilitiesTwo, count >= 2);
             }
         }
 

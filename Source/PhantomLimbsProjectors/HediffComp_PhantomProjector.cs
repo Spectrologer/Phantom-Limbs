@@ -20,14 +20,11 @@ namespace PhantomLimbsProjectors
             return (pawn.health?.hediffSet?.GetFirstHediffOfDef(PLPDefOf.PLP_Projector) as HediffWithComps)?.TryGetComp<HediffComp_PhantomProjector>();
         }
 
-        public bool inborn;
-
         public override void CompExposeData()
         {
             base.CompExposeData();
             Scribe_Values.Look(ref recovering, "recovering", defaultValue: false);
             Scribe_Values.Look(ref regenerate, "regenerate", defaultValue: true);
-            Scribe_Values.Look(ref inborn, "inborn", defaultValue: false);
         }
 
         public override void CompPostTickInterval(ref float severityAdjustment, int delta)
@@ -45,8 +42,7 @@ namespace PhantomLimbsProjectors
             JadeGauntlets.Update(Pawn);
             CompPhantomWeapon.DissipatePocketed(Pawn);
 
-            PhantomProjection.ProjectLimbs(Pawn, Props.projectableParts, PLPDefOf.PLP_Manifestation);
-            PhantomProjection.ProjectMapped(Pawn, Props.minorParts);
+            PhantomProjection.ProjectMissing(Pawn, Props.projectableParts, PLPDefOf.PLP_Manifestation, Props.minorParts);
             if (PhantomProjection.CanOverlay(Pawn, Props))
             {
                 PhantomProjection.OverlayProsthetics(Pawn, Props);
@@ -122,7 +118,7 @@ namespace PhantomLimbsProjectors
         public override void CompPostPostRemoved()
         {
             base.CompPostPostRemoved();
-            if (Props.lethalOnRemoval && !inborn && !Pawn.Dead && !Pawn.Destroyed)
+            if (Props.lethalOnRemoval && !Pawn.Dead && !Pawn.Destroyed)
             {
                 Pawn pawn = Pawn;
                 Hediff culprit = parent;

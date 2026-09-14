@@ -10,15 +10,7 @@ namespace PhantomLimbsProjectors
 
         public float Reduction(Thing apparel)
         {
-            if (reductionByQuality == null)
-            {
-                return 0f;
-            }
-            if (!apparel.TryGetQuality(out QualityCategory quality))
-            {
-                quality = QualityCategory.Normal;
-            }
-            return UnityEngine.Mathf.Clamp01(reductionByQuality.Evaluate((int)quality));
+            return QualityCurve.Evaluate(reductionByQuality, apparel);
         }
     }
 

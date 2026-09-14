@@ -46,12 +46,7 @@ namespace PhantomLimbsProjectors
                 Text.Anchor = TextAnchor.MiddleRight;
                 Widgets.Label(label, "PLP_GizmoRegen".Translate());
                 Text.Anchor = TextAnchor.UpperLeft;
-                bool on = comp.regenerate;
-                Widgets.Checkbox(checkbox.position, ref on, 16f);
-                if (on != comp.regenerate)
-                {
-                    comp.regenerate = on;
-                }
+                Widgets.Checkbox(checkbox.position, ref comp.regenerate, 16f);
                 TooltipHandler.TipRegion(new Rect(label.x, inner.y, label.width + 18f, 16f), "PLP_GizmoRegenTip".Translate());
             }
 

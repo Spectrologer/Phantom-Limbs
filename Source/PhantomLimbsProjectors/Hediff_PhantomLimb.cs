@@ -17,22 +17,7 @@ namespace PhantomLimbsProjectors
             PhantomFx.Puff(pawn);
         }
 
-        public override string TipStringExtra
-        {
-            get
-            {
-                string tip = base.TipStringExtra;
-                PhantomPartExtension ext = def.GetModExtension<PhantomPartExtension>();
-                if (ext != null)
-                {
-                    float upkeep = ext.psyfocusCost * PhantomProjection.UpkeepFactor(pawn);
-                    tip += "\n" + "PLP_PhantomUpkeep".Translate() + ": " + upkeep.ToStringPercent();
-                }
-                float efficiency = def.addedPartProps.partEfficiency + (CurStage?.partEfficiencyOffset ?? 0f);
-                tip += "\n" + "PLP_Efficiency".Translate() + ": " + efficiency.ToStringPercent();
-                return tip;
-            }
-        }
+        public override string TipStringExtra => base.TipStringExtra + PhantomProjection.UpkeepLine(this) + PhantomProjection.EfficiencyLine(this);
 
         public override float PainOffset
         {

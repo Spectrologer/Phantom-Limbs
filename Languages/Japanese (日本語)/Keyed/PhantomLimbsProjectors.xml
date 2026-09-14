@@ -17,7 +17,6 @@
   <PLP_PhantomCountOne>ファントム1体</PLP_PhantomCountOne>
   <PLP_Settings_Reset>デフォルトに戻す</PLP_Settings_Reset>
   <PLP_HandCannon_Tip>{1}マスの範囲に{0}ダメージの爆発(サイリンクレベル{2}/{3}).</PLP_HandCannon_Tip>
-  <PLP_FarPinch_Tip>{0}ダメージ(サイリンクレベル{1}/{2}).</PLP_FarPinch_Tip>
   <PLP_GizmoNoPhantoms>ファントムなし</PLP_GizmoNoPhantoms>
   <PLP_Settings_UpkeepScale>維持コスト倍率: {0}</PLP_Settings_UpkeepScale>
   <PLP_OverlayBonus>効率ボーナス</PLP_OverlayBonus>

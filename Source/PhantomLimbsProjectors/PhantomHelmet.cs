@@ -15,15 +15,7 @@ namespace PhantomLimbsProjectors
 
         public float Chance(Thing helmet)
         {
-            if (divertChanceByQuality == null)
-            {
-                return 0f;
-            }
-            if (!helmet.TryGetQuality(out QualityCategory quality))
-            {
-                quality = QualityCategory.Normal;
-            }
-            return UnityEngine.Mathf.Clamp01(divertChanceByQuality.Evaluate((int)quality));
+            return QualityCurve.Evaluate(divertChanceByQuality, helmet);
         }
 
         public bool InLimb(BodyPartRecord part)

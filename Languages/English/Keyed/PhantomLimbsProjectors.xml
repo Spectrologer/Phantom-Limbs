@@ -28,7 +28,6 @@
   <PLP_Blood_Float>-{0} blood</PLP_Blood_Float>
   <PLP_Manifest_PickCurrent>{0} (current)</PLP_Manifest_PickCurrent>
   <PLP_Manifest_Tier>Manifests: {0} (psylink level {1} of {2}).</PLP_Manifest_Tier>
-  <PLP_FarPinch_Tip>Hits for {0} (psylink level {1} of {2}).</PLP_FarPinch_Tip>
   <PLP_HandCannon_Tip>Bursts for {0} over {1} cells (psylink level {2} of {3}).</PLP_HandCannon_Tip>
   <PLP_JenoCannon_Detached>{PAWN_nameDef}'s jade gauntlet flies off with the shot.</PLP_JenoCannon_Detached>
   <PLP_Manifest_Already>already in hand</PLP_Manifest_Already>
