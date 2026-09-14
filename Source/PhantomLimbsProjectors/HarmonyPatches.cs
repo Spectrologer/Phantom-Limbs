@@ -79,6 +79,26 @@ namespace PhantomLimbsProjectors
         }
     }
 
+    // A phantom weapon exists only in a hand. Anything that would pocket it (Combat Extended
+    // stows the weapon in hand when another is equipped, on "put away", and for opportunistic
+    // attacks) makes it dissipate instead. In a pack it could never be dropped: the gear tab
+    // won't drop a destroy-on-drop thing from the inventory.
+    [HarmonyPatch(typeof(Pawn_EquipmentTracker), nameof(Pawn_EquipmentTracker.TryTransferEquipmentToContainer))]
+    public static class Patch_Equipment_TransferToContainer
+    {
+        public static bool Prefix(Pawn_EquipmentTracker __instance, ThingWithComps eq, ref bool __result)
+        {
+            CompPhantomWeapon comp = eq?.TryGetComp<CompPhantomWeapon>();
+            if (comp == null)
+            {
+                return true;
+            }
+            comp.Dissipate(__instance.pawn);
+            __result = true;
+            return false;
+        }
+    }
+
     // ---------------------------------------------------------------------------------------
 
     public static class PhantomSurgery

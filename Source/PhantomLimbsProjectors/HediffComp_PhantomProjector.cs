@@ -52,6 +52,7 @@ namespace PhantomLimbsProjectors
             }
 
             JadeGauntlets.Update(Pawn);
+            CompPhantomWeapon.DissipatePocketed(Pawn);
 
             PhantomProjection.ProjectLimbs(Pawn, Props.projectableParts, PLPDefOf.PLP_Manifestation);
             PhantomProjection.ProjectMapped(Pawn, Props.minorParts);

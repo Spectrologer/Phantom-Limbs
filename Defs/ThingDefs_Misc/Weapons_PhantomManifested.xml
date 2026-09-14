@@ -8,19 +8,14 @@
 
        Each weapon comes in three tiers by the caster's psylink level, capped at 5 (the manifest
        ability picks the highest tier the level reaches): level 1, 3 and 5. Finger gun: a bad
-       handgun, a three-round SMG, a weaker charge rifle. Knife: a knife, a gladius, a longsword.
+       handgun, a three-round SMG, a weaker charge rifle. Melee: ikwa (piercing) at 1, mace
+       (crushing) at 2, gladius (slashing) at 3, monosword at 7, persona monosword at 9.
        Combat Extended stats are applied in CE/Patches/PhantomWeapons_CE.xml. -->
 
-  <!-- ===== Psychic knife ===== -->
+  <!-- ===== Psychic melee: one weapon per damage type, by psylink level ===== -->
 
-  <ThingDef ParentName="BaseMeleeWeapon" Name="PLP_PsychicKnifeBase" Abstract="True">
+  <ThingDef ParentName="BaseMeleeWeapon" Name="PLP_PsychicMeleeBase" Abstract="True">
     <techLevel>Neolithic</techLevel>
-    <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Knife</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
-    </graphicData>
-    <uiIconScale>1.6</uiIconScale>
     <destroyOnDrop>true</destroyOnDrop>
     <tradeability>None</tradeability>
     <smeltable>false</smeltable>
@@ -34,7 +29,6 @@
       <MarketValue>0</MarketValue>
       <Flammability>0</Flammability>
     </statBases>
-    <equippedAngleOffset>-65</equippedAngleOffset>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>
@@ -46,43 +40,77 @@
     </comps>
   </ThingDef>
 
-  <!-- Level 1: a knife's blows, ignoring armor. -->
-  <ThingDef ParentName="PLP_PsychicKnifeBase">
-    <defName>PLP_PsychicKnife</defName>
-    <label>psychic knife</label>
-    <description>A knife of manifested force. It ignores armor. Every swing costs psyfocus and a little neural heat; it dissipates when its bearer can no longer pay, or when it leaves their hand. It grows with the bearer's psylink: a knife at level 1, a gladius at 3, a longsword at 5.</description>
+  <!-- Level 1: ikwa, piercing. Vanilla ikwa's head, ignoring armor. -->
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicIkwa</defName>
+    <label>psychic ikwa</label>
+    <description>A manifested ikwa. Piercing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 1.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponMelee/Ikwa</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,70,235)</color>
+    </graphicData>
+    <uiIconScale>1.25</uiIconScale>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
     <tools>
       <li>
-        <label>blade</label>
-        <capacities>
-          <li>Cut</li>
-        </capacities>
-        <power>12</power>
-        <cooldownTime>1.5</cooldownTime>
-        <armorPenetration>10</armorPenetration>
-      </li>
-      <li>
-        <label>point</label>
+        <label>head</label>
         <capacities>
           <li>Stab</li>
         </capacities>
-        <power>13</power>
+        <power>15</power>
         <cooldownTime>2</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>
   </ThingDef>
 
-  <!-- Level 3: a gladius. -->
-  <ThingDef ParentName="PLP_PsychicKnifeBase">
-    <defName>PLP_PsychicKnifeThree</defName>
-    <label>psychic blade</label>
-    <description>A short blade of manifested force, the psychic knife of a level 3 psylink. It ignores armor. Every swing costs psyfocus and a little neural heat; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
+  <!-- Level 2: mace, crushing. Vanilla mace's head, ignoring armor. -->
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicMace</defName>
+    <label>psychic mace</label>
+    <description>A manifested mace. Crushing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 2.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponMelee/Mace</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,70,235)</color>
+    </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>15.7</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <!-- Level 3: gladius, slashing. Vanilla gladius's edge, ignoring armor. -->
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicGladius</defName>
+    <label>psychic gladius</label>
+    <description>A manifested gladius. Slashing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 3.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/Gladius</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <color>(140,70,235)</color>
     </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
     <tools>
       <li>
         <label>edge</label>
@@ -90,6 +118,36 @@
           <li>Cut</li>
         </capacities>
         <power>16</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <!-- Level 7: monosword. Vanilla monosword's tools, ignoring armor. Psylink past 6 needs
+       Vanilla Psycasts Expanded. -->
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicMonosword</defName>
+    <label>psychic monosword</label>
+    <description>A manifested monosword. Slashing and piercing. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 7.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,70,235)</color>
+    </graphicData>
+    <soundInteract>Interact_MonoSword</soundInteract>
+    <meleeHitSound>MeleeHit_MonoSword</meleeHitSound>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12</power>
         <cooldownTime>1.6</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
@@ -98,31 +156,48 @@
         <capacities>
           <li>Stab</li>
         </capacities>
-        <power>17</power>
+        <power>25</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>25</power>
         <cooldownTime>2</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>
   </ThingDef>
 
-  <!-- Level 5: a longsword. -->
-  <ThingDef ParentName="PLP_PsychicKnifeBase">
-    <defName>PLP_PsychicKnifeFive</defName>
-    <label>psychic sword</label>
-    <description>A long blade of manifested force, the psychic knife of a level 5 psylink. It ignores armor. Every swing costs psyfocus and a little neural heat; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
+  <!-- Level 9: persona monosword. Vanilla persona monosword's tools, look and sounds, ignoring
+       armor. No bond and no weapon traits: the weapon is remade on every manifest and destroyed
+       when it leaves the hand, which a persona bond can't survive. -->
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicPersonaMonosword</defName>
+    <label>psychic persona monosword</label>
+    <description>A manifested persona monosword. Slashing and piercing, faster than the monosword. Ignores armor. Each swing costs psyfocus and a little neural heat. Dissipates when it leaves the hand or when the bearer can no longer pay. Psylink level 9.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/LongSword</texPath>
+      <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <color>(190,130,255)</color>
     </graphicData>
+    <soundInteract>Interact_BladelinkMonoSword</soundInteract>
+    <meleeHitSound>MeleeHit_BladelinkMonoSword</meleeHitSound>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
     <tools>
       <li>
-        <label>edge</label>
+        <label>handle</label>
         <capacities>
-          <li>Cut</li>
+          <li>Blunt</li>
         </capacities>
-        <power>22</power>
-        <cooldownTime>2.1</cooldownTime>
+        <power>12</power>
+        <cooldownTime>1.6</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
       <li>
@@ -130,8 +205,17 @@
         <capacities>
           <li>Stab</li>
         </capacities>
-        <power>22</power>
-        <cooldownTime>2.3</cooldownTime>
+        <power>27</power>
+        <cooldownTime>1.6</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>27</power>
+        <cooldownTime>1.6</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>

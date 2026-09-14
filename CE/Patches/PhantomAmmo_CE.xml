@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- Combat Extended: psychic bullets. While "Psychic bullets on?" is toggled on (the default), a
+       Projector with two animated jade gauntlets keeps their gun's magazine full of psychic
+       rounds, refilled the moment a round leaves it. Loading is free; every round fired costs
+       psyfocus, neural heat and blood. When the wielder can't pay for the next round the gun
+       empties and stops, and fills again once they can. No round takes blood loss past
+       maxBloodLoss (0.45, just short of "severe"). The per-round costs are for plain rounds;
+       higher research rounds cost more (researchCostFactor, keyed to the research base cost
+       behind the round's recipe: advanced ammo 1200, charged shot 3000), and charge rounds more
+       again (ammoClassFactors). From a cold start, heat is what runs out first: 6 plain rounds,
+       3 charge rounds against vanilla's 30-heat limit. The selected gun's ammo bar pulses
+       between barColor and barPulseColor, and every psychic round fired goes up in a purple
+       puff. Magazine weapons only; grenades, launchers and magazine-less weapons are left
+       alone. Lives in the CE-only assembly (CE/Assemblies/PhantomLimbsProjectors.CE.dll). -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/HediffDef[defName="PLP_Projector"]/comps</xpath>
+    <value>
+      <li Class="PhantomLimbsProjectors.CE.HediffCompProperties_PhantomAmmo">
+        <psyfocusPerRound>0.03</psyfocusPerRound>
+        <heatPerRound>5</heatPerRound>
+        <bloodLossPerRound>0.018</bloodLossPerRound>
+        <maxBloodLoss>0.45</maxBloodLoss>
+        <researchCostFactor>
+          <points>
+            <li>(0, 1)</li>
+            <li>(500, 1.1)</li>
+            <li>(1200, 1.25)</li>
+            <li>(3000, 1.5)</li>
+          </points>
+        </researchCostFactor>
+        <ammoClassFactors>
+          <li><ammoClass>Charged</ammoClass><factor>1.2</factor></li>
+          <li><ammoClass>ChargedAP</ammoClass><factor>1.2</factor></li>
+          <li><ammoClass>Ionized</ammoClass><factor>1.2</factor></li>
+        </ammoClassFactors>
+        <checkTicks>10</checkTicks>
+        <toggleIconPath>UI/Commands/FireAtWill</toggleIconPath>
+        <barColor>(0.42, 0.22, 0.62)</barColor>
+        <barPulseColor>(0.72, 0.45, 0.95)</barPulseColor>
+        <pulseSeconds>1.6</pulseSeconds>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -100,6 +100,21 @@ namespace PhantomLimbsProjectors
             parent.Destroy();
         }
 
+        // Phantom weapons that ended up in a pack anyway (saves from before the pocketing patch,
+        // or a mod that moves things between containers directly) dissipate on the next check.
+        public static void DissipatePocketed(Pawn pawn)
+        {
+            ThingOwner pack = pawn.inventory?.innerContainer;
+            if (pack == null)
+            {
+                return;
+            }
+            for (int i = pack.Count - 1; i >= 0; i--)
+            {
+                pack[i].TryGetComp<CompPhantomWeapon>()?.Dissipate(pawn);
+            }
+        }
+
         public override string CompInspectStringExtra()
         {
             return "PLP_Weapon_CostTip".Translate(Props.psyfocusPerUse.ToStringPercent(), Props.heatPerUse.ToString("0"), Props.bloodLossPerUse.ToStringPercent());

@@ -54,6 +54,12 @@
   <PLP_JadeArm_NoProjector>needs a psy projector</PLP_JadeArm_NoProjector>
   <PLP_JadeArm_Limp>Limp: nobody is animating it.</PLP_JadeArm_Limp>
 
+  <!-- Psychic ammo toggle (Combat Extended only). Copied from Phantom Limbs. -->
+  <PLP_PsychicAmmo_Toggle>Psychic bullets on?</PLP_PsychicAmmo_Toggle>
+  <PLP_PsychicAmmo_ToggleDesc>When on, the magazine is kept full of psychic rounds. Real rounds in it go back into the pack.\n\nEach round fired costs {0} psyfocus, {1} neural heat and {2} blood loss. The gun stops firing when any of these runs out, and never takes blood loss past {3}.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_PsychicAmmo_CostFactor>{0} rounds: costs ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_PsychicAmmo_BadWeapon>This weapon takes no magazine. Psychic rounds need a magazine weapon that is not a grenade or launcher.</PLP_PsychicAmmo_BadWeapon>
+
 
 
 

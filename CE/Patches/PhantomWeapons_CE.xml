@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- Combat Extended numbers for the manifested weapons and the jade gauntlets. This folder only
+       loads with CE (LoadFolders.xml), so plain operations are fine here. Vanilla operations only:
+       CE's own patch operation classes would fail to parse when CE is absent. The three tiers of
+       each weapon are patched one by one. -->
+
+  <!-- ===== Finger gun, level 1: CE verb, no ammo comp (the cost is psyfocus, heat and blood). ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerPistol"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <recoilAmount>0.9</recoilAmount>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>PLP_Bullet_Finger</defaultProjectile>
+          <warmupTime>0.6</warmupTime>
+          <range>12</range>
+          <soundCast>Shot_Autopistol</soundCast>
+          <soundCastTail>GunTail_Light</soundCastTail>
+          <muzzleFlashScale>6</muzzleFlashScale>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerPistol"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.14</ShotSpread>
+      <SwayFactor>1.1</SwayFactor>
+      <Bulk>0</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerPistol"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>FALSE</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerPistol"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- ===== Finger gun, level 3: three-round burst. ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSmg"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <recoilAmount>1.0</recoilAmount>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>PLP_Bullet_Finger</defaultProjectile>
+          <warmupTime>0.6</warmupTime>
+          <range>12</range>
+          <burstShotCount>3</burstShotCount>
+          <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+          <soundCast>Shot_HeavySMG</soundCast>
+          <soundCastTail>GunTail_Light</soundCastTail>
+          <muzzleFlashScale>6</muzzleFlashScale>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSmg"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+      <Bulk>0</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSmg"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>TRUE</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSmg"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- ===== Finger gun, level 3: a shotgun, one heavy spread at close range. ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerShotgun"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <recoilAmount>1.6</recoilAmount>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>PLP_Bullet_Shot</defaultProjectile>
+          <warmupTime>0.9</warmupTime>
+          <range>10</range>
+          <soundCast>Shot_Shotgun</soundCast>
+          <soundCastTail>GunTail_Heavy</soundCastTail>
+          <muzzleFlashScale>9</muzzleFlashScale>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerShotgun"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.8</SightsEfficiency>
+      <ShotSpread>0.2</ShotSpread>
+      <SwayFactor>1.2</SwayFactor>
+      <Bulk>0</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerShotgun"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>FALSE</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerShotgun"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- ===== Finger gun, level 4 (PLP_FingerSniper): a sniper, one heavy bolt. ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSniper"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <recoilAmount>1.1</recoilAmount>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>PLP_Bullet_Sniper</defaultProjectile>
+          <warmupTime>2.0</warmupTime>
+          <range>29</range>
+          <soundCast>Shot_SniperRifle</soundCast>
+          <soundCastTail>GunTail_Heavy</soundCastTail>
+          <muzzleFlashScale>7</muzzleFlashScale>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSniper"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>2.2</SightsEfficiency>
+      <ShotSpread>0.03</ShotSpread>
+      <SwayFactor>0.7</SwayFactor>
+      <Bulk>0</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSniper"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>FALSE</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerSniper"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- ===== Finger gun, level 5: a minigun, twenty weak bolts a burst. ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerMinigun"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <recoilAmount>1.4</recoilAmount>
+          <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>PLP_Bullet_Spray</defaultProjectile>
+          <warmupTime>2.0</warmupTime>
+          <range>22</range>
+          <burstShotCount>20</burstShotCount>
+          <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+          <soundCast>Shot_Minigun</soundCast>
+          <soundCastTail>GunTail_Heavy</soundCastTail>
+          <muzzleFlashScale>8</muzzleFlashScale>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerMinigun"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.7</SightsEfficiency>
+      <ShotSpread>0.26</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+      <Bulk>0</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerMinigun"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>TRUE</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_FingerMinigun"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- ===== Finger gun bolts: enough penetration to ignore any armor. ===== -->
+  <!-- thingClass is inherited from BaseBullet, so the defs have no node of their own to replace. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Finger"]/thingClass</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Finger"]/thingClass</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Finger"]</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Finger"]/projectile</xpath>
+    <value>
+      <projectile Class="CombatExtended.ProjectilePropertiesCE">
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>11</damageAmountBase>
+        <armorPenetrationSharp>100</armorPenetrationSharp>
+        <armorPenetrationBlunt>100</armorPenetrationBlunt>
+        <speed>55</speed>
+        <dropsCasings>false</dropsCasings>
+      </projectile>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Sniper"]/thingClass</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Sniper"]/thingClass</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Sniper"]</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Sniper"]/projectile</xpath>
+    <value>
+      <projectile Class="CombatExtended.ProjectilePropertiesCE">
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>32</damageAmountBase>
+        <armorPenetrationSharp>100</armorPenetrationSharp>
+        <armorPenetrationBlunt>100</armorPenetrationBlunt>
+        <speed>90</speed>
+        <dropsCasings>false</dropsCasings>
+      </projectile>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Shot"]/thingClass</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Shot"]/thingClass</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Shot"]</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Shot"]/projectile</xpath>
+    <value>
+      <projectile Class="CombatExtended.ProjectilePropertiesCE">
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>24</damageAmountBase>
+        <armorPenetrationSharp>100</armorPenetrationSharp>
+        <armorPenetrationBlunt>100</armorPenetrationBlunt>
+        <speed>55</speed>
+        <dropsCasings>false</dropsCasings>
+      </projectile>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Spray"]/thingClass</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Spray"]/thingClass</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PLP_Bullet_Spray"]</xpath>
+      <value>
+        <thingClass>CombatExtended.BulletCE</thingClass>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_Bullet_Spray"]/projectile</xpath>
+    <value>
+      <projectile Class="CombatExtended.ProjectilePropertiesCE">
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>9</damageAmountBase>
+        <armorPenetrationSharp>100</armorPenetrationSharp>
+        <armorPenetrationBlunt>100</armorPenetrationBlunt>
+        <speed>60</speed>
+        <dropsCasings>false</dropsCasings>
+      </projectile>
+    </value>
+  </Operation>
+
+  <!-- ===== Psychic melee: CE's main tool of each vanilla weapon, with enough penetration to
+       ignore any armor, and CE's stat offsets for that weapon. ===== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicIkwa"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>head</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>22</power>
+          <cooldownTime>1.54</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicIkwa"]</xpath>
+    <value>
+      <statBases>
+        <MeleeCounterParryBonus>0.58</MeleeCounterParryBonus>
+      </statBases>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.11</MeleeCritChance>
+        <MeleeParryChance>0.23</MeleeParryChance>
+        <MeleeDodgeChance>0.27</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicMace"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>head</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>15</power>
+          <cooldownTime>1.9</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicMace"]</xpath>
+    <value>
+      <statBases>
+        <MeleeCounterParryBonus>0.24</MeleeCounterParryBonus>
+      </statBases>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.42</MeleeCritChance>
+        <MeleeParryChance>0.24</MeleeParryChance>
+        <MeleeDodgeChance>0.2</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicGladius"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>20</power>
+          <cooldownTime>1.34</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicGladius"]</xpath>
+    <value>
+      <statBases>
+        <MeleeCounterParryBonus>0.35</MeleeCounterParryBonus>
+      </statBases>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.2</MeleeCritChance>
+        <MeleeParryChance>0.35</MeleeParryChance>
+        <MeleeDodgeChance>0.2</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicMonosword"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>handle</label>
+          <capacities>
+            <li>Poke</li>
+          </capacities>
+          <power>2</power>
+          <chanceFactor>0.1</chanceFactor>
+          <cooldownTime>1.5</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>35</power>
+          <cooldownTime>0.83</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>point</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>16</power>
+          <cooldownTime>0.94</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicMonosword"]</xpath>
+    <value>
+      <statBases>
+        <MeleeCounterParryBonus>0.40</MeleeCounterParryBonus>
+      </statBases>
+      <equippedStatOffsets>
+        <MeleeCritChance>1.00</MeleeCritChance>
+        <MeleeParryChance>0.40</MeleeParryChance>
+        <MeleeDodgeChance>0.27</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicPersonaMonosword"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>handle</label>
+          <capacities>
+            <li>Poke</li>
+          </capacities>
+          <power>2</power>
+          <chanceFactor>0.1</chanceFactor>
+          <cooldownTime>1.36</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>38</power>
+          <cooldownTime>0.74</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>point</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>16</power>
+          <cooldownTime>0.85</cooldownTime>
+          <armorPenetrationBlunt>100</armorPenetrationBlunt>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_PsychicPersonaMonosword"]</xpath>
+    <value>
+      <statBases>
+        <MeleeCounterParryBonus>0.50</MeleeCounterParryBonus>
+      </statBases>
+      <equippedStatOffsets>
+        <MeleeCritChance>1.10</MeleeCritChance>
+        <MeleeParryChance>0.50</MeleeParryChance>
+        <MeleeDodgeChance>0.37</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[@Name="PLP_PsychicMeleeBase"]/statBases</xpath>
+    <value>
+      <Bulk>0.5</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[@Name="PLP_PsychicMeleeBase"]</xpath>
+    <value>
+      <weaponTags>
+        <li>CE_OneHandedWeapon</li>
+      </weaponTags>
+    </value>
+  </Operation>
+
+  <!-- Jade gauntlets: CE bulk. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_JadeGauntlet"]/statBases</xpath>
+    <value>
+      <Bulk>1</Bulk>
+      <WornBulk>0</WornBulk>
+    </value>
+  </Operation>
+
+</Patch>

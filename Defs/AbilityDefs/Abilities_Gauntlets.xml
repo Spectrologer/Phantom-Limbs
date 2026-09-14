@@ -39,11 +39,13 @@
     </verbProperties>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_AbilityManifestWeapon">
-        <weaponDef>PLP_PsychicKnife</weaponDef>
-        <maxLevel>5</maxLevel>
+        <weaponDef>PLP_PsychicIkwa</weaponDef>
+        <maxLevel>9</maxLevel>
         <tiers>
-          <li><minLevel>3</minLevel><def>PLP_PsychicKnifeThree</def></li>
-          <li><minLevel>5</minLevel><def>PLP_PsychicKnifeFive</def></li>
+          <li><minLevel>2</minLevel><def>PLP_PsychicMace</def></li>
+          <li><minLevel>3</minLevel><def>PLP_PsychicGladius</def></li>
+          <li><minLevel>7</minLevel><def>PLP_PsychicMonosword</def></li>
+          <li><minLevel>9</minLevel><def>PLP_PsychicPersonaMonosword</def></li>
         </tiers>
       </li>
       <!-- Calling it up draws blood: three percent toward bleeding out. -->

@@ -2,5 +2,6 @@
 <loadFolders>
   <v1.6>
     <li>/</li>
+    <li IfModActive="CETeam.CombatExtended">CE</li>
   </v1.6>
 </loadFolders>
