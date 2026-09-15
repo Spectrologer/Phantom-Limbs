@@ -11,10 +11,15 @@
       <li>BodyPartsProsthetic</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/PhantomLimbs/PsyProjector</texPath>
+      <texPath>Things/Item/Health/HealthItem</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.85</drawSize>
+      <drawSize>0.7</drawSize>
     </graphicData>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
+        <color>(120,190,140)</color>
+      </li>
+    </comps>
     <stuffCategories>
       <li>Metallic</li>
     </stuffCategories>

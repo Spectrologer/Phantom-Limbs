@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- With CE: the ball is CE mini round shot, and the cannon needs Gunpowder research -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/AbilityDef[defName="PLP_FireHandCannon"]/comps/li[@Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon"]/ball</xpath>
+    <value>
+      <ball>Ammo_MiniCannonBall_Round</ball>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/AbilityDef[defName="PLP_FireHandCannon"]/comps/li[@Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon"]/ballCount</xpath>
+    <value>
+      <ballCount>1</ballCount>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_HandCannon"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>CE_Gunpowder</researchPrerequisite>
+    </value>
+  </Operation>
+
+</Patch>

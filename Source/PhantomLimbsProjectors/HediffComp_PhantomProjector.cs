@@ -11,6 +11,8 @@ namespace PhantomLimbsProjectors
 
         public bool regenerate = true;
 
+        public HediffDef focus;
+
         public HediffCompProperties_PhantomProjector Props => (HediffCompProperties_PhantomProjector)props;
 
         public bool Recovering => recovering;
@@ -25,6 +27,7 @@ namespace PhantomLimbsProjectors
             base.CompExposeData();
             Scribe_Values.Look(ref recovering, "recovering", defaultValue: false);
             Scribe_Values.Look(ref regenerate, "regenerate", defaultValue: true);
+            Scribe_Defs.Look(ref focus, "focus");
         }
 
         public override void CompPostTickInterval(ref float severityAdjustment, int delta)
@@ -54,6 +57,7 @@ namespace PhantomLimbsProjectors
             PhantomProjection.Status status = PhantomProjection.GetStatus(Pawn, Props.minSeverity, Props.maxSeverity);
             UpdateRecovery(status);
             PhantomProjection.Scale(Pawn, status, recovering);
+            PhantomFocus.Update(Pawn, this, status);
             if (regenerate)
             {
                 PhantomProjection.Regenerate(Pawn, Props.regenPerInterval, Props.neuralHeatPerSeverityHealed, Props.psyfocusPerSeverityHealed);
@@ -96,6 +100,11 @@ namespace PhantomLimbsProjectors
                 yield break;
             }
             yield return new Gizmo_PhantomStatus(Pawn, Props);
+            Gizmo focusGizmo = PhantomFocus.Gizmo(Pawn, this);
+            if (focusGizmo != null)
+            {
+                yield return focusGizmo;
+            }
         }
 
         public override string CompLabelInBracketsExtra

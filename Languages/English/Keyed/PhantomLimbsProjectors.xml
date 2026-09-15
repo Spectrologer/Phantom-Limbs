@@ -39,6 +39,22 @@
   <PLP_Settings_UpkeepScale>Upkeep multiplier: {0}</PLP_Settings_UpkeepScale>
   <PLP_Settings_UpkeepScaleDesc>Scales every phantom upkeep: limbs, parts, overlays, jade limbs and manifested weapons. 100% is the default.</PLP_Settings_UpkeepScaleDesc>
   <PLP_Settings_Reset>Reset to default</PLP_Settings_Reset>
+  <PLP_Settings_SimpleMode>Simple mode</PLP_Settings_SimpleMode>
+  <PLP_Settings_SimpleModeDesc>Only the psy projector, phantom limbs and overlays. Hides the jade gauntlet and its psycasts, manifested weapons, body cage, helmet and mask, along with their research.</PLP_Settings_SimpleModeDesc>
+  <PLP_Settings_RestartNeeded>Restart the game to apply.</PLP_Settings_RestartNeeded>
+
+  <PLP_Focus_Label>Focus: {0}</PLP_Focus_Label>
+  <PLP_Focus_None>none</PLP_Focus_None>
+  <PLP_Focus_Desc>Dedicates a {0} psyfocus reserve to one bonus. Left click cycles, right click picks. The bonus applies only while psyfocus stays above the raised upkeep line.</PLP_Focus_Desc>
+  <PLP_Focus_Starved>focus starved</PLP_Focus_Starved>
+  <PLP_HandCannon_NoAmmo>Needs {0} in inventory.</PLP_HandCannon_NoAmmo>
+  <PLP_HandCannon_Tip>Uses {0} from inventory.\nFizzle: {1}. Scorch: {2}. Backfire: {3}.</PLP_HandCannon_Tip>
+  <PLP_HandCannon_Dud>fizzle</PLP_HandCannon_Dud>
+  <PLP_HandCannon_Scorch>scorched</PLP_HandCannon_Scorch>
+  <PLP_HandCannon_Backfire>backfire!</PLP_HandCannon_Backfire>
+  <PLP_HandCannon_WallSlam>slam</PLP_HandCannon_WallSlam>
+  <PLP_HandCannon_BackfireMsg>{PAWN_nameDef}'s hand cannon backfired.</PLP_HandCannon_BackfireMsg>
+  <PLP_GizmoTipFocus>\n\nFocus: {0}, reserving {1} psyfocus.</PLP_GizmoTipFocus>
 
   <PLP_AlertFadingLabel>Phantoms fading</PLP_AlertFadingLabel>
   <PLP_AlertFadingDesc>These colonists no longer hold enough psyfocus to keep their phantoms at full strength. A faded phantom organ is a failed organ.\n\nGet them meditating, tended and resting.</PLP_AlertFadingDesc>

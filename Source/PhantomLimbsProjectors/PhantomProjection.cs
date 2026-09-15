@@ -191,6 +191,8 @@ namespace PhantomLimbsProjectors
             public float psyfocus;
             public float sensitivity;
             public float severity;
+            public float reserve;
+            public bool focusFed;
         }
 
         public static bool IsProjectorTier(Pawn pawn)
@@ -235,8 +237,15 @@ namespace PhantomLimbsProjectors
             tmpPhantoms.Clear();
             status.upkeep *= UpkeepFactor(pawn);
             status.upkeep += CompPhantomWeapon.HeldUpkeep(pawn);
+            HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
+            if (comp != null && comp.focus != null && JadeGauntlets.Paired(pawn))
+            {
+                status.reserve = comp.Props.focusReserve;
+                status.upkeep += status.reserve;
+            }
 
             status.psyfocus = pawn.psychicEntropy?.CurrentPsyfocus ?? 0f;
+            status.focusFed = status.reserve > 0f && status.psyfocus >= status.upkeep;
             float sensitivity = pawn.GetStatValue(StatDefOf.PsychicSensitivity);
             status.sensitivity = sensitivity;
 

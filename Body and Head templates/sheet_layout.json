@@ -1,0 +1,675 @@
+﻿{
+    "sheets":  {
+                   "BodySheet":  {
+                                     "Female_east":  [
+                                                         540,
+                                                         328
+                                                     ],
+                                     "Fat_south":  [
+                                                       260,
+                                                       1168
+                                                   ],
+                                     "Female_south":  [
+                                                          260,
+                                                          328
+                                                      ],
+                                     "Hulk_north":  [
+                                                        820,
+                                                        888
+                                                    ],
+                                     "Male_north":  [
+                                                        820,
+                                                        48
+                                                    ],
+                                     "Hulk_south":  [
+                                                        260,
+                                                        888
+                                                    ],
+                                     "Hulk_east":  [
+                                                       540,
+                                                       888
+                                                   ],
+                                     "Male_south":  [
+                                                        260,
+                                                        48
+                                                    ],
+                                     "Fat_north":  [
+                                                       820,
+                                                       1168
+                                                   ],
+                                     "Fat_east":  [
+                                                      540,
+                                                      1168
+                                                  ],
+                                     "Female_north":  [
+                                                          820,
+                                                          328
+                                                      ],
+                                     "Thin_south":  [
+                                                        260,
+                                                        608
+                                                    ],
+                                     "Thin_north":  [
+                                                        820,
+                                                        608
+                                                    ],
+                                     "Thin_east":  [
+                                                       540,
+                                                       608
+                                                   ],
+                                     "Male_east":  [
+                                                       540,
+                                                       48
+                                                   ]
+                                 },
+                   "HeadSheet":  {
+                                     "Gaunt_east":  [
+                                                        540,
+                                                        3968
+                                                    ],
+                                     "Female_Narrow_Normal_north":  [
+                                                                        820,
+                                                                        3128
+                                                                    ],
+                                     "Female_Narrow_Wide_east":  [
+                                                                     540,
+                                                                     3688
+                                                                 ],
+                                     "Gaunt_north":  [
+                                                         820,
+                                                         3968
+                                                     ],
+                                     "Male_Average_Normal_south":  [
+                                                                       260,
+                                                                       48
+                                                                   ],
+                                     "Male_Average_Pointy_south":  [
+                                                                       260,
+                                                                       328
+                                                                   ],
+                                     "Female_Average_Wide_north":  [
+                                                                       820,
+                                                                       2568
+                                                                   ],
+                                     "Female_Narrow_Pointy_south":  [
+                                                                        260,
+                                                                        3408
+                                                                    ],
+                                     "Male_HeavyJaw_Normal_east":  [
+                                                                       540,
+                                                                       888
+                                                                   ],
+                                     "Female_HeavyJaw_Normal_east":  [
+                                                                         540,
+                                                                         2848
+                                                                     ],
+                                     "Male_Average_Normal_east":  [
+                                                                      540,
+                                                                      48
+                                                                  ],
+                                     "Male_Average_Wide_north":  [
+                                                                     820,
+                                                                     608
+                                                                 ],
+                                     "Female_HeavyJaw_Normal_south":  [
+                                                                          260,
+                                                                          2848
+                                                                      ],
+                                     "Male_Narrow_Wide_east":  [
+                                                                   540,
+                                                                   1728
+                                                               ],
+                                     "Female_Narrow_Wide_north":  [
+                                                                      820,
+                                                                      3688
+                                                                  ],
+                                     "Male_Average_Normal_north":  [
+                                                                       820,
+                                                                       48
+                                                                   ],
+                                     "Female_Narrow_Normal_south":  [
+                                                                        260,
+                                                                        3128
+                                                                    ],
+                                     "Male_Narrow_Pointy_north":  [
+                                                                      820,
+                                                                      1448
+                                                                  ],
+                                     "Female_Average_Normal_east":  [
+                                                                        540,
+                                                                        2008
+                                                                    ],
+                                     "Female_Average_Pointy_east":  [
+                                                                        540,
+                                                                        2288
+                                                                    ],
+                                     "Female_Narrow_Pointy_north":  [
+                                                                        820,
+                                                                        3408
+                                                                    ],
+                                     "Male_Narrow_Wide_north":  [
+                                                                    820,
+                                                                    1728
+                                                                ],
+                                     "Male_Narrow_Pointy_south":  [
+                                                                      260,
+                                                                      1448
+                                                                  ],
+                                     "Male_Narrow_Wide_south":  [
+                                                                    260,
+                                                                    1728
+                                                                ],
+                                     "Female_Average_Normal_north":  [
+                                                                         820,
+                                                                         2008
+                                                                     ],
+                                     "Male_HeavyJaw_Normal_south":  [
+                                                                        260,
+                                                                        888
+                                                                    ],
+                                     "Female_Average_Normal_south":  [
+                                                                         260,
+                                                                         2008
+                                                                     ],
+                                     "Male_HeavyJaw_Normal_north":  [
+                                                                        820,
+                                                                        888
+                                                                    ],
+                                     "Female_Narrow_Normal_east":  [
+                                                                       540,
+                                                                       3128
+                                                                   ],
+                                     "Male_Average_Wide_south":  [
+                                                                     260,
+                                                                     608
+                                                                 ],
+                                     "Female_Average_Pointy_north":  [
+                                                                         820,
+                                                                         2288
+                                                                     ],
+                                     "Male_Narrow_Normal_north":  [
+                                                                      820,
+                                                                      1168
+                                                                  ],
+                                     "Male_Average_Wide_east":  [
+                                                                    540,
+                                                                    608
+                                                                ],
+                                     "Male_Average_Pointy_east":  [
+                                                                      540,
+                                                                      328
+                                                                  ],
+                                     "Female_Average_Wide_south":  [
+                                                                       260,
+                                                                       2568
+                                                                   ],
+                                     "Male_Narrow_Normal_east":  [
+                                                                     540,
+                                                                     1168
+                                                                 ],
+                                     "Female_Narrow_Pointy_east":  [
+                                                                       540,
+                                                                       3408
+                                                                   ],
+                                     "Male_Narrow_Normal_south":  [
+                                                                      260,
+                                                                      1168
+                                                                  ],
+                                     "Female_Narrow_Wide_south":  [
+                                                                      260,
+                                                                      3688
+                                                                  ],
+                                     "Female_HeavyJaw_Normal_north":  [
+                                                                          820,
+                                                                          2848
+                                                                      ],
+                                     "Male_Narrow_Pointy_east":  [
+                                                                     540,
+                                                                     1448
+                                                                 ],
+                                     "Gaunt_south":  [
+                                                         260,
+                                                         3968
+                                                     ],
+                                     "Male_Average_Pointy_north":  [
+                                                                       820,
+                                                                       328
+                                                                   ],
+                                     "Female_Average_Wide_east":  [
+                                                                      540,
+                                                                      2568
+                                                                  ],
+                                     "Female_Average_Pointy_south":  [
+                                                                         260,
+                                                                         2288
+                                                                     ]
+                                 },
+                   "HelmetSheet":  {
+                                       "Gaunt_east":  [
+                                                          540,
+                                                          3968
+                                                      ],
+                                       "Female_Narrow_Normal_north":  [
+                                                                          820,
+                                                                          3128
+                                                                      ],
+                                       "Female_Narrow_Wide_east":  [
+                                                                       540,
+                                                                       3688
+                                                                   ],
+                                       "Gaunt_north":  [
+                                                           820,
+                                                           3968
+                                                       ],
+                                       "Male_Average_Normal_south":  [
+                                                                         260,
+                                                                         48
+                                                                     ],
+                                       "Male_Average_Pointy_south":  [
+                                                                         260,
+                                                                         328
+                                                                     ],
+                                       "Female_Average_Wide_north":  [
+                                                                         820,
+                                                                         2568
+                                                                     ],
+                                       "Female_Narrow_Pointy_south":  [
+                                                                          260,
+                                                                          3408
+                                                                      ],
+                                       "Male_HeavyJaw_Normal_east":  [
+                                                                         540,
+                                                                         888
+                                                                     ],
+                                       "Female_HeavyJaw_Normal_east":  [
+                                                                           540,
+                                                                           2848
+                                                                       ],
+                                       "Male_Average_Normal_east":  [
+                                                                        540,
+                                                                        48
+                                                                    ],
+                                       "Male_Average_Wide_north":  [
+                                                                       820,
+                                                                       608
+                                                                   ],
+                                       "Female_HeavyJaw_Normal_south":  [
+                                                                            260,
+                                                                            2848
+                                                                        ],
+                                       "Male_Narrow_Wide_east":  [
+                                                                     540,
+                                                                     1728
+                                                                 ],
+                                       "Female_Narrow_Wide_north":  [
+                                                                        820,
+                                                                        3688
+                                                                    ],
+                                       "Male_Average_Normal_north":  [
+                                                                         820,
+                                                                         48
+                                                                     ],
+                                       "Female_Narrow_Normal_south":  [
+                                                                          260,
+                                                                          3128
+                                                                      ],
+                                       "Male_Narrow_Pointy_north":  [
+                                                                        820,
+                                                                        1448
+                                                                    ],
+                                       "Female_Average_Normal_east":  [
+                                                                          540,
+                                                                          2008
+                                                                      ],
+                                       "Female_Average_Pointy_east":  [
+                                                                          540,
+                                                                          2288
+                                                                      ],
+                                       "Female_Narrow_Pointy_north":  [
+                                                                          820,
+                                                                          3408
+                                                                      ],
+                                       "Male_Narrow_Wide_north":  [
+                                                                      820,
+                                                                      1728
+                                                                  ],
+                                       "Male_Narrow_Pointy_south":  [
+                                                                        260,
+                                                                        1448
+                                                                    ],
+                                       "Male_Narrow_Wide_south":  [
+                                                                      260,
+                                                                      1728
+                                                                  ],
+                                       "Female_Average_Normal_north":  [
+                                                                           820,
+                                                                           2008
+                                                                       ],
+                                       "Male_HeavyJaw_Normal_south":  [
+                                                                          260,
+                                                                          888
+                                                                      ],
+                                       "Female_Average_Normal_south":  [
+                                                                           260,
+                                                                           2008
+                                                                       ],
+                                       "Male_HeavyJaw_Normal_north":  [
+                                                                          820,
+                                                                          888
+                                                                      ],
+                                       "Female_Narrow_Normal_east":  [
+                                                                         540,
+                                                                         3128
+                                                                     ],
+                                       "Male_Average_Wide_south":  [
+                                                                       260,
+                                                                       608
+                                                                   ],
+                                       "Female_Average_Pointy_north":  [
+                                                                           820,
+                                                                           2288
+                                                                       ],
+                                       "Male_Narrow_Normal_north":  [
+                                                                        820,
+                                                                        1168
+                                                                    ],
+                                       "Male_Average_Wide_east":  [
+                                                                      540,
+                                                                      608
+                                                                  ],
+                                       "Male_Average_Pointy_east":  [
+                                                                        540,
+                                                                        328
+                                                                    ],
+                                       "Female_Average_Wide_south":  [
+                                                                         260,
+                                                                         2568
+                                                                     ],
+                                       "Male_Narrow_Normal_east":  [
+                                                                       540,
+                                                                       1168
+                                                                   ],
+                                       "Female_Narrow_Pointy_east":  [
+                                                                         540,
+                                                                         3408
+                                                                     ],
+                                       "Male_Narrow_Normal_south":  [
+                                                                        260,
+                                                                        1168
+                                                                    ],
+                                       "Female_Narrow_Wide_south":  [
+                                                                        260,
+                                                                        3688
+                                                                    ],
+                                       "Female_HeavyJaw_Normal_north":  [
+                                                                            820,
+                                                                            2848
+                                                                        ],
+                                       "Male_Narrow_Pointy_east":  [
+                                                                       540,
+                                                                       1448
+                                                                   ],
+                                       "Gaunt_south":  [
+                                                           260,
+                                                           3968
+                                                       ],
+                                       "Male_Average_Pointy_north":  [
+                                                                         820,
+                                                                         328
+                                                                     ],
+                                       "Female_Average_Wide_east":  [
+                                                                        540,
+                                                                        2568
+                                                                    ],
+                                       "Female_Average_Pointy_south":  [
+                                                                           260,
+                                                                           2288
+                                                                       ]
+                                   },
+                   "MaskSheet":  {
+                                     "Gaunt_east":  [
+                                                        540,
+                                                        3968
+                                                    ],
+                                     "Female_Narrow_Normal_north":  [
+                                                                        820,
+                                                                        3128
+                                                                    ],
+                                     "Female_Narrow_Wide_east":  [
+                                                                     540,
+                                                                     3688
+                                                                 ],
+                                     "Gaunt_north":  [
+                                                         820,
+                                                         3968
+                                                     ],
+                                     "Male_Average_Normal_south":  [
+                                                                       260,
+                                                                       48
+                                                                   ],
+                                     "Male_Average_Pointy_south":  [
+                                                                       260,
+                                                                       328
+                                                                   ],
+                                     "Female_Average_Wide_north":  [
+                                                                       820,
+                                                                       2568
+                                                                   ],
+                                     "Female_Narrow_Pointy_south":  [
+                                                                        260,
+                                                                        3408
+                                                                    ],
+                                     "Male_HeavyJaw_Normal_east":  [
+                                                                       540,
+                                                                       888
+                                                                   ],
+                                     "Female_HeavyJaw_Normal_east":  [
+                                                                         540,
+                                                                         2848
+                                                                     ],
+                                     "Male_Average_Normal_east":  [
+                                                                      540,
+                                                                      48
+                                                                  ],
+                                     "Male_Average_Wide_north":  [
+                                                                     820,
+                                                                     608
+                                                                 ],
+                                     "Female_HeavyJaw_Normal_south":  [
+                                                                          260,
+                                                                          2848
+                                                                      ],
+                                     "Male_Narrow_Wide_east":  [
+                                                                   540,
+                                                                   1728
+                                                               ],
+                                     "Female_Narrow_Wide_north":  [
+                                                                      820,
+                                                                      3688
+                                                                  ],
+                                     "Male_Average_Normal_north":  [
+                                                                       820,
+                                                                       48
+                                                                   ],
+                                     "Female_Narrow_Normal_south":  [
+                                                                        260,
+                                                                        3128
+                                                                    ],
+                                     "Male_Narrow_Pointy_north":  [
+                                                                      820,
+                                                                      1448
+                                                                  ],
+                                     "Female_Average_Normal_east":  [
+                                                                        540,
+                                                                        2008
+                                                                    ],
+                                     "Female_Average_Pointy_east":  [
+                                                                        540,
+                                                                        2288
+                                                                    ],
+                                     "Female_Narrow_Pointy_north":  [
+                                                                        820,
+                                                                        3408
+                                                                    ],
+                                     "Male_Narrow_Wide_north":  [
+                                                                    820,
+                                                                    1728
+                                                                ],
+                                     "Male_Narrow_Pointy_south":  [
+                                                                      260,
+                                                                      1448
+                                                                  ],
+                                     "Male_Narrow_Wide_south":  [
+                                                                    260,
+                                                                    1728
+                                                                ],
+                                     "Female_Average_Normal_north":  [
+                                                                         820,
+                                                                         2008
+                                                                     ],
+                                     "Male_HeavyJaw_Normal_south":  [
+                                                                        260,
+                                                                        888
+                                                                    ],
+                                     "Female_Average_Normal_south":  [
+                                                                         260,
+                                                                         2008
+                                                                     ],
+                                     "Male_HeavyJaw_Normal_north":  [
+                                                                        820,
+                                                                        888
+                                                                    ],
+                                     "Female_Narrow_Normal_east":  [
+                                                                       540,
+                                                                       3128
+                                                                   ],
+                                     "Male_Average_Wide_south":  [
+                                                                     260,
+                                                                     608
+                                                                 ],
+                                     "Female_Average_Pointy_north":  [
+                                                                         820,
+                                                                         2288
+                                                                     ],
+                                     "Male_Narrow_Normal_north":  [
+                                                                      820,
+                                                                      1168
+                                                                  ],
+                                     "Male_Average_Wide_east":  [
+                                                                    540,
+                                                                    608
+                                                                ],
+                                     "Male_Average_Pointy_east":  [
+                                                                      540,
+                                                                      328
+                                                                  ],
+                                     "Female_Average_Wide_south":  [
+                                                                       260,
+                                                                       2568
+                                                                   ],
+                                     "Male_Narrow_Normal_east":  [
+                                                                     540,
+                                                                     1168
+                                                                 ],
+                                     "Female_Narrow_Pointy_east":  [
+                                                                       540,
+                                                                       3408
+                                                                   ],
+                                     "Male_Narrow_Normal_south":  [
+                                                                      260,
+                                                                      1168
+                                                                  ],
+                                     "Female_Narrow_Wide_south":  [
+                                                                      260,
+                                                                      3688
+                                                                  ],
+                                     "Female_HeavyJaw_Normal_north":  [
+                                                                          820,
+                                                                          2848
+                                                                      ],
+                                     "Male_Narrow_Pointy_east":  [
+                                                                     540,
+                                                                     1448
+                                                                 ],
+                                     "Gaunt_south":  [
+                                                         260,
+                                                         3968
+                                                     ],
+                                     "Male_Average_Pointy_north":  [
+                                                                       820,
+                                                                       328
+                                                                   ],
+                                     "Female_Average_Wide_east":  [
+                                                                      540,
+                                                                      2568
+                                                                  ],
+                                     "Female_Average_Pointy_south":  [
+                                                                         260,
+                                                                         2288
+                                                                     ]
+                                 },
+                   "PsyShieldSheet":  {
+                                          "Female_east":  [
+                                                              540,
+                                                              328
+                                                          ],
+                                          "Fat_south":  [
+                                                            260,
+                                                            1168
+                                                        ],
+                                          "Female_south":  [
+                                                               260,
+                                                               328
+                                                           ],
+                                          "Hulk_north":  [
+                                                             820,
+                                                             888
+                                                         ],
+                                          "Male_north":  [
+                                                             820,
+                                                             48
+                                                         ],
+                                          "Hulk_south":  [
+                                                             260,
+                                                             888
+                                                         ],
+                                          "Hulk_east":  [
+                                                            540,
+                                                            888
+                                                        ],
+                                          "Male_south":  [
+                                                             260,
+                                                             48
+                                                         ],
+                                          "Fat_north":  [
+                                                            820,
+                                                            1168
+                                                        ],
+                                          "Fat_east":  [
+                                                           540,
+                                                           1168
+                                                       ],
+                                          "Female_north":  [
+                                                               820,
+                                                               328
+                                                           ],
+                                          "Thin_south":  [
+                                                             260,
+                                                             608
+                                                         ],
+                                          "Thin_north":  [
+                                                             820,
+                                                             608
+                                                         ],
+                                          "Thin_east":  [
+                                                            540,
+                                                            608
+                                                        ],
+                                          "Male_east":  [
+                                                            540,
+                                                            48
+                                                        ]
+                                      }
+               },
+    "cell":  256
+}

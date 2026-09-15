@@ -202,7 +202,7 @@ namespace PhantomLimbsProjectors.CE
 
         public override IEnumerable<Gizmo> CompGetGizmos()
         {
-            if (!Pawn.IsColonistPlayerControlled || !JadeGauntlets.FreeAmmo(Pawn))
+            if (!Pawn.IsColonistPlayerControlled || !JadeGauntlets.Paired(Pawn))
             {
                 yield break;
             }
@@ -294,7 +294,7 @@ namespace PhantomLimbsProjectors.CE
         private bool Eligible(CompAmmoUser ammo)
         {
             return enabled && ammo != null && ammo.UseAmmo && ammo.HasMagazine && !ammo.IsAOEWeapon
-                && JadeGauntlets.FreeAmmo(Pawn);
+                && JadeGauntlets.Paired(Pawn);
         }
 
         private static AmmoDef FillType(CompAmmoUser ammo)

@@ -4,7 +4,7 @@
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>PLP_InstallJadeGauntlet</defName>
     <label>install jade gauntlet</label>
-    <description>Install a jade gauntlet in place of a hand. Needs a Projector. It cannot be removed.</description>
+    <description>Install a jade gauntlet in place of a hand. Needs a Projector. It cannot be removed through surgery.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_JadeGauntlet</ThingDef>
       <HediffDef>PLP_JadeGauntlet</HediffDef>

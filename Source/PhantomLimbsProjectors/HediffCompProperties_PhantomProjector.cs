@@ -19,6 +19,9 @@ namespace PhantomLimbsProjectors
 
         public bool lethalOnRemoval = true;
 
+        public float focusReserve = 0.15f;
+        public List<PhantomFocusOption> focusOptions;
+
         public float regenPerInterval = 0.06f;
 
         public float neuralHeatPerSeverityHealed = 8f;

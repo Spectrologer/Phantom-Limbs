@@ -500,7 +500,7 @@ namespace PhantomLimbsProjectors
             Update(pawn);
         }
 
-        public static bool FreeAmmo(Pawn pawn)
+        public static bool Paired(Pawn pawn)
         {
             return PhantomProjection.IsProjectorTier(pawn) && Count(pawn, animatedOnly: true) >= 2;
         }

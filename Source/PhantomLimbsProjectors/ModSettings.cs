@@ -11,10 +11,13 @@ namespace PhantomLimbsProjectors
 
         public float upkeepScale = DefaultUpkeepScale;
 
+        public bool simpleMode;
+
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_Values.Look(ref upkeepScale, "upkeepScale", DefaultUpkeepScale);
+            Scribe_Values.Look(ref simpleMode, "simpleMode", false);
         }
     }
 
@@ -28,6 +31,8 @@ namespace PhantomLimbsProjectors
         }
 
         public static float UpkeepScale => Settings?.upkeepScale ?? PLPSettings.DefaultUpkeepScale;
+
+        public static bool SimpleMode => Settings?.simpleMode ?? false;
 
         public override string SettingsCategory()
         {
@@ -43,6 +48,12 @@ namespace PhantomLimbsProjectors
             if (listing.ButtonText("PLP_Settings_Reset".Translate()))
             {
                 Settings.upkeepScale = PLPSettings.DefaultUpkeepScale;
+            }
+            listing.Gap();
+            listing.CheckboxLabeled("PLP_Settings_SimpleMode".Translate(), ref Settings.simpleMode, "PLP_Settings_SimpleModeDesc".Translate());
+            if (Settings.simpleMode != SimpleModeStartup.AppliedSimpleMode)
+            {
+                listing.Label("PLP_Settings_RestartNeeded".Translate());
             }
             listing.End();
         }

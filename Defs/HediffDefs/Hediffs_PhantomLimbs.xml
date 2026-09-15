@@ -15,21 +15,15 @@
       <li Class="PhantomLimbsProjectors.Unremovable" />
     </modExtensions>
     <renderNodeProperties>
-      <li>
-        <texPath>Things/Pawn/Humanlike/PsyProjector/PsyProjector</texPath>
+      <li MayRequire="Ludeon.RimWorld.Ideology">
+        <texPath>Things/Pawn/Humanlike/Apparel/Blindfold/Blindfold</texPath>
         <parentTagDef>Head</parentTagDef>
-        <drawSize>(0.45, 0.55)</drawSize>
+        <color>(120,190,140)</color>
+        <drawSize>(1.5, 1.5)</drawSize>
         <drawData>
           <defaultData>
-            <layer>57</layer>
-            <offset>(0, 0, -0.05)</offset>
+            <layer>61</layer>
           </defaultData>
-          <dataEast>
-            <offset>(0, 0, -0.07)</offset>
-          </dataEast>
-          <dataWest>
-            <offset>(0, 0, -0.07)</offset>
-          </dataWest>
         </drawData>
       </li>
     </renderNodeProperties>
@@ -65,6 +59,15 @@
         <weaponOverlayHediff>PLP_WeaponOverlayManifestation</weaponOverlayHediff>
 
         <lethalOnRemoval>true</lethalOnRemoval>
+
+        <focusReserve>0.15</focusReserve>
+        <focusOptions>
+          <li><hediff>PLP_FocusAiming</hediff><iconPath>UI/Commands/FireAtWill</iconPath></li>
+          <li><hediff>PLP_FocusReloads</hediff><iconPath>UI/Commands/AttackMelee</iconPath></li>
+          <li><hediff>PLP_FocusAccuracy</hediff><iconPath>UI/Commands/Attack</iconPath></li>
+          <li><hediff>PLP_FocusRange</hediff><iconPath>UI/Commands/Draft</iconPath></li>
+        </focusOptions>
+
         <regenPerInterval>0.06</regenPerInterval>
         <neuralHeatPerSeverityHealed>8</neuralHeatPerSeverityHealed>
         <psyfocusPerSeverityHealed>0.005</psyfocusPerSeverityHealed>
