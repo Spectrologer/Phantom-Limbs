@@ -11,6 +11,7 @@
       <RecipeDef>PLP_InstallHandCannon</RecipeDef>
       <HediffDef>PLP_HandCannon</HediffDef>
       <AbilityDef>PLP_FireHandCannon</AbilityDef>
+      <ThingDef>PLP_HandCannonBall</ThingDef>
     </descriptionHyperlinks>
     <techLevel>Medieval</techLevel>
     <thingCategories>
@@ -45,6 +46,7 @@
       </skillRequirements>
       <researchPrerequisite>Smithing</researchPrerequisite>
       <recipeUsers>
+        <li>CraftingSpot</li>
         <li>FueledSmithy</li>
         <li>ElectricSmithy</li>
       </recipeUsers>
@@ -52,6 +54,55 @@
     </recipeMaker>
   </ThingDef>
 
+  <!-- ==================== Ammo ==================== -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>PLP_HandCannonBall</defName>
+    <label>hand cannon ball</label>
+    <description>A steel ball with its own powder charge. Ammunition for the hand cannon.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_HandCannon</ThingDef>
+      <AbilityDef>PLP_FireHandCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <techLevel>Medieval</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Resource/Steel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(70,70,75)</color>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>25</stackLimit>
+    <costList>
+      <Steel>15</Steel>
+      <Chemfuel>2</Chemfuel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+      <WorkToMake>900</WorkToMake>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>Smithing</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>305</displayPriority>
+    </recipeMaker>
+  </ThingDef>
   <!-- ==================== Surgery ==================== -->
 
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
@@ -160,10 +211,8 @@
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon">
         <projectileDef>PLP_Proj_HandCannonBall</projectileDef>
-        <powder>Chemfuel</powder>
-        <powderCount>2</powderCount>
-        <ball>Steel</ball>
-        <ballCount>2</ballCount>
+        <ball>PLP_HandCannonBall</ball>
+        <ballCount>1</ballCount>
 
         <!-- Scatter radius around the target by Shooting skill -->
         <missRadiusByShooting>

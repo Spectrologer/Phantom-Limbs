@@ -1,2 +1,28 @@
+# Build output
 Source/*/obj/
 Source/*/bin/
+*.pdb
+*.mdb
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+
+# RimWorld generates these next to the .png when it loads the mod.
+# They shadow the .png, so a stale one will show old art after a texture change.
+*.dds
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Scratch / working files
+*.bak
+*.tmp
+*~
+*.psd~

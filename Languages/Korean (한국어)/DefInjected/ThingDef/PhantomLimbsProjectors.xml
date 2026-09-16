@@ -3,11 +3,8 @@
 
   <PLP_PsychicMonosword.tools.1.label>칼끝</PLP_PsychicMonosword.tools.1.label>
   <PLP_FingerSmg.tools.0.label>손</PLP_FingerSmg.tools.0.label>
-  <PLP_PsychicPersonaMonosword.tools.2.label>칼날</PLP_PsychicPersonaMonosword.tools.2.label>
   <PLP_FingerSniper.label>손가락 총 (충전)</PLP_FingerSniper.label>
-  <PLP_PsychicPersonaMonosword.description>구현된 결속 단분자검으로, 단분자검보다 빠릅니다. 베기 및 찌르기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 9단계.</PLP_PsychicPersonaMonosword.description>
   <PLP_Helmet.label>환영 투구</PLP_Helmet.label>
-  <PLP_PsychicPersonaMonosword.tools.1.label>칼끝</PLP_PsychicPersonaMonosword.tools.1.label>
   <PLP_Projector.label>정신 투영기</PLP_Projector.label>
   <PLP_Mask.label>환영 가면</PLP_Mask.label>
   <PLP_Proj_JenoCannonFive.label>제노 캐논 포탄</PLP_Proj_JenoCannonFive.label>
@@ -16,7 +13,6 @@
   <PLP_PsychicMace.tools.0.label>머리</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>손가락 총</PLP_FingerPistol.label>
   <PLP_PsychicGladius.description>구현된 검입니다. 베기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 3단계.</PLP_PsychicGladius.description>
-  <PLP_PsychicPersonaMonosword.tools.0.label>손잡이</PLP_PsychicPersonaMonosword.tools.0.label>
   <PLP_PsychicGladius.tools.0.label>칼날</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>방어도를 무시하는 강력한 산탄 한 발을 근거리로 발사하는 손가락 총입니다. 사격할 때마다 초집중, 신경열, 혈액을 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>방어도를 무시하는 비취옥 조약돌을 짧은 사거리로 발사하는 손가락 총입니다. 사격할 때마다 초집중, 신경열, 혈액을 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_FingerPistol.description>
@@ -34,7 +30,6 @@
   <PLP_JadeGauntlet.description>비취옥 의수입니다. 누구나 이식할 수 있지만 투영자만 움직이고 사용할 수 있으며, 그 외의 사람에게는 축 늘어져 있습니다. 제거할 수 없습니다.</PLP_JadeGauntlet.description>
   <PLP_PsychicGladius.label>정신 검</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>충전된 손가락 탄</PLP_Bullet_Sniper.label>
-  <PLP_PsychicPersonaMonosword.label>정신 결속 단분자검</PLP_PsychicPersonaMonosword.label>
   <PLP_BodyCage.label>신체 우리</PLP_BodyCage.label>
   <PLP_PsychicMace.label>정신 철퇴</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>손가락 총 (점사)</PLP_FingerSmg.label>

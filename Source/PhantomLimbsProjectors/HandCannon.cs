@@ -135,7 +135,7 @@ namespace PhantomLimbsProjectors
         public override string ExtraTooltipPart()
         {
             int skill = Shooting(parent.pawn);
-            return "PLP_HandCannon_Tip".Translate(
+            return "PLP_HandCannonImplant_Tip".Translate(
                 AmmoText(),
                 Chance(Props.dudChanceByShooting, skill).ToStringPercent(),
                 Chance(Props.scorchChanceByShooting, skill).ToStringPercent(),

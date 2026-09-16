@@ -3,11 +3,8 @@
 
   <PLP_PsychicMonosword.tools.1.label>punta</PLP_PsychicMonosword.tools.1.label>
   <PLP_FingerSmg.tools.0.label>mano</PLP_FingerSmg.tools.0.label>
-  <PLP_PsychicPersonaMonosword.tools.2.label>filo</PLP_PsychicPersonaMonosword.tools.2.label>
   <PLP_FingerSniper.label>pistola de dedo (cargada)</PLP_FingerSniper.label>
-  <PLP_PsychicPersonaMonosword.description>Mono-espada vinculada manifestada, más rápida que la mono-espada. Cortante y perforante; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 9.</PLP_PsychicPersonaMonosword.description>
   <PLP_Helmet.label>casco fantasma</PLP_Helmet.label>
-  <PLP_PsychicPersonaMonosword.tools.1.label>punta</PLP_PsychicPersonaMonosword.tools.1.label>
   <PLP_Projector.label>psiproyector</PLP_Projector.label>
   <PLP_Mask.label>máscara fantasma</PLP_Mask.label>
   <PLP_Proj_JenoCannonFive.label>disparo de cañón jeno</PLP_Proj_JenoCannonFive.label>
@@ -16,7 +13,6 @@
   <PLP_PsychicMace.tools.0.label>cabeza</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>pistola de dedo</PLP_FingerPistol.label>
   <PLP_PsychicGladius.description>Gladius manifestado. Cortante; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 3.</PLP_PsychicGladius.description>
-  <PLP_PsychicPersonaMonosword.tools.0.label>empuñadura</PLP_PsychicPersonaMonosword.tools.0.label>
   <PLP_PsychicGladius.tools.0.label>filo</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Pistola de dedo que dispara una única descarga amplia y potente que ignora la armadura, a quemarropa. Cada disparo cuesta psifoco, calentamiento neural y sangre. Se disipa si se suelta o si el portador no puede pagar.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Pistola de dedo que dispara guijarros de jade que ignoran la armadura, a corta distancia. Cada disparo cuesta psifoco, calentamiento neural y sangre. Se disipa si se suelta o si el portador no puede pagar.</PLP_FingerPistol.description>
@@ -34,7 +30,6 @@
   <PLP_JadeGauntlet.description>Mano protésica de jade. Cualquiera puede llevarla implantada, pero solo un Proyector puede animarla y usarla; en otra persona cuelga inerte. No se puede extraer.</PLP_JadeGauntlet.description>
   <PLP_PsychicGladius.label>gladius psíquico</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>proyectil de dedo cargado</PLP_Bullet_Sniper.label>
-  <PLP_PsychicPersonaMonosword.label>mono-espada vinculada psíquica</PLP_PsychicPersonaMonosword.label>
   <PLP_BodyCage.label>jaula corporal</PLP_BodyCage.label>
   <PLP_PsychicMace.label>maza psíquica</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>pistola de dedo (ráfaga)</PLP_FingerSmg.label>

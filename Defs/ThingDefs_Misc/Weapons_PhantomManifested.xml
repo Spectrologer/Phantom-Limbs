@@ -158,48 +158,46 @@
   </ThingDef>
 
   <ThingDef ParentName="PLP_PsychicMeleeBase">
-    <defName>PLP_PsychicPersonaMonosword</defName>
+    <defName>PLP_PsychicZeushammer</defName>
     <techLevel>Ultra</techLevel>
-    <label>psychic persona monosword</label>
-    <description>A manifested persona monosword. Slashing and piercing, faster than the monosword. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <label>psychic zeushammer</label>
+    <description>A manifested zeushammer. Blunt, with an EMP burst on impact. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
+      <texPath>Things/Item/Equipment/WeaponMelee/ZeusHammer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(190,130,255)</color>
+      <color>(140,70,235)</color>
     </graphicData>
-    <soundInteract>Interact_BladelinkMonoSword</soundInteract>
-    <meleeHitSound>MeleeHit_BladelinkMonoSword</meleeHitSound>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
     <equippedAngleOffset>-65</equippedAngleOffset>
     <weaponClasses>
-      <li>MeleePiercer</li>
+      <li>MeleeBlunt</li>
     </weaponClasses>
     <tools>
       <li>
         <label>handle</label>
         <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>head</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>12</power>
-        <cooldownTime>1.6</cooldownTime>
+        <power>31</power>
+        <cooldownTime>3</cooldownTime>
         <armorPenetration>10</armorPenetration>
-      </li>
-      <li>
-        <label>point</label>
-        <capacities>
-          <li>Stab</li>
-        </capacities>
-        <power>27</power>
-        <cooldownTime>1.6</cooldownTime>
-        <armorPenetration>10</armorPenetration>
-      </li>
-      <li>
-        <label>edge</label>
-        <capacities>
-          <li>Cut</li>
-        </capacities>
-        <power>27</power>
-        <cooldownTime>1.6</cooldownTime>
-        <armorPenetration>10</armorPenetration>
+        <extraMeleeDamages>
+          <li>
+            <def>EMP</def>
+            <amount>9</amount>
+          </li>
+        </extraMeleeDamages>
       </li>
     </tools>
   </ThingDef>

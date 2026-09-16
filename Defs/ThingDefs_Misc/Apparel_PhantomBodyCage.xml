@@ -4,7 +4,7 @@
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>PLP_BodyCage</defName>
     <label>body cage</label>
-    <description>A jade-set cuirass of metal ribs. It holds far more neural heat and sheds it more slowly.</description>
+    <description>Thin plates held together with wirey metal, covered inside with strands of jade. Allows the user to dissipate psychic heat across their body and hold more of it. Hard to get into, and doesn't offer as much protection as other plate armors. Its exposed nature makes it more vulnerable to piercing attacks, although when paired with a psychic helmet, this threat is mitigated somewhat.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_Projector</ThingDef>
     </descriptionHyperlinks>
@@ -47,6 +47,7 @@
         <li>Shoulders</li>
       </bodyPartGroups>
       <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomBodyCage/PhantomBodyCage</wornGraphicPath>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
       <layers>
         <li>Middle</li>
         <li>Shell</li>

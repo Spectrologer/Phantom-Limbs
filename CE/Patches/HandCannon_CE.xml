@@ -23,4 +23,9 @@
     </value>
   </Operation>
 
+  <!-- CE uses its own round shot, so the crafted ball has no use; drop its recipe -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[defName="PLP_HandCannonBall"]/recipeMaker</xpath>
+  </Operation>
+
 </Patch>

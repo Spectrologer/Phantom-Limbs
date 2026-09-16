@@ -35,6 +35,7 @@
   <PLP_Manifest_NoTech>nothing to manifest at {0} tech</PLP_Manifest_NoTech>
   <PLP_Manifest_TechLocked>{0}: needs {1} research.</PLP_Manifest_TechLocked>
   <PLP_Manifest_LevelLocked>{0}: needs psylink level {1}.</PLP_Manifest_LevelLocked>
+  <PLP_Manifest_PairLocked>{0}: needs two animated gauntlets.</PLP_Manifest_PairLocked>
 
   <PLP_Settings_UpkeepScale>Upkeep multiplier: {0}</PLP_Settings_UpkeepScale>
   <PLP_Settings_UpkeepScaleDesc>Scales every phantom upkeep: limbs, parts, overlays, jade limbs and manifested weapons. 100% is the default.</PLP_Settings_UpkeepScaleDesc>
@@ -51,7 +52,7 @@
   <PLP_Ability_TooHungry>Needs at least {0} food.</PLP_Ability_TooHungry>
   <PLP_Ability_HungerCost>Costs {0} of the food bar. Needs at least {1} to cast.</PLP_Ability_HungerCost>
   <PLP_HandCannon_NoAmmo>Needs {0} in inventory.</PLP_HandCannon_NoAmmo>
-  <PLP_HandCannon_Tip>Uses {0} from inventory.\nFizzle: {1}. Scorch: {2}. Backfire: {3}.</PLP_HandCannon_Tip>
+  <PLP_HandCannonImplant_Tip>Uses {0} from inventory.\nFizzle: {1}. Scorch: {2}. Backfire: {3}.</PLP_HandCannonImplant_Tip>
   <PLP_HandCannon_Dud>fizzle</PLP_HandCannon_Dud>
   <PLP_HandCannon_Scorch>scorched</PLP_HandCannon_Scorch>
   <PLP_HandCannon_Backfire>backfire!</PLP_HandCannon_Backfire>

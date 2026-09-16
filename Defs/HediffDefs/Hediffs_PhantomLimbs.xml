@@ -17,8 +17,15 @@
     <renderNodeProperties>
       <li MayRequire="Ludeon.RimWorld.Ideology">
         <workerClass>PhantomLimbsProjectors.PawnRenderNodeWorker_Projector</workerClass>
-        <texPath>Things/Pawn/Humanlike/Apparel/Blindfold/Blindfold</texPath>
-        <parentTagDef>Head</parentTagDef>
+        <texPath>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Thin</texPath>
+        <bodyTypeGraphicPaths>
+          <Male>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Male</Male>
+          <Female>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Female</Female>
+          <Thin>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Thin</Thin>
+          <Hulk>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Hulk</Hulk>
+          <Fat>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Fat</Fat>
+        </bodyTypeGraphicPaths>
+        <parentTagDef>Body</parentTagDef>
         <color>(120,190,140)</color>
         <drawData>
           <defaultData>

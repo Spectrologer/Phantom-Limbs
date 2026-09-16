@@ -39,7 +39,7 @@
           <li><minLevel>2</minLevel><def>PLP_PsychicMace</def></li>
           <li><minLevel>3</minLevel><def>PLP_PsychicGladius</def></li>
           <li><minLevel>7</minLevel><def>PLP_PsychicMonosword</def></li>
-          <li><minLevel>9</minLevel><def>PLP_PsychicPersonaMonosword</def></li>
+          <li><minLevel>9</minLevel><def>PLP_PsychicZeushammer</def></li>
         </tiers>
       </li>
 
@@ -88,7 +88,7 @@
           <li><minLevel>2</minLevel><def>PLP_FingerSmg</def></li>
           <li><minLevel>3</minLevel><def>PLP_FingerShotgun</def></li>
           <li><minLevel>4</minLevel><def>PLP_FingerSniper</def></li>
-          <li><minLevel>5</minLevel><def>PLP_FingerMinigun</def></li>
+          <li><minLevel>5</minLevel><requiresPair>true</requiresPair><def>PLP_FingerMinigun</def></li>
         </tiers>
       </li>
       <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">

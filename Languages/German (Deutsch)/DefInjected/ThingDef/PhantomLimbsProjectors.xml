@@ -3,11 +3,8 @@
 
   <PLP_PsychicMonosword.tools.1.label>Spitze</PLP_PsychicMonosword.tools.1.label>
   <PLP_FingerSmg.tools.0.label>Hand</PLP_FingerSmg.tools.0.label>
-  <PLP_PsychicPersonaMonosword.tools.2.label>Klinge</PLP_PsychicPersonaMonosword.tools.2.label>
   <PLP_FingerSniper.label>Fingerpistole (aufgeladen)</PLP_FingerSniper.label>
-  <PLP_PsychicPersonaMonosword.description>Manifestiertes Persona-Monoschwert, schneller als das Monoschwert. Schneidend und stechend; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 9.</PLP_PsychicPersonaMonosword.description>
   <PLP_Helmet.label>Phantomhelm</PLP_Helmet.label>
-  <PLP_PsychicPersonaMonosword.tools.1.label>Spitze</PLP_PsychicPersonaMonosword.tools.1.label>
   <PLP_Projector.label>Psyprojektor</PLP_Projector.label>
   <PLP_Mask.label>Phantommaske</PLP_Mask.label>
   <PLP_Proj_JenoCannonFive.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannonFive.label>
@@ -16,7 +13,6 @@
   <PLP_PsychicMace.tools.0.label>Kopf</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>Fingerpistole</PLP_FingerPistol.label>
   <PLP_PsychicGladius.description>Manifestierter Gladius. Schneidend; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 3.</PLP_PsychicGladius.description>
-  <PLP_PsychicPersonaMonosword.tools.0.label>Griff</PLP_PsychicPersonaMonosword.tools.0.label>
   <PLP_PsychicGladius.tools.0.label>Klinge</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Fingerpistole, die eine schwere, rüstungsignorierende Streuladung auf nahe Distanz abgibt. Jeder Schuss kostet Psyfokus, Neuralhitze und Blut. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Fingerpistole, die rüstungsignorierende Jadekiesel auf kurze Distanz verschießt. Jeder Schuss kostet Psyfokus, Neuralhitze und Blut. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann.</PLP_FingerPistol.description>
@@ -34,7 +30,6 @@
   <PLP_JadeGauntlet.description>Handprothese aus Jade. Jeder kann sie implantiert bekommen, aber nur ein Projektor kann sie beleben und benutzen; bei allen anderen hängt sie schlaff herab. Nicht entfernbar.</PLP_JadeGauntlet.description>
   <PLP_PsychicGladius.label>Psycho-Gladius</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>aufgeladenes Fingergeschoss</PLP_Bullet_Sniper.label>
-  <PLP_PsychicPersonaMonosword.label>Psycho-Persona-Monoschwert</PLP_PsychicPersonaMonosword.label>
   <PLP_BodyCage.label>Körperkäfig</PLP_BodyCage.label>
   <PLP_PsychicMace.label>Psycho-Streitkolben</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>Fingerpistole (Feuerstoß)</PLP_FingerSmg.label>

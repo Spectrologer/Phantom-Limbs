@@ -3,11 +3,8 @@
 
   <PLP_PsychicMonosword.tools.1.label>剑尖</PLP_PsychicMonosword.tools.1.label>
   <PLP_FingerSmg.tools.0.label>手</PLP_FingerSmg.tools.0.label>
-  <PLP_PsychicPersonaMonosword.tools.2.label>剑刃</PLP_PsychicPersonaMonosword.tools.2.label>
   <PLP_FingerSniper.label>指枪（蓄力）</PLP_FingerSniper.label>
-  <PLP_PsychicPersonaMonosword.description>显化的Δ&apos;单分子剑，比单分子剑更快。劈砍和穿刺；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级9。</PLP_PsychicPersonaMonosword.description>
   <PLP_Helmet.label>幻影头盔</PLP_Helmet.label>
-  <PLP_PsychicPersonaMonosword.tools.1.label>剑尖</PLP_PsychicPersonaMonosword.tools.1.label>
   <PLP_Projector.label>心灵投射器</PLP_Projector.label>
   <PLP_Mask.label>幻影面具</PLP_Mask.label>
   <PLP_Proj_JenoCannonFive.label>杰诺炮弹</PLP_Proj_JenoCannonFive.label>
@@ -16,7 +13,6 @@
   <PLP_PsychicMace.tools.0.label>前端</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>指枪</PLP_FingerPistol.label>
   <PLP_PsychicGladius.description>显化的短剑。劈砍；无视护甲。每次挥击消耗少量精神力。掉落或持有者无法支付时消散。启灵等级3。</PLP_PsychicGladius.description>
-  <PLP_PsychicPersonaMonosword.tools.0.label>剑柄</PLP_PsychicPersonaMonosword.tools.0.label>
   <PLP_PsychicGladius.tools.0.label>剑刃</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>发射一次无视护甲的重型散射的指枪，射程近。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>发射无视护甲的翡翠弹丸的指枪，射程短。每次射击消耗精神力、心灵熵和血液。掉落或持有者无法支付时消散。</PLP_FingerPistol.description>
@@ -34,7 +30,6 @@
   <PLP_JadeGauntlet.description>翡翠假手。任何人都可安装，但只有投射者能驱动并使用它；装在其他人身上则瘫软无力。无法移除。</PLP_JadeGauntlet.description>
   <PLP_PsychicGladius.label>心灵短剑</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>蓄力指弹</PLP_Bullet_Sniper.label>
-  <PLP_PsychicPersonaMonosword.label>心灵Δ&apos;单分子剑</PLP_PsychicPersonaMonosword.label>
   <PLP_BodyCage.label>躯体笼</PLP_BodyCage.label>
   <PLP_PsychicMace.label>心灵钉头锤</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>指枪（连发）</PLP_FingerSmg.label>

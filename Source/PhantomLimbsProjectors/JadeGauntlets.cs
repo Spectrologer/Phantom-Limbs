@@ -212,6 +212,7 @@ namespace PhantomLimbsProjectors
     {
         public int minLevel = 1;
         public ThingDef def;
+        public bool requiresPair;
     }
 
     public static class PsylinkTiers
@@ -304,7 +305,7 @@ namespace PhantomLimbsProjectors
             List<PsylinkTier> tiers = AllTiers();
             for (int i = 0; i < tiers.Count; i++)
             {
-                if (tiers[i].minLevel > level || !ColonyTech.Allows(pawn, tiers[i].def))
+                if (tiers[i].minLevel > level || !ColonyTech.Allows(pawn, tiers[i].def) || (tiers[i].requiresPair && !JadeGauntlets.Paired(pawn)))
                 {
                     continue;
                 }
@@ -353,6 +354,10 @@ namespace PhantomLimbsProjectors
             {
                 return "PLP_Manifest_TechLocked".Translate(tier.def.LabelCap, tier.def.techLevel.ToStringHuman()).Resolve();
             }
+            if (tier.requiresPair && !JadeGauntlets.Paired(pawn))
+            {
+                return "PLP_Manifest_PairLocked".Translate(tier.def.LabelCap).Resolve();
+            }
             return null;
         }
 
@@ -391,6 +396,11 @@ namespace PhantomLimbsProjectors
                 if (tiers[i].minLevel <= level && !ColonyTech.Allows(pawn, def))
                 {
                     string line = "PLP_Manifest_TechLocked".Translate(def.LabelCap, def.techLevel.ToStringHuman()).Resolve();
+                    tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
+                }
+                else if (tiers[i].minLevel <= level && tiers[i].requiresPair && !JadeGauntlets.Paired(pawn))
+                {
+                    string line = "PLP_Manifest_PairLocked".Translate(def.LabelCap).Resolve();
                     tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
                 }
             }

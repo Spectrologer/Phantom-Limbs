@@ -3,11 +3,8 @@
 
   <PLP_PsychicMonosword.tools.1.label>pointe</PLP_PsychicMonosword.tools.1.label>
   <PLP_FingerSmg.tools.0.label>main</PLP_FingerSmg.tools.0.label>
-  <PLP_PsychicPersonaMonosword.tools.2.label>tranchant</PLP_PsychicPersonaMonosword.tools.2.label>
   <PLP_FingerSniper.label>pistolet-doigt (chargé)</PLP_FingerSniper.label>
-  <PLP_PsychicPersonaMonosword.description>Épée mono-moléculaire consciente manifestée, plus rapide que l&apos;épée mono-moléculaire. Tranchante et perforante ; ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe si elle est lâchée ou si le porteur ne peut pas payer. Niveau de lien psychique 9.</PLP_PsychicPersonaMonosword.description>
   <PLP_Helmet.label>casque fantôme</PLP_Helmet.label>
-  <PLP_PsychicPersonaMonosword.tools.1.label>pointe</PLP_PsychicPersonaMonosword.tools.1.label>
   <PLP_Projector.label>projecteur psy</PLP_Projector.label>
   <PLP_Mask.label>masque fantôme</PLP_Mask.label>
   <PLP_Proj_JenoCannonFive.label>tir de canon jeno</PLP_Proj_JenoCannonFive.label>
@@ -16,7 +13,6 @@
   <PLP_PsychicMace.tools.0.label>tête</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>pistolet-doigt</PLP_FingerPistol.label>
   <PLP_PsychicGladius.description>Glaive manifesté. Tranchant ; ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe s&apos;il est lâché ou si le porteur ne peut pas payer. Niveau de lien psychique 3.</PLP_PsychicGladius.description>
-  <PLP_PsychicPersonaMonosword.tools.0.label>poignée</PLP_PsychicPersonaMonosword.tools.0.label>
   <PLP_PsychicGladius.tools.0.label>tranchant</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Pistolet-doigt tirant une seule gerbe lourde qui ignore l&apos;armure, à bout portant. Chaque tir coûte de la concentration psychique, de l&apos;échauffement neuronal et du sang. Se dissipe s&apos;il est lâché ou si le porteur ne peut pas payer.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Pistolet-doigt tirant des cailloux de jade qui ignorent l&apos;armure, à courte portée. Chaque tir coûte de la concentration psychique, de l&apos;échauffement neuronal et du sang. Se dissipe s&apos;il est lâché ou si le porteur ne peut pas payer.</PLP_FingerPistol.description>
@@ -34,7 +30,6 @@
   <PLP_JadeGauntlet.description>Prothèse de main en jade. N&apos;importe qui peut se la faire installer, mais seul un Projecteur peut l&apos;animer et s&apos;en servir ; chez les autres, elle pend, inerte. Ne peut pas être retirée.</PLP_JadeGauntlet.description>
   <PLP_PsychicGladius.label>glaive psychique</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>trait de doigt chargé</PLP_Bullet_Sniper.label>
-  <PLP_PsychicPersonaMonosword.label>épée mono-moléculaire consciente psychique</PLP_PsychicPersonaMonosword.label>
   <PLP_BodyCage.label>cage corporelle</PLP_BodyCage.label>
   <PLP_PsychicMace.label>masse psychique</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>pistolet-doigt (rafale)</PLP_FingerSmg.label>
