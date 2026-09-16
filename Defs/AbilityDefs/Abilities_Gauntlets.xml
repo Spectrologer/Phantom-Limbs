@@ -146,4 +146,66 @@
     </comps>
   </AbilityDef>
 
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_SunGrenade</defName>
+    <label>sun grenade</label>
+    <description>Burn food, focus and blood into a blunt blast at a target, about as strong as a frag grenade. The area is left wet. Needs two animated gauntlets and a well-fed Projector.</description>
+    <level>0</level>
+    <iconPath>UI/Commands/Attack</iconPath>
+    <hostile>true</hostile>
+    <targetRequired>true</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.20</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <range>12.9</range>
+      <warmupTime>1.5</warmupTime>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawAimPie>true</drawAimPie>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityHungerCost">
+        <foodCost>0.75</foodCost>
+        <minFood>0.70</minFood>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.20</bloodLoss>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilitySunGrenade">
+        <damageDef>PLP_SunBlast</damageDef>
+        <damageAmount>45</damageAmount>
+        <radius>1.9</radius>
+        <wetFilth>Filth_Water</wetFilth>
+        <soakPawns>true</soakPawns>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <DamageDef ParentName="Bomb">
+    <defName>PLP_SunBlast</defName>
+    <label>sun blast</label>
+    <deathMessage>{0} has died in a sun blast.</deathMessage>
+    <hediff>Crush</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <armorCategory>Blunt</armorCategory>
+    <defaultDamage>45</defaultDamage>
+    <defaultArmorPenetration>0.10</defaultArmorPenetration>
+    <explosionColorCenter>(1, 0.95, 0.6)</explosionColorCenter>
+    <explosionColorEdge>(1, 0.8, 0.45)</explosionColorEdge>
+  </DamageDef>
+
 </Defs>

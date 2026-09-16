@@ -16,10 +16,10 @@
     </modExtensions>
     <renderNodeProperties>
       <li MayRequire="Ludeon.RimWorld.Ideology">
+        <workerClass>PhantomLimbsProjectors.PawnRenderNodeWorker_Projector</workerClass>
         <texPath>Things/Pawn/Humanlike/Apparel/Blindfold/Blindfold</texPath>
         <parentTagDef>Head</parentTagDef>
         <color>(120,190,140)</color>
-        <drawSize>(1.5, 1.5)</drawSize>
         <drawData>
           <defaultData>
             <layer>61</layer>

@@ -11,6 +11,7 @@
       <AbilityDef>PLP_ManifestFinger</AbilityDef>
       <AbilityDef>PLP_ManifestKnife</AbilityDef>
       <AbilityDef>PLP_JenoCannon</AbilityDef>
+      <AbilityDef>PLP_SunGrenade</AbilityDef>
     </descriptionHyperlinks>
     <hediffClass>PhantomLimbsProjectors.Hediff_JadeLimb</hediffClass>
     <spawnThingOnRemoved>PLP_JadeGauntlet</spawnThingOnRemoved>
@@ -34,6 +35,9 @@
           <li>PLP_ManifestKnife</li>
           <li>PLP_JenoCannon</li>
         </abilitiesOne>
+        <abilitiesTwo>
+          <li>PLP_SunGrenade</li>
+        </abilitiesTwo>
       </li>
     </modExtensions>
     <comps>
