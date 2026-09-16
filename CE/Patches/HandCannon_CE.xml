@@ -1,21 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- With CE: the ball is CE mini round shot, and the cannon needs Gunpowder research -->
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/AbilityDef[defName="PLP_FireHandCannon"]/comps/li[@Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon"]/ball</xpath>
-    <value>
-      <ball>Ammo_MiniCannonBall_Round</ball>
-    </value>
-  </Operation>
-
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/AbilityDef[defName="PLP_FireHandCannon"]/comps/li[@Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon"]/ballCount</xpath>
-    <value>
-      <ballCount>1</ballCount>
-    </value>
-  </Operation>
-
+  <!-- With CE: the cannon needs Gunpowder research. Ammo is the mod's own hand cannon ball, same as vanilla. -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_HandCannon"]/recipeMaker/researchPrerequisite</xpath>
     <value>
@@ -23,9 +9,11 @@
     </value>
   </Operation>
 
-  <!-- CE uses its own round shot, so the crafted ball has no use; drop its recipe -->
-  <Operation Class="PatchOperationRemove">
-    <xpath>/Defs/ThingDef[defName="PLP_HandCannonBall"]/recipeMaker</xpath>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_HandCannonBall"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>CE_Gunpowder</researchPrerequisite>
+    </value>
   </Operation>
 
 </Patch>

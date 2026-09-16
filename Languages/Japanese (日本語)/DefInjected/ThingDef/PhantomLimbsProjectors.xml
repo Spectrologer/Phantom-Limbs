@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>ジェノ砲弾</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>頭</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>指鉄砲</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>具現化したグラディウスです.斬撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル3.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>具現化した斧です.斬撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル3.</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>刃</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>防具を無視する重い散弾を至近距離で1発撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>防具を無視するヒスイの礫を短射程で撃つ指鉄砲です.射撃ごとにサイフォーカス,ニューラルヒート,血液を消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_FingerPistol.description>
@@ -28,15 +28,15 @@
   <PLP_PsychicMonosword.label>サイキックモノソード</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>指鉄砲の弾</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>ヒスイ製の義手です.誰にでも移植できますが,動かして使えるのはプロジェクターだけです.それ以外の者では力なく垂れ下がります.取り外せません.</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>サイキックグラディウス</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>サイキックアックス</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>チャージ指弾</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>ボディケージ</PLP_BodyCage.label>
-  <PLP_PsychicMace.label>サイキックメイス</PLP_PsychicMace.label>
+  <PLP_PsychicMace.label>サイキックハンマー</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>指鉄砲(連射)</PLP_FingerSmg.label>
   <PLP_Mask.description>ファントムの維持コストを下げる,ヒスイと金属製の仮面です.品質が高いほど効果が大きくなります.</PLP_Mask.description>
   <PLP_Proj_JenoCannon.label>ジェノ砲弾</PLP_Proj_JenoCannon.label>
   <PLP_FingerMinigun.label>指鉄砲(嵐)</PLP_FingerMinigun.label>
-  <PLP_PsychicMace.description>具現化したメイスです.打撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル2.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.description>具現化したハンマーです.打撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.サイリンクレベル2.</PLP_PsychicMace.description>
   <PLP_PsychicIkwa.label>サイキックイクワ</PLP_PsychicIkwa.label>
   <PLP_FingerPistol.tools.0.label>手</PLP_FingerPistol.tools.0.label>
   <PLP_FingerShotgun.tools.0.label>手</PLP_FingerShotgun.tools.0.label>

@@ -32,9 +32,9 @@
     <label>psychic ikwa</label>
     <description>A manifested ikwa. Piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Ikwa</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicIkwa</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.0</drawSize>
     </graphicData>
     <uiIconScale>1.25</uiIconScale>
     <equippedAngleOffset>-25</equippedAngleOffset>
@@ -57,15 +57,15 @@
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicMace</defName>
     <techLevel>Medieval</techLevel>
-    <label>psychic mace</label>
-    <description>A manifested mace. Crushing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <label>psychic hammer</label>
+    <description>A manifested hammer. Crushing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Mace</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicHammer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.0</drawSize>
     </graphicData>
     <uiIconScale>1.2</uiIconScale>
-    <equippedAngleOffset>-65</equippedAngleOffset>
+    <equippedAngleOffset>-20</equippedAngleOffset>
     <weaponClasses>
       <li>MeleeBlunt</li>
     </weaponClasses>
@@ -85,12 +85,12 @@
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicGladius</defName>
     <techLevel>Medieval</techLevel>
-    <label>psychic gladius</label>
-    <description>A manifested gladius. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <label>psychic axe</label>
+    <description>A manifested axe. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Gladius</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicAxe</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.0</drawSize>
     </graphicData>
     <uiIconScale>1.2</uiIconScale>
     <equippedAngleOffset>-65</equippedAngleOffset>
@@ -116,13 +116,13 @@
     <label>psychic monosword</label>
     <description>A manifested monosword. Slashing and piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/Monosword</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicMonosword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.0</drawSize>
     </graphicData>
     <soundInteract>Interact_MonoSword</soundInteract>
     <meleeHitSound>MeleeHit_MonoSword</meleeHitSound>
-    <equippedAngleOffset>-65</equippedAngleOffset>
+    <equippedAngleOffset>-20</equippedAngleOffset>
     <weaponClasses>
       <li>MeleePiercer</li>
     </weaponClasses>
@@ -160,16 +160,21 @@
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicZeushammer</defName>
     <techLevel>Ultra</techLevel>
-    <label>psychic zeushammer</label>
-    <description>A manifested zeushammer. Blunt, with an EMP burst on impact. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <label>psychic doghammer</label>
+    <description>A manifested doghammer. Blunt, with an EMP burst on impact. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponMelee/ZeusHammer</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicDoghammer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.0</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0.1)</heldOffset>
+      </li>
+    </modExtensions>
     <soundInteract>Interact_ZeusHammer</soundInteract>
     <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
-    <equippedAngleOffset>-65</equippedAngleOffset>
+    <equippedAngleOffset>-20</equippedAngleOffset>
     <weaponClasses>
       <li>MeleeBlunt</li>
     </weaponClasses>
@@ -205,9 +210,9 @@
   <ThingDef ParentName="BaseGun" Name="PLP_FingerBase" Abstract="True">
     <techLevel>Neolithic</techLevel>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponRanged/Revolver</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(140,70,235)</color>
+      <drawSize>1.5</drawSize>
     </graphicData>
     <destroyOnDrop>true</destroyOnDrop>
     <tradeability>None</tradeability>
@@ -247,6 +252,12 @@
       <AccuracyLong>0.3</AccuracyLong>
       <RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
     </statBases>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
@@ -274,7 +285,7 @@
     <techLevel>Industrial</techLevel>
     <label>finger gun (burst)</label>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponRanged/MachinePistol</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
     </graphicData>
     <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -284,6 +295,12 @@
       <AccuracyLong>0.3</AccuracyLong>
       <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
     </statBases>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
@@ -313,7 +330,7 @@
     <techLevel>Industrial</techLevel>
     <label>finger gun (shot)</label>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponRanged/Shotgun</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
     </graphicData>
     <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -323,6 +340,12 @@
       <AccuracyLong>0.15</AccuracyLong>
       <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
     </statBases>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
@@ -350,7 +373,8 @@
     <techLevel>Spacer</techLevel>
     <label>finger gun (charged)</label>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponRanged/SniperRifle</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerSniper</texPath>
+      <drawSize>1.35</drawSize>
     </graphicData>
     <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -360,6 +384,13 @@
       <AccuracyLong>0.95</AccuracyLong>
       <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
     </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0)</heldOffset>
+        <aimAngleOffset>20</aimAngleOffset>
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
@@ -387,7 +418,8 @@
     <techLevel>Industrial</techLevel>
     <label>finger gun (storm)</label>
     <graphicData>
-      <texPath>Things/Item/Equipment/WeaponRanged/Minigun</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerMinigun</texPath>
+      <drawSize>1.35</drawSize>
     </graphicData>
     <description>A finger gun at a level 5 psylink: twenty weak bolts of manifested force in one long burst, ignoring armor. Every shot costs psyfocus, neural heat and blood, a little each. Dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -397,6 +429,14 @@
       <AccuracyLong>0.3</AccuracyLong>
       <RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
     </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0)</heldOffset>
+        <aimAngleOffset>30</aimAngleOffset>
+        <fireKickAngle>-15</fireKickAngle>
+        <fireKickTicks>5</fireKickTicks>
+      </li>
+    </modExtensions>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>

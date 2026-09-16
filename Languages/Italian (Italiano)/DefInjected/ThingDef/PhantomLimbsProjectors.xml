@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>colpo di cannone jeno</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>testa</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>pistola a dito</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>Gladio manifestato. Tagliente; ignora l&apos;armatura. Ogni colpo costa un po&apos; di psyfocus. Si dissolve se lasciato cadere o se il portatore non può pagare. Livello di psylink 3.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>Ascia manifestata. Tagliente; ignora l&apos;armatura. Ogni colpo costa un po&apos; di psyfocus. Si dissolve se lasciata cadere o se il portatore non può pagare. Livello di psylink 3.</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>lama</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Pistola a dito che spara una singola rosata pesante che ignora l&apos;armatura, a distanza ravvicinata. Ogni colpo costa psyfocus, calore neurale e sangue. Si dissolve se lasciata cadere o se il portatore non può pagare.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Pistola a dito che spara sassolini di giada che ignorano l&apos;armatura, a corto raggio. Ogni colpo costa psyfocus, calore neurale e sangue. Si dissolve se lasciata cadere o se il portatore non può pagare.</PLP_FingerPistol.description>
@@ -28,15 +28,15 @@
   <PLP_PsychicMonosword.label>monosword psichica</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>dardo di pistola a dito</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>Mano protesica di giada. Chiunque può farsela installare, ma solo un Proiettore può animarla e usarla; su chiunque altro pende inerte. Non può essere rimossa.</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>gladio psichico</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>ascia psichica</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>dardo a dito carico</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>gabbia corporea</PLP_BodyCage.label>
-  <PLP_PsychicMace.label>mazza psichica</PLP_PsychicMace.label>
+  <PLP_PsychicMace.label>martello psichico</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>pistola a dito (raffica)</PLP_FingerSmg.label>
   <PLP_Mask.description>Maschera di giada e metallo che riduce il mantenimento dei fantasmi. Maggiore qualità, maggiore effetto.</PLP_Mask.description>
   <PLP_Proj_JenoCannon.label>colpo di cannone jeno</PLP_Proj_JenoCannon.label>
   <PLP_FingerMinigun.label>pistola a dito (tempesta)</PLP_FingerMinigun.label>
-  <PLP_PsychicMace.description>Mazza manifestata. Contundente; ignora l&apos;armatura. Ogni colpo costa un po&apos; di psyfocus. Si dissolve se lasciata cadere o se il portatore non può pagare. Livello di psylink 2.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.description>Martello manifestato. Contundente; ignora l&apos;armatura. Ogni colpo costa un po&apos; di psyfocus. Si dissolve se lasciato cadere o se il portatore non può pagare. Livello di psylink 2.</PLP_PsychicMace.description>
   <PLP_PsychicIkwa.label>ikwa psichica</PLP_PsychicIkwa.label>
   <PLP_FingerPistol.tools.0.label>mano</PLP_FingerPistol.tools.0.label>
   <PLP_FingerShotgun.tools.0.label>mano</PLP_FingerShotgun.tools.0.label>

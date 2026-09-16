@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>제노 캐논 포탄</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>머리</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>손가락 총</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>구현된 검입니다. 베기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 3단계.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>구현된 도끼입니다. 베기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 3단계.</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>칼날</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>방어도를 무시하는 강력한 산탄 한 발을 근거리로 발사하는 손가락 총입니다. 사격할 때마다 초집중, 신경열, 혈액을 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>방어도를 무시하는 비취옥 조약돌을 짧은 사거리로 발사하는 손가락 총입니다. 사격할 때마다 초집중, 신경열, 혈액을 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_FingerPistol.description>
@@ -28,15 +28,15 @@
   <PLP_PsychicMonosword.label>정신 단분자검</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>손가락 총 탄</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>비취옥 의수입니다. 누구나 이식할 수 있지만 투영자만 움직이고 사용할 수 있으며, 그 외의 사람에게는 축 늘어져 있습니다. 제거할 수 없습니다.</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>정신 검</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>정신 도끼</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>충전된 손가락 탄</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>신체 우리</PLP_BodyCage.label>
-  <PLP_PsychicMace.label>정신 철퇴</PLP_PsychicMace.label>
+  <PLP_PsychicMace.label>정신 망치</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>손가락 총 (점사)</PLP_FingerSmg.label>
   <PLP_Mask.description>환영 유지비를 낮추는 비취옥과 금속으로 된 가면입니다. 품질이 좋을수록 효과가 큽니다.</PLP_Mask.description>
   <PLP_Proj_JenoCannon.label>제노 캐논 포탄</PLP_Proj_JenoCannon.label>
   <PLP_FingerMinigun.label>손가락 총 (폭풍)</PLP_FingerMinigun.label>
-  <PLP_PsychicMace.description>구현된 철퇴입니다. 분쇄 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 2단계.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.description>구현된 망치입니다. 분쇄 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다. 정신력 증폭 2단계.</PLP_PsychicMace.description>
   <PLP_PsychicIkwa.label>정신 단창</PLP_PsychicIkwa.label>
   <PLP_FingerPistol.tools.0.label>손</PLP_FingerPistol.tools.0.label>
   <PLP_FingerShotgun.tools.0.label>손</PLP_FingerShotgun.tools.0.label>

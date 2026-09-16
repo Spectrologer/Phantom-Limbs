@@ -16,6 +16,8 @@ namespace PhantomLimbsProjectors
         public int ballCount = 2;
 
         public SimpleCurve missRadiusByShooting;
+        // Chance the shot is aimed straight at the target; a miss scatters within missRadiusByShooting instead.
+        public SimpleCurve hitChanceByShooting;
 
         public SimpleCurve dudChanceByShooting;
         public SimpleCurve scorchChanceByShooting;
@@ -135,11 +137,16 @@ namespace PhantomLimbsProjectors
         public override string ExtraTooltipPart()
         {
             int skill = Shooting(parent.pawn);
-            return "PLP_HandCannonImplant_Tip".Translate(
+            string tip = "PLP_HandCannonImplant_Tip".Translate(
                 AmmoText(),
                 Chance(Props.dudChanceByShooting, skill).ToStringPercent(),
                 Chance(Props.scorchChanceByShooting, skill).ToStringPercent(),
                 Chance(Props.backfireChanceByShooting, skill).ToStringPercent());
+            if (Props.hitChanceByShooting != null)
+            {
+                tip += "\n" + "PLP_HandCannon_HitChance".Translate(Chance(Props.hitChanceByShooting, skill).ToStringPercent());
+            }
+            return tip;
         }
 
         public override bool AICanTargetNow(LocalTargetInfo target)
@@ -212,13 +219,21 @@ namespace PhantomLimbsProjectors
                 return;
             }
             LocalTargetInfo aim = target;
-            float radius = Props.missRadiusByShooting?.Evaluate(Shooting(pawn)) ?? 0f;
-            if (radius > 0.5f)
+            int skill = Shooting(pawn);
+            float radius = Props.missRadiusByShooting?.Evaluate(skill) ?? 0f;
+            bool onTarget = Props.hitChanceByShooting != null ? Rand.Chance(Chance(Props.hitChanceByShooting, skill)) : radius <= 0.5f;
+            if (!onTarget && radius > 0.5f)
             {
-                IntVec3 cell = target.Cell + GenRadial.RadialPattern[Rand.Range(0, GenRadial.NumCellsInRadius(radius))];
-                if (cell != target.Cell && cell.InBounds(map))
+                // Scatter to a cell near the target, never the target cell itself.
+                int cells = GenRadial.NumCellsInRadius(radius);
+                for (int i = 0; i < 8; i++)
                 {
-                    aim = new LocalTargetInfo(cell);
+                    IntVec3 cell = target.Cell + GenRadial.RadialPattern[Rand.Range(1, cells)];
+                    if (cell != target.Cell && cell.InBounds(map))
+                    {
+                        aim = new LocalTargetInfo(cell);
+                        break;
+                    }
                 }
             }
             Projectile projectile = (Projectile)GenSpawn.Spawn(Props.projectileDef, pawn.Position, map);
@@ -230,12 +245,18 @@ namespace PhantomLimbsProjectors
 
         private void Recoil(Pawn pawn, LocalTargetInfo target, ThingDef flyerDef)
         {
+            Fling(pawn, target.Cell, flyerDef, Props.recoilCells, Props.wallSlamDamage, Props.wallSlamStunTicks, faceFrom: true);
+        }
+
+        // Throws a pawn directly away from 'from'. Used for the firer's recoil and for a ball knocking its target back.
+        internal static void Fling(Pawn pawn, IntVec3 from, ThingDef flyerDef, IntRange cellsRange, float wallSlamDamage, IntRange wallSlamStunTicks, bool faceFrom)
+        {
             Map map = pawn.Map;
-            if (map == null || flyerDef == null)
+            if (map == null || flyerDef == null || pawn.Dead)
             {
                 return;
             }
-            Vector3 away = pawn.Position.ToVector3Shifted() - target.Cell.ToVector3Shifted();
+            Vector3 away = pawn.Position.ToVector3Shifted() - from.ToVector3Shifted();
             away.y = 0f;
             if (away.sqrMagnitude < 0.01f)
             {
@@ -243,7 +264,7 @@ namespace PhantomLimbsProjectors
             }
             away.Normalize();
 
-            int wanted = Props.recoilCells.RandomInRange;
+            int wanted = cellsRange.RandomInRange;
             int flown = 0;
             IntVec3 landing = pawn.Position;
             for (int i = 1; i <= wanted; i++)
@@ -264,14 +285,17 @@ namespace PhantomLimbsProjectors
             if (flown < wanted)
             {
                 Float(pawn, "PLP_HandCannon_WallSlam");
-                Hurt(pawn, DamageDefOf.Blunt, Props.wallSlamDamage, null);
+                Hurt(pawn, DamageDefOf.Blunt, wallSlamDamage, null);
             }
             if (landing == pawn.Position)
             {
-                pawn.stances?.stunner.StunFor(Props.wallSlamStunTicks.RandomInRange, pawn, addBattleLog: false);
+                pawn.stances?.stunner.StunFor(wallSlamStunTicks.RandomInRange, pawn, addBattleLog: false);
                 return;
             }
-            pawn.rotationTracker.FaceCell(target.Cell);
+            if (faceFrom)
+            {
+                pawn.rotationTracker.FaceCell(from);
+            }
             PawnFlyer flyer = PawnFlyer.MakeFlyer(flyerDef, pawn, landing, null, null);
             if (flyer != null)
             {

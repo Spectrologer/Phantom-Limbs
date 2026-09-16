@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>傑諾砲彈</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>錘頭</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>指槍</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>顯現的短劍。割傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級3。</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>顯現的斧頭。割傷；無視護甲。每次揮擊消耗少量精神力。掉落或持有者無法支付消耗時消散。心靈連結等級3。</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>劍鋒</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>指槍，發射一次無視護甲的重型散射，射程極近。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>指槍，發射無視護甲的翡翠彈丸，射程短。每次射擊消耗精神力、神經熱與血液。掉落或持有者無法支付消耗時消散。</PLP_FingerPistol.description>
@@ -28,7 +28,7 @@
   <PLP_PsychicMonosword.label>心靈單分子劍</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>指槍彈</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>翡翠製的義手。任何人都能安裝，但只有投射者能驅動並使用它；裝在其他人身上則無力垂下。無法移除。</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>心靈短劍</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>心靈斧</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>蓄能指槍彈</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>軀體籠甲</PLP_BodyCage.label>
   <PLP_PsychicMace.label>心靈錘子</PLP_PsychicMace.label>

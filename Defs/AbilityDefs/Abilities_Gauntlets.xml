@@ -39,7 +39,7 @@
           <li><minLevel>2</minLevel><def>PLP_PsychicMace</def></li>
           <li><minLevel>3</minLevel><def>PLP_PsychicGladius</def></li>
           <li><minLevel>7</minLevel><def>PLP_PsychicMonosword</def></li>
-          <li><minLevel>9</minLevel><def>PLP_PsychicZeushammer</def></li>
+          <li><minLevel>9</minLevel><requiresPair>true</requiresPair><def>PLP_PsychicZeushammer</def></li>
         </tiers>
       </li>
 

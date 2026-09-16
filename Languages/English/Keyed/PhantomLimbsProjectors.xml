@@ -53,6 +53,7 @@
   <PLP_Ability_HungerCost>Costs {0} of the food bar. Needs at least {1} to cast.</PLP_Ability_HungerCost>
   <PLP_HandCannon_NoAmmo>Needs {0} in inventory.</PLP_HandCannon_NoAmmo>
   <PLP_HandCannonImplant_Tip>Uses {0} from inventory.\nFizzle: {1}. Scorch: {2}. Backfire: {3}.</PLP_HandCannonImplant_Tip>
+  <PLP_HandCannon_HitChance>Hit chance: {0}.</PLP_HandCannon_HitChance>
   <PLP_HandCannon_Dud>fizzle</PLP_HandCannon_Dud>
   <PLP_HandCannon_Scorch>scorched</PLP_HandCannon_Scorch>
   <PLP_HandCannon_Backfire>backfire!</PLP_HandCannon_Backfire>

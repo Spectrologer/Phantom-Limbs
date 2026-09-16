@@ -50,6 +50,9 @@
       <researchPrerequisite>PLP_Projection</researchPrerequisite>
       <recipeUsers>
         <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
       </recipeUsers>
       <displayPriority>300</displayPriority>
     </recipeMaker>

@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>disparo de cañón jeno</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>cabeza</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>pistola de dedo</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>Gladius manifestado. Cortante; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 3.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>Hacha manifestada. Cortante; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 3.</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>filo</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Pistola de dedo que dispara una única descarga amplia y potente que ignora la armadura, a quemarropa. Cada disparo cuesta psifoco, calentamiento neural y sangre. Se disipa si se suelta o si el portador no puede pagar.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Pistola de dedo que dispara guijarros de jade que ignoran la armadura, a corta distancia. Cada disparo cuesta psifoco, calentamiento neural y sangre. Se disipa si se suelta o si el portador no puede pagar.</PLP_FingerPistol.description>
@@ -28,15 +28,15 @@
   <PLP_PsychicMonosword.label>mono-espada psíquica</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>proyectil de pistola de dedo</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>Mano protésica de jade. Cualquiera puede llevarla implantada, pero solo un Proyector puede animarla y usarla; en otra persona cuelga inerte. No se puede extraer.</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>gladius psíquico</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>hacha psíquica</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>proyectil de dedo cargado</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>jaula corporal</PLP_BodyCage.label>
-  <PLP_PsychicMace.label>maza psíquica</PLP_PsychicMace.label>
+  <PLP_PsychicMace.label>martillo psíquico</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>pistola de dedo (ráfaga)</PLP_FingerSmg.label>
   <PLP_Mask.description>Máscara de jade y metal que reduce el mantenimiento fantasma. Mayor calidad, mayor efecto.</PLP_Mask.description>
   <PLP_Proj_JenoCannon.label>disparo de cañón jeno</PLP_Proj_JenoCannon.label>
   <PLP_FingerMinigun.label>pistola de dedo (tormenta)</PLP_FingerMinigun.label>
-  <PLP_PsychicMace.description>Maza manifestada. Contundente; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 2.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.description>Martillo manifestado. Contundente; ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa si se suelta o si el portador no puede pagar. Nivel de psienlace 2.</PLP_PsychicMace.description>
   <PLP_PsychicIkwa.label>ikwa psíquico</PLP_PsychicIkwa.label>
   <PLP_FingerPistol.tools.0.label>mano</PLP_FingerPistol.tools.0.label>
   <PLP_FingerShotgun.tools.0.label>mano</PLP_FingerShotgun.tools.0.label>

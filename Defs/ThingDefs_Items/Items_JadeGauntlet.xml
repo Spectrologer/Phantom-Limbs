@@ -17,10 +17,9 @@
       <li>BodyPartsProsthetic</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/Health/HealthItem</texPath>
+      <texPath>Things/Item/PhantomLimbs/JadeGauntletItem</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.7</drawSize>
-      <color>(120,190,140)</color>
+      <drawSize>0.95</drawSize>
     </graphicData>
 
     <costList>

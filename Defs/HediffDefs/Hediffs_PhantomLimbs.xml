@@ -15,7 +15,7 @@
       <li Class="PhantomLimbsProjectors.Unremovable" />
     </modExtensions>
     <renderNodeProperties>
-      <li MayRequire="Ludeon.RimWorld.Ideology">
+      <li>
         <workerClass>PhantomLimbsProjectors.PawnRenderNodeWorker_Projector</workerClass>
         <texPath>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Thin</texPath>
         <bodyTypeGraphicPaths>

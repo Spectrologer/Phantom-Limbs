@@ -59,6 +59,11 @@
         <li>Soldier</li>
       </defaultOutfitTags>
     </apparel>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
+        <color>(255,255,255)</color>
+      </li>
+    </comps>
     <colorGenerator Class="ColorGenerator_StandardApparel" />
     <recipeMaker>
       <researchPrerequisite>PLP_BodyCasings</researchPrerequisite>

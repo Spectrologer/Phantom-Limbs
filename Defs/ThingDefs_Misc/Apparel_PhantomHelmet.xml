@@ -11,8 +11,9 @@
     </descriptionHyperlinks>
     <techLevel>Medieval</techLevel>
     <graphicData>
-      <texPath>Things/Pawn/Humanlike/Apparel/AdvancedHelmet/AdvancedHelmet</texPath>
+      <texPath>Things/Item/PhantomLimbs/PhantomHelmet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.34</drawSize>
     </graphicData>
     <uiIconScale>1.4</uiIconScale>
     <stuffCategories>
@@ -50,7 +51,7 @@
       <bodyPartGroups>
         <li>UpperHead</li>
       </bodyPartGroups>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AdvancedHelmet/AdvancedHelmet</wornGraphicPath>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomHelmet/PhantomHelmet</wornGraphicPath>
       <layers>
         <li>Overhead</li>
       </layers>
@@ -64,7 +65,7 @@
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
-        <color>(120,190,140)</color>
+        <color>(255,255,255)</color>
       </li>
     </comps>
     <modExtensions>

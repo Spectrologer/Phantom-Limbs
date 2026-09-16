@@ -18,10 +18,9 @@
       <li>BodyPartsProsthetic</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/Health/HealthItem</texPath>
+      <texPath>Things/Item/PhantomLimbs/HandCannon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.7</drawSize>
-      <color>(95,95,100)</color>
+      <drawSize>0.95</drawSize>
     </graphicData>
     <costList>
       <Steel>60</Steel>
@@ -68,9 +67,9 @@
       <li>Manufactured</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/Resource/Steel</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
-      <color>(70,70,75)</color>
+      <texPath>Things/Item/PhantomLimbs/HandCannonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
     </graphicData>
     <soundInteract>Metal_Drop</soundInteract>
     <soundDrop>Metal_Drop</soundDrop>
@@ -142,7 +141,7 @@
     <defName>PLP_HandCannon</defName>
     <label>hand cannon</label>
     <labelNoun>a hand cannon</labelNoun>
-    <description>A basin in place of a hand. Good for bashing and firing balls; bad for anything delicate.</description>
+    <description>A basin placed over a prosthetic hand. Does a reasonable job at bashing and firing balls; but it's bad for anything else.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_HandCannon</ThingDef>
       <AbilityDef>PLP_FireHandCannon</AbilityDef>
@@ -214,6 +213,14 @@
         <ball>PLP_HandCannonBall</ball>
         <ballCount>1</ballCount>
 
+        <!-- Chance to aim straight at the target by Shooting skill; a miss scatters within missRadiusByShooting -->
+        <hitChanceByShooting>
+          <points>
+            <li>(0, 0.35)</li>
+            <li>(10, 0.70)</li>
+            <li>(20, 0.95)</li>
+          </points>
+        </hitChanceByShooting>
         <!-- Scatter radius around the target by Shooting skill -->
         <missRadiusByShooting>
           <points>
@@ -268,10 +275,19 @@
   <ThingDef ParentName="BaseBullet">
     <defName>PLP_Proj_HandCannonBall</defName>
     <label>cannonball</label>
+    <thingClass>PhantomLimbsProjectors.Projectile_HandCannonBall</thingClass>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HandCannonBallExtension">
+        <knockbackFlyer>PLP_PawnFlyer_Knockback</knockbackFlyer>
+        <knockbackCells>1~2</knockbackCells>
+        <wallSlamDamage>6</wallSlamDamage>
+        <wallSlamStunTicks>60~120</wallSlamStunTicks>
+      </li>
+    </modExtensions>
     <graphicData>
-      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <texPath>Things/Projectile/PhantomLimbs/HandCannonBall</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>1.2</drawSize>
+      <drawSize>0.5</drawSize>
     </graphicData>
     <projectile>
       <damageDef>Blunt</damageDef>
@@ -293,6 +309,14 @@
     </pawnFlyer>
   </ThingDef>
 
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PLP_PawnFlyer_Knockback</defName>
+    <pawnFlyer>
+      <flightDurationMin>0.4</flightDurationMin>
+      <flightSpeed>12</flightSpeed>
+      <stunDurationTicksRange>60~120</stunDurationTicksRange>
+    </pawnFlyer>
+  </ThingDef>
   <ThingDef ParentName="PawnFlyerBase">
     <defName>PLP_PawnFlyer_Backfire</defName>
     <pawnFlyer>

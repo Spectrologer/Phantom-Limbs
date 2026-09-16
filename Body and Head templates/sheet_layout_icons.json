@@ -1,0 +1,123 @@
+﻿{
+    "sheets":  {
+                   "ItemSheet":  {
+                                     "Weapon_Gladius":  [
+                                                            243,
+                                                            573
+                                                        ],
+                                     "Weapon_Zeushammer":  [
+                                                               771,
+                                                               573
+                                                           ],
+                                     "HandCannonBall_item":  [
+                                                                 507,
+                                                                 45
+                                                             ],
+                                     "Finger_Minigun":  [
+                                                            1035,
+                                                            837
+                                                        ],
+                                     "Finger_Shotgun":  [
+                                                            507,
+                                                            837
+                                                        ],
+                                     "Weapon_Mace":  [
+                                                         1035,
+                                                         309
+                                                     ],
+                                     "JadeGauntlet_item":  [
+                                                               771,
+                                                               45
+                                                           ],
+                                     "Finger_Smg":  [
+                                                        243,
+                                                        837
+                                                    ],
+                                     "Proj_Cannonball":  [
+                                                             1035,
+                                                             45
+                                                         ],
+                                     "Helmet_icon":  [
+                                                         243,
+                                                         309
+                                                     ],
+                                     "Weapon_Monosword":  [
+                                                              507,
+                                                              573
+                                                          ],
+                                     "HandCannon_item":  [
+                                                             243,
+                                                             45
+                                                         ],
+                                     "Weapon_Ikwa":  [
+                                                         771,
+                                                         309
+                                                     ],
+                                     "Finger_Sniper":  [
+                                                           771,
+                                                           837
+                                                       ],
+                                     "Mask_icon":  [
+                                                       507,
+                                                       309
+                                                   ],
+                                     "Finger_Pistol":  [
+                                                           1035,
+                                                           573
+                                                       ]
+                                 },
+                   "HeadApparelSheet":  {
+                                            "Helmet_north":  [
+                                                                 771,
+                                                                 45
+                                                             ],
+                                            "Mask_south":  [
+                                                               243,
+                                                               309
+                                                           ],
+                                            "Helmet_south":  [
+                                                                 243,
+                                                                 45
+                                                             ],
+                                            "Helmet_east":  [
+                                                                507,
+                                                                45
+                                                            ],
+                                            "Mask_north":  [
+                                                               771,
+                                                               309
+                                                           ],
+                                            "Mask_east":  [
+                                                              507,
+                                                              309
+                                                          ]
+                                        },
+                   "AbilitySheet":  {
+                                        "Ability_ManifestMelee":  [
+                                                                      243,
+                                                                      45
+                                                                  ],
+                                        "Ability_SunBlast":  [
+                                                                 507,
+                                                                 309
+                                                             ],
+                                        "Ability_JenoCannon":  [
+                                                                   771,
+                                                                   45
+                                                               ],
+                                        "Ability_FireHandCannon":  [
+                                                                       771,
+                                                                       309
+                                                                   ],
+                                        "Ability_SunGrenade":  [
+                                                                   243,
+                                                                   309
+                                                               ],
+                                        "Ability_ManifestRanged":  [
+                                                                       507,
+                                                                       45
+                                                                   ]
+                                    }
+               },
+    "cell":  256
+}

@@ -11,9 +11,9 @@
     <techLevel>Neolithic</techLevel>
     <possessionCount>1</possessionCount>
     <graphicData>
-      <texPath>Things/Pawn/Humanlike/Apparel/WarMask/WarMask</texPath>
+      <texPath>Things/Item/PhantomLimbs/PhantomMask</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.85</drawSize>
+      <drawSize>1.14</drawSize>
     </graphicData>
     <stuffCategories>
       <li>Metallic</li>
@@ -52,7 +52,7 @@
       <bodyPartGroups>
         <li>Mouth</li>
       </bodyPartGroups>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WarMask/WarMask</wornGraphicPath>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomMask/PhantomMask</wornGraphicPath>
       <renderSkipFlags>
         <li>None</li>
       </renderSkipFlags>
@@ -79,6 +79,11 @@
       </recipeUsers>
       <displayPriority>166</displayPriority>
     </recipeMaker>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
+        <color>(255,255,255)</color>
+      </li>
+    </comps>
   </ThingDef>
 
 </Defs>

@@ -12,7 +12,7 @@
   <PLP_Proj_JenoCannonThree.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannonThree.label>
   <PLP_PsychicMace.tools.0.label>Kopf</PLP_PsychicMace.tools.0.label>
   <PLP_FingerPistol.label>Fingerpistole</PLP_FingerPistol.label>
-  <PLP_PsychicGladius.description>Manifestierter Gladius. Schneidend; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 3.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.description>Manifestierte Axt. Schneidend; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 3.</PLP_PsychicGladius.description>
   <PLP_PsychicGladius.tools.0.label>Klinge</PLP_PsychicGladius.tools.0.label>
   <PLP_FingerShotgun.description>Fingerpistole, die eine schwere, rüstungsignorierende Streuladung auf nahe Distanz abgibt. Jeder Schuss kostet Psyfokus, Neuralhitze und Blut. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann.</PLP_FingerShotgun.description>
   <PLP_FingerPistol.description>Fingerpistole, die rüstungsignorierende Jadekiesel auf kurze Distanz verschießt. Jeder Schuss kostet Psyfokus, Neuralhitze und Blut. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann.</PLP_FingerPistol.description>
@@ -28,15 +28,15 @@
   <PLP_PsychicMonosword.label>Psycho-Monoschwert</PLP_PsychicMonosword.label>
   <PLP_Bullet_Finger.label>Fingerpistolengeschoss</PLP_Bullet_Finger.label>
   <PLP_JadeGauntlet.description>Handprothese aus Jade. Jeder kann sie implantiert bekommen, aber nur ein Projektor kann sie beleben und benutzen; bei allen anderen hängt sie schlaff herab. Nicht entfernbar.</PLP_JadeGauntlet.description>
-  <PLP_PsychicGladius.label>Psycho-Gladius</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.label>Psycho-Axt</PLP_PsychicGladius.label>
   <PLP_Bullet_Sniper.label>aufgeladenes Fingergeschoss</PLP_Bullet_Sniper.label>
   <PLP_BodyCage.label>Körperkäfig</PLP_BodyCage.label>
-  <PLP_PsychicMace.label>Psycho-Streitkolben</PLP_PsychicMace.label>
+  <PLP_PsychicMace.label>Psycho-Hammer</PLP_PsychicMace.label>
   <PLP_FingerSmg.label>Fingerpistole (Feuerstoß)</PLP_FingerSmg.label>
   <PLP_Mask.description>Maske aus Jade und Metall, die den Phantomunterhalt senkt. Bessere Qualität, stärkere Wirkung.</PLP_Mask.description>
   <PLP_Proj_JenoCannon.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannon.label>
   <PLP_FingerMinigun.label>Fingerpistole (Sturm)</PLP_FingerMinigun.label>
-  <PLP_PsychicMace.description>Manifestierter Streitkolben. Stumpf; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 2.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.description>Manifestierter Hammer. Stumpf; ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich beim Fallenlassen auf oder wenn der Träger nicht zahlen kann. Psylinkstufe 2.</PLP_PsychicMace.description>
   <PLP_PsychicIkwa.label>Psycho-Ikwa</PLP_PsychicIkwa.label>
   <PLP_FingerPistol.tools.0.label>Hand</PLP_FingerPistol.tools.0.label>
   <PLP_FingerShotgun.tools.0.label>Hand</PLP_FingerShotgun.tools.0.label>
