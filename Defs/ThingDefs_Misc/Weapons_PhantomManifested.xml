@@ -212,7 +212,7 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>1.5</drawSize>
+      <drawSize>1.125</drawSize>
     </graphicData>
     <destroyOnDrop>true</destroyOnDrop>
     <tradeability>None</tradeability>
@@ -374,7 +374,7 @@
     <label>finger gun (charged)</label>
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerSniper</texPath>
-      <drawSize>1.35</drawSize>
+      <drawSize>1.01</drawSize>
     </graphicData>
     <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -419,7 +419,7 @@
     <label>finger gun (storm)</label>
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerMinigun</texPath>
-      <drawSize>1.35</drawSize>
+      <drawSize>1.01</drawSize>
     </graphicData>
     <description>A finger gun at a level 5 psylink: twenty weak bolts of manifested force in one long burst, ignoring armor. Every shot costs psyfocus, neural heat and blood, a little each. Dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>

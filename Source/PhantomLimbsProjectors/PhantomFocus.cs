@@ -17,6 +17,9 @@ namespace PhantomLimbsProjectors
         public string meleeLabel;
 
         public float rangeFactor;
+
+        /// <summary>Index of a stage used instead of the fed stage while the pawn holds a melee weapon (or nothing). -1 for none.</summary>
+        public int meleeStage = -1;
     }
 
     [HarmonyPatch(typeof(VerbProperties), nameof(VerbProperties.AdjustedRange))]
@@ -51,6 +54,24 @@ namespace PhantomLimbsProjectors
     public class Hediff_PhantomFocus : HediffWithComps
     {
         public override string LabelBase => PhantomFocus.LabelFor(def, pawn);
+
+        public override int CurStageIndex
+        {
+            get
+            {
+                int index = base.CurStageIndex;
+                if (index == 0 || Severity < 1f)
+                {
+                    return index;
+                }
+                int melee = def.GetModExtension<PhantomFocusExtension>()?.meleeStage ?? -1;
+                if (melee >= 0 && melee < def.stages.Count && PhantomFocus.IsMelee(pawn))
+                {
+                    return melee;
+                }
+                return index;
+            }
+        }
 
         public override bool ShouldRemove
         {
