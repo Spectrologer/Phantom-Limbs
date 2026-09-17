@@ -45,25 +45,20 @@ namespace PhantomLimbsProjectors
         }
     }
 
-    public class CompProperties_AbilitySunGrenade : CompProperties_AbilityEffect
+    public class CompProperties_AbilitySomaGrenade : CompProperties_AbilityEffect
     {
-        public DamageDef damageDef;
-        public int damageAmount = -1;
-        public float armorPenetration = -1f;
-        public float radius = 1.9f;
+        public ThingDef projectileDef;
 
-        public ThingDef wetFilth;
-        public bool soakPawns = true;
-
-        public CompProperties_AbilitySunGrenade()
+        public CompProperties_AbilitySomaGrenade()
         {
-            compClass = typeof(CompAbilityEffect_SunGrenade);
+            compClass = typeof(CompAbilityEffect_SomaGrenade);
         }
     }
 
-    public class CompAbilityEffect_SunGrenade : CompAbilityEffect
+    // Lobs the soma projectile at the target. Damage, filth and soaking happen where it lands.
+    public class CompAbilityEffect_SomaGrenade : CompAbilityEffect
     {
-        public new CompProperties_AbilitySunGrenade Props => (CompProperties_AbilitySunGrenade)props;
+        public new CompProperties_AbilitySomaGrenade Props => (CompProperties_AbilitySomaGrenade)props;
 
         public override bool AICanTargetNow(LocalTargetInfo target)
         {
@@ -74,22 +69,35 @@ namespace PhantomLimbsProjectors
         public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
         {
             base.Apply(target, dest);
-            Map map = parent.pawn.Map;
-            if (map == null || Props.damageDef == null)
+            Pawn pawn = parent.pawn;
+            Map map = pawn.Map;
+            if (map == null || Props.projectileDef == null)
             {
                 return;
             }
-            IntVec3 center = target.Cell;
-            GenExplosion.DoExplosion(center, map, Props.radius, Props.damageDef, parent.pawn, Props.damageAmount, Props.armorPenetration,
-                applyDamageToExplosionCellsNeighbors: true);
-            GenExplosion.DoExplosion(center, map, Props.radius, DamageDefOf.Extinguish, parent.pawn,
-                postExplosionSpawnThingDef: Props.wetFilth, postExplosionSpawnChance: Props.wetFilth == null ? 0f : 1f,
-                doSoundEffects: false, screenShakeFactor: 0f);
-            if (!Props.soakPawns)
+            Projectile projectile = (Projectile)GenSpawn.Spawn(Props.projectileDef, pawn.Position, map);
+            projectile.Launch(pawn, pawn.DrawPos, target, target, ProjectileHitFlags.IntendedTarget, parent.verb.preventFriendlyFire);
+        }
+    }
+
+    // Bursts with the def's blunt explosion, then puts out fires and soaks everyone in the radius.
+    public class Projectile_SomaGrenade : Projectile_Explosive
+    {
+        protected override void Explode()
+        {
+            Map map = Map;
+            IntVec3 center = Position;
+            Thing thrower = launcher;
+            float radius = def.projectile.explosionRadius;
+
+            base.Explode();
+
+            if (map == null)
             {
                 return;
             }
-            foreach (Thing thing in GenRadial.RadialDistinctThingsAround(center, map, Props.radius, useCenter: true))
+            GenExplosion.DoExplosion(center, map, radius, DamageDefOf.Extinguish, thrower, doSoundEffects: false, screenShakeFactor: 0f);
+            foreach (Thing thing in GenRadial.RadialDistinctThingsAround(center, map, radius, useCenter: true))
             {
                 if (thing is Pawn pawn && !pawn.Dead)
                 {

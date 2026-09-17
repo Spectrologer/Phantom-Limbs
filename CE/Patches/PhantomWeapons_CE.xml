@@ -352,8 +352,8 @@
           <capacities>
             <li>Stab</li>
           </capacities>
-          <power>22</power>
-          <cooldownTime>1.54</cooldownTime>
+          <power>16</power>
+          <cooldownTime>1.5</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <armorPenetrationSharp>100</armorPenetrationSharp>
           <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
@@ -384,8 +384,8 @@
           <capacities>
             <li>Blunt</li>
           </capacities>
-          <power>15</power>
-          <cooldownTime>1.9</cooldownTime>
+          <power>26</power>
+          <cooldownTime>2.6</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <armorPenetrationSharp>100</armorPenetrationSharp>
           <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
@@ -417,7 +417,7 @@
             <li>Cut</li>
           </capacities>
           <power>20</power>
-          <cooldownTime>1.34</cooldownTime>
+          <cooldownTime>2.0</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <armorPenetrationSharp>100</armorPenetrationSharp>
           <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
@@ -459,8 +459,8 @@
           <capacities>
             <li>Cut</li>
           </capacities>
-          <power>35</power>
-          <cooldownTime>0.83</cooldownTime>
+          <power>24</power>
+          <cooldownTime>1.8</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <armorPenetrationSharp>100</armorPenetrationSharp>
           <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
@@ -470,8 +470,8 @@
           <capacities>
             <li>Stab</li>
           </capacities>
-          <power>16</power>
-          <cooldownTime>0.94</cooldownTime>
+          <power>24</power>
+          <cooldownTime>1.8</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <armorPenetrationSharp>100</armorPenetrationSharp>
         </li>
@@ -512,16 +512,10 @@
           <capacities>
             <li>Blunt</li>
           </capacities>
-          <power>49</power>
-          <cooldownTime>2.45</cooldownTime>
+          <power>44</power>
+          <cooldownTime>3.0</cooldownTime>
           <armorPenetrationBlunt>100</armorPenetrationBlunt>
           <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
-          <extraMeleeDamages>
-            <li>
-              <def>EMP</def>
-              <amount>5</amount>
-            </li>
-          </extraMeleeDamages>
         </li>
       </tools>
     </value>

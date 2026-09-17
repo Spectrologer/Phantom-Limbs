@@ -47,8 +47,8 @@
         <capacities>
           <li>Stab</li>
         </capacities>
-        <power>15</power>
-        <cooldownTime>2</cooldownTime>
+        <power>14</power>
+        <cooldownTime>1.5</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>
@@ -75,8 +75,8 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>15.7</power>
-        <cooldownTime>2</cooldownTime>
+        <power>24</power>
+        <cooldownTime>2.6</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>
@@ -103,7 +103,7 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>16</power>
+        <power>18</power>
         <cooldownTime>2</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
@@ -132,7 +132,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>12</power>
+        <power>10</power>
         <cooldownTime>1.6</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
@@ -141,8 +141,8 @@
         <capacities>
           <li>Stab</li>
         </capacities>
-        <power>25</power>
-        <cooldownTime>2</cooldownTime>
+        <power>22</power>
+        <cooldownTime>1.8</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
       <li>
@@ -150,8 +150,8 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>25</power>
-        <cooldownTime>2</cooldownTime>
+        <power>22</power>
+        <cooldownTime>1.8</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
     </tools>
@@ -161,7 +161,7 @@
     <defName>PLP_PsychicZeushammer</defName>
     <techLevel>Ultra</techLevel>
     <label>psychic doghammer</label>
-    <description>A manifested doghammer. Blunt, with an EMP burst on impact. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <description>A manifested doghammer. Blunt. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. What's a doghammer? If you have to ask, you'll never know.</description>
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/PsychicDoghammer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -184,7 +184,7 @@
         <capacities>
           <li>Poke</li>
         </capacities>
-        <power>15</power>
+        <power>12</power>
         <cooldownTime>2</cooldownTime>
         <armorPenetration>10</armorPenetration>
       </li>
@@ -194,15 +194,9 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>31</power>
+        <power>40</power>
         <cooldownTime>3</cooldownTime>
         <armorPenetration>10</armorPenetration>
-        <extraMeleeDamages>
-          <li>
-            <def>EMP</def>
-            <amount>9</amount>
-          </li>
-        </extraMeleeDamages>
       </li>
     </tools>
   </ThingDef>
@@ -287,7 +281,7 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
     </graphicData>
-    <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
+    <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
       <AccuracyTouch>0.85</AccuracyTouch>
       <AccuracyShort>0.7</AccuracyShort>
@@ -332,7 +326,7 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
     </graphicData>
-    <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
+    <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
       <AccuracyTouch>0.9</AccuracyTouch>
       <AccuracyShort>0.75</AccuracyShort>
@@ -376,7 +370,7 @@
       <texPath>Things/Item/PhantomLimbs/Weapons/FingerSniper</texPath>
       <drawSize>1.01</drawSize>
     </graphicData>
-    <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
+    <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
       <AccuracyTouch>0.5</AccuracyTouch>
       <AccuracyShort>0.8</AccuracyShort>

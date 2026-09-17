@@ -4,7 +4,7 @@
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>PLP_AmputateLimb</defName>
     <label>amputate limb</label>
-    <description>Amputate a healthy arm or leg so the psy projector can put a phantom in its place.</description>
+    <description>Amputate a healthy arm or leg.</description>
     <workerClass>PhantomLimbsProjectors.Recipe_AmputateLimb</workerClass>
     <jobString>Amputating limb.</jobString>
     <workAmount>2000</workAmount>

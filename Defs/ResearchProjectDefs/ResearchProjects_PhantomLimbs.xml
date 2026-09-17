@@ -21,9 +21,9 @@
       <rulesStrings>
         <li>subject->phantom limbs</li>
 
-        <li>subject_story->lost an arm and learned to feel it again</li>
-        <li>subject_story->carved jade foci for maimed hunters</li>
-        <li>subject_story->studied the ghost-sensations of the maimed</li>
+        <li>subject_story->moved something with a phantom finger</li>
+        <li>subject_story->learn to carve a psy projector</li>
+        <li>subject_story->studied ghost-sensations</li>
 
         <li>subject_gerund->projecting phantom limbs</li>
       </rulesStrings>
@@ -46,8 +46,8 @@
       <rulesStrings>
         <li>subject->ballistic projection</li>
 
-        <li>subject_story->learned to throw a projection hard enough to kill</li>
-        <li>subject_story->fired a gun that was never there</li>
+        <li>subject_story->learned about jade gauntlets</li>
+        <li>subject_story->fired a real finger gun</li>
 
         <li>subject_gerund->projecting ballistics</li>
       </rulesStrings>
@@ -57,7 +57,7 @@
   <ResearchProjectDef>
     <defName>PLP_BodyCasings</defName>
     <label>body casings</label>
-    <description>Jade set in iron and worn: a helmet that moves a blow off the head and into a limb, and a ribbed cuirass that soaks up neural heat and lets it out slowly. Allows crafting the phantom helmet and the body cage.</description>
+    <description>Ahelmet that moves a blow off the head and into a limb, and a ribbed cuirass that soaks up neural heat and lets it out slowly. Allows crafting the phantom helmet and the body cage.</description>
     <tab>PLP_Research</tab>
     <baseCost>800</baseCost>
     <techLevel>Medieval</techLevel>
@@ -71,8 +71,8 @@
       <rulesStrings>
         <li>subject->body casings</li>
 
-        <li>subject_story->forged a cage of jade and iron to bank a psycaster's heat</li>
-        <li>subject_story->learned to hold neural heat in stone</li>
+        <li>subject_story->learned how to disperse mental heat</li>
+        <li>subject_story->learned to how to be more efficient with their psyfocus</li>
 
         <li>subject_gerund->forging body casings</li>
       </rulesStrings>
@@ -82,7 +82,7 @@
   <ResearchProjectDef>
     <defName>PLP_Masks</defName>
     <label>phantom masks</label>
-    <description>A jade-set mask that steadies a psy projector's work and lowers phantom upkeep. Allows crafting the phantom mask. Better quality, greater effect.</description>
+    <description>A mask that steadies a psy projector's work and lowers phantom upkeep. Allows crafting the phantom mask. Better quality, greater effect.</description>
     <tab>PLP_Research</tab>
     <baseCost>500</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -95,10 +95,10 @@
       <rulesStrings>
         <li>subject->phantom masks</li>
 
-        <li>subject_story->wove masks for hunters who fought on with phantom arms</li>
-        <li>subject_story->found that a hidden face steadies a projection</li>
+        <li>subject_story->made a spooky mask</li>
+        <li>subject_story->had an idea for a fake face</li>
 
-        <li>subject_gerund->weaving phantom masks</li>
+        <li>subject_gerund->carving phantom masks</li>
       </rulesStrings>
     </generalRules>
   </ResearchProjectDef>

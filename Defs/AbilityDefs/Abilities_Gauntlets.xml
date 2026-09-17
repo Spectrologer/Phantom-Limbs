@@ -148,8 +148,8 @@
 
   <AbilityDef ParentName="PsycastBase">
     <defName>PLP_SunGrenade</defName>
-    <label>sun grenade</label>
-    <description>Burn food, focus and blood into a blunt blast at a target, about as strong as a frag grenade. The area is left wet. Needs two animated gauntlets and a well-fed Projector.</description>
+    <label>soma grenade</label>
+    <description>Burn food, focus and blood to fire a mass of condensed liquid at a target. About as strong as a frag grenade, but only deal blunt or crushing damage. The area is left wet. Needs two animated gauntlets and a well-fed Projector.</description>
     <level>0</level>
     <iconPath>UI/Commands/Attack</iconPath>
     <hostile>true</hostile>
@@ -185,27 +185,45 @@
       <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
         <bloodLoss>0.20</bloodLoss>
       </li>
-      <li Class="PhantomLimbsProjectors.CompProperties_AbilitySunGrenade">
-        <damageDef>PLP_SunBlast</damageDef>
-        <damageAmount>45</damageAmount>
-        <radius>1.9</radius>
-        <wetFilth>Filth_Water</wetFilth>
-        <soakPawns>true</soakPawns>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilitySomaGrenade">
+        <projectileDef>PLP_Proj_SomaGrenade</projectileDef>
       </li>
     </comps>
   </AbilityDef>
 
   <DamageDef ParentName="Bomb">
     <defName>PLP_SunBlast</defName>
-    <label>sun blast</label>
-    <deathMessage>{0} has died in a sun blast.</deathMessage>
+    <label>soma blast</label>
+    <deathMessage>{0} has died in a soma blast.</deathMessage>
     <hediff>Crush</hediff>
     <hediffSolid>Crack</hediffSolid>
     <armorCategory>Blunt</armorCategory>
     <defaultDamage>45</defaultDamage>
     <defaultArmorPenetration>0.10</defaultArmorPenetration>
+    <explosionHeatEnergyPerCell>0</explosionHeatEnergyPerCell>
     <explosionColorCenter>(1, 0.95, 0.6)</explosionColorCenter>
     <explosionColorEdge>(1, 0.8, 0.45)</explosionColorEdge>
   </DamageDef>
+
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>PLP_Proj_SomaGrenade</defName>
+    <label>soma grenade</label>
+    <thingClass>PhantomLimbsProjectors.Projectile_SomaGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/PhantomLimbs/HandCannonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,230,120)</color>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>PLP_SunBlast</damageDef>
+      <damageAmountBase>45</damageAmountBase>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>14</speed>
+      <postExplosionSpawnThingDef>Filth_Water</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>1</postExplosionSpawnChance>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+    </projectile>
+  </ThingDef>
 
 </Defs>
