@@ -238,7 +238,7 @@
   <ThingDef ParentName="PLP_FingerBase">
     <defName>PLP_FingerPistol</defName>
     <label>finger gun</label>
-    <description>A finger gun: a finger levelled at a target, shooting bolts of manifested force that ignore armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood; it dissipates when its bearer can no longer pay, or when it leaves their hand. It grows with the bearer's psylink: a poor handgun at level 1, a three-round burst at 3, a charge rifle's bolts at 5.</description>
+    <description>A finger gun: a finger levelled at a target, shooting bolts of manifested force that ignore armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand. It grows with the bearer's psylink: a poor handgun at level 1, a three-round burst at 3, a charge rifle's bolts at 5.</description>
     <statBases>
       <AccuracyTouch>0.8</AccuracyTouch>
       <AccuracyShort>0.65</AccuracyShort>
