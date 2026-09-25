@@ -46,8 +46,7 @@ namespace PhantomLimbsProjectors
             {
                 return;
             }
-            Projectile projectile = (Projectile)GenSpawn.Spawn(shot, pawn.Position, pawn.Map);
-            projectile.Launch(pawn, pawn.DrawPos, target, target, ProjectileHitFlags.IntendedTarget, parent.verb.preventFriendlyFire);
+            ProjectileUtility.Fire(pawn, shot, target, parent.verb.preventFriendlyFire);
             if (Props.detachGauntlet)
             {
                 JadeGauntlets.Detach(pawn, target.Cell);

@@ -32,8 +32,12 @@ namespace PhantomLimbsProjectors
 
         public static string EfficiencyLine(Hediff hediff)
         {
-            float efficiency = hediff.def.addedPartProps.partEfficiency + (hediff.CurStage?.partEfficiencyOffset ?? 0f);
-            return "\n" + "PLP_Efficiency".Translate() + ": " + efficiency.ToStringPercent();
+            return "\n" + "PLP_Efficiency".Translate() + ": " + Efficiency(hediff.def, hediff.CurStage).ToStringPercent();
+        }
+
+        public static float Efficiency(HediffDef def, HediffStage stage)
+        {
+            return def.addedPartProps.partEfficiency + (stage?.partEfficiencyOffset ?? 0f);
         }
 
         public static void ProjectMissing(Pawn pawn, List<BodyPartDef> limbs, HediffDef limbManifestation, List<PhantomBodyPartMapping> mappings)
@@ -134,28 +138,12 @@ namespace PhantomLimbsProjectors
 
         private static bool HasOverlay(Pawn pawn, BodyPartRecord part)
         {
-            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                if (hediffs[i] is Hediff_PhantomOverlay && hediffs[i].Part == part)
-                {
-                    return true;
-                }
-            }
-            return false;
+            return PartUtility.AnyOnPart(pawn, part, h => h is Hediff_PhantomOverlay);
         }
 
         public static Hediff_AddedPart ProstheticUnder(Pawn pawn, BodyPartRecord part)
         {
-            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                if (hediffs[i] is Hediff_AddedPart added && added.Part == part && !IsPhantom(added.def))
-                {
-                    return added;
-                }
-            }
-            return null;
+            return PartUtility.FirstOnPart(pawn, part, h => h is Hediff_AddedPart && !IsPhantom(h.def)) as Hediff_AddedPart;
         }
 
         private static bool IsProjectableLimb(BodyPartDef def, List<BodyPartDef> parts)
@@ -418,9 +406,9 @@ namespace PhantomLimbsProjectors
 
         private static bool IsOnPhantomPart(BodyPartRecord part, List<BodyPartRecord> phantomParts)
         {
-            for (BodyPartRecord p = part; p != null; p = p.parent)
+            for (int i = 0; i < phantomParts.Count; i++)
             {
-                if (phantomParts.Contains(p))
+                if (phantomParts[i].IsSelfOrAncestorOf(part))
                 {
                     return true;
                 }

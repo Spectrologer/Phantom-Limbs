@@ -90,7 +90,7 @@ namespace PhantomLimbsProjectors
 
         private static float Chance(SimpleCurve curve, int skill)
         {
-            return curve == null ? 0f : Mathf.Clamp01(curve.Evaluate(skill));
+            return QualityCurve.Chance(curve, skill);
         }
 
         private Mishap Roll(Pawn pawn)
@@ -236,8 +236,7 @@ namespace PhantomLimbsProjectors
                     }
                 }
             }
-            Projectile projectile = (Projectile)GenSpawn.Spawn(Props.projectileDef, pawn.Position, map);
-            projectile.Launch(pawn, pawn.DrawPos, aim, target, aim == target ? ProjectileHitFlags.IntendedTarget : ProjectileHitFlags.All, parent.verb.preventFriendlyFire);
+            ProjectileUtility.Fire(pawn, Props.projectileDef, aim, target, aim == target ? ProjectileHitFlags.IntendedTarget : ProjectileHitFlags.All, parent.verb.preventFriendlyFire);
             Props.fireSound?.PlayOneShot(new TargetInfo(pawn.Position, map));
             FleckMaker.ThrowSmoke(pawn.DrawPos, map, 2.5f);
             FleckMaker.ThrowFireGlow(pawn.DrawPos, map, 1f);

@@ -19,25 +19,13 @@ namespace PhantomLimbsProjectors
                 List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
                 for (int i = 0; i < hediffs.Count; i++)
                 {
-                    if (hediffs[i] is Hediff_Injury injury && IsOnThisPart(injury.Part))
+                    if (hediffs[i] is Hediff_Injury injury && Part.IsSelfOrAncestorOf(injury.Part))
                     {
                         pain += InjuryPain(injury);
                     }
                 }
                 return pain;
             }
-        }
-
-        private bool IsOnThisPart(BodyPartRecord part)
-        {
-            for (BodyPartRecord p = part; p != null; p = p.parent)
-            {
-                if (p == Part)
-                {
-                    return true;
-                }
-            }
-            return false;
         }
 
         private float InjuryPain(Hediff_Injury injury)

@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using Verse;
 
 namespace PhantomLimbsProjectors
@@ -16,15 +15,7 @@ namespace PhantomLimbsProjectors
 
         public static bool OnPart(Pawn pawn, BodyPartRecord part)
         {
-            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                if (hediffs[i].Part == part && IsUnremovable(hediffs[i].def))
-                {
-                    return true;
-                }
-            }
-            return false;
+            return PartUtility.AnyOnPart(pawn, part, h => IsUnremovable(h.def));
         }
     }
 }

@@ -75,8 +75,7 @@ namespace PhantomLimbsProjectors
             {
                 return;
             }
-            Projectile projectile = (Projectile)GenSpawn.Spawn(Props.projectileDef, pawn.Position, map);
-            projectile.Launch(pawn, pawn.DrawPos, target, target, ProjectileHitFlags.IntendedTarget, parent.verb.preventFriendlyFire);
+            ProjectileUtility.Fire(pawn, Props.projectileDef, target, parent.verb.preventFriendlyFire);
         }
     }
 

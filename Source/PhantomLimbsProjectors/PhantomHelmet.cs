@@ -20,14 +20,7 @@ namespace PhantomLimbsProjectors
 
         public bool InLimb(BodyPartRecord part)
         {
-            for (BodyPartRecord p = part; p != null; p = p.parent)
-            {
-                if (divertTo.Contains(p.def))
-                {
-                    return true;
-                }
-            }
-            return false;
+            return PartUtility.SelfOrAncestorHasDef(part, divertTo);
         }
     }
 

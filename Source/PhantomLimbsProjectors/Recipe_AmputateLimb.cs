@@ -65,16 +65,9 @@ namespace PhantomLimbsProjectors
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
             {
-                if (!UnremovableUtility.IsUnremovable(hediffs[i].def))
+                if (UnremovableUtility.IsUnremovable(hediffs[i].def) && part.IsSelfOrAncestorOf(hediffs[i].Part))
                 {
-                    continue;
-                }
-                for (BodyPartRecord p = hediffs[i].Part; p != null; p = p.parent)
-                {
-                    if (p == part)
-                    {
-                        return true;
-                    }
+                    return true;
                 }
             }
             return false;

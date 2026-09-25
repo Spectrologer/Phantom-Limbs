@@ -75,15 +75,7 @@ namespace PhantomLimbsProjectors
     {
         public static bool HasPhantom(Pawn pawn, BodyPartRecord part)
         {
-            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
-            for (int i = 0; i < hediffs.Count; i++)
-            {
-                if (hediffs[i].Part == part && PhantomProjection.IsPhantom(hediffs[i].def))
-                {
-                    return true;
-                }
-            }
-            return false;
+            return PartUtility.AnyOnPart(pawn, part, h => PhantomProjection.IsPhantom(h.def));
         }
 
         public static IEnumerable<BodyPartRecord> WithoutUnremovable(IEnumerable<BodyPartRecord> parts, Pawn pawn)

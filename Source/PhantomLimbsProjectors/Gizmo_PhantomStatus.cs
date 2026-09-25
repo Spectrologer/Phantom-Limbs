@@ -107,7 +107,7 @@ namespace PhantomLimbsProjectors
 
         public static float Efficiency(HediffStage stage)
         {
-            return PLPDefOf.PLP_Manifestation.addedPartProps.partEfficiency + (stage?.partEfficiencyOffset ?? 0f);
+            return PhantomProjection.Efficiency(PLPDefOf.PLP_Manifestation, stage);
         }
 
         private static PhantomProjection.Status StatusFor(Pawn pawn, HediffComp_PhantomProjector comp, HediffCompProperties_PhantomProjector props)

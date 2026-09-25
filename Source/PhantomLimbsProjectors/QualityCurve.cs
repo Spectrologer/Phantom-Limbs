@@ -16,7 +16,13 @@ namespace PhantomLimbsProjectors
             {
                 quality = QualityCategory.Normal;
             }
-            return Mathf.Clamp01(curve.Evaluate((int)quality));
+            return Chance(curve, (int)quality);
+        }
+
+        // Curves in this mod give probabilities; no curve means never.
+        public static float Chance(SimpleCurve curve, float x)
+        {
+            return curve == null ? 0f : Mathf.Clamp01(curve.Evaluate(x));
         }
     }
 }
