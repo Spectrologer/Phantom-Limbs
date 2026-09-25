@@ -85,8 +85,8 @@
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicGladius</defName>
     <techLevel>Medieval</techLevel>
-    <label>psychic axe</label>
-    <description>A manifested axe. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <label>psychic Labrys</label>
+    <description>A manifested labrys. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/PsychicAxe</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -160,8 +160,8 @@
   <ThingDef ParentName="PLP_PsychicMeleeBase">
     <defName>PLP_PsychicZeushammer</defName>
     <techLevel>Ultra</techLevel>
-    <label>psychic doghammer</label>
-    <description>A manifested doghammer. Blunt. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay. What's a doghammer? If you have to ask, you'll never know.</description>
+    <label>Great-chakram</label>
+    <description>A manifested chakram. Slashing. Heavy and slow. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/Weapons/PsychicDoghammer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -176,7 +176,7 @@
     <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
     <equippedAngleOffset>-20</equippedAngleOffset>
     <weaponClasses>
-      <li>MeleeBlunt</li>
+      <li>MeleePiercer</li>
     </weaponClasses>
     <tools>
       <li>
@@ -192,7 +192,7 @@
         <label>head</label>
         <labelUsedInLogging>false</labelUsedInLogging>
         <capacities>
-          <li>Blunt</li>
+          <li>Cut</li>
         </capacities>
         <power>40</power>
         <cooldownTime>3</cooldownTime>
@@ -246,7 +246,6 @@
       <AccuracyLong>0.3</AccuracyLong>
       <RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
     </statBases>
-    <equippedAngleOffset>45</equippedAngleOffset>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.HeldDrawExtension">
         <fireKickAngle>-45</fireKickAngle>
@@ -279,7 +278,7 @@
     <techLevel>Industrial</techLevel>
     <label>finger gun (burst)</label>
     <graphicData>
-      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerSmg</texPath>
     </graphicData>
     <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -289,7 +288,6 @@
       <AccuracyLong>0.3</AccuracyLong>
       <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
     </statBases>
-    <equippedAngleOffset>45</equippedAngleOffset>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.HeldDrawExtension">
         <fireKickAngle>-45</fireKickAngle>
@@ -324,7 +322,7 @@
     <techLevel>Industrial</techLevel>
     <label>finger gun (shot)</label>
     <graphicData>
-      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerShotgun</texPath>
     </graphicData>
     <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand.</description>
     <statBases>
@@ -334,7 +332,6 @@
       <AccuracyLong>0.15</AccuracyLong>
       <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
     </statBases>
-    <equippedAngleOffset>45</equippedAngleOffset>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.HeldDrawExtension">
         <fireKickAngle>-45</fireKickAngle>
@@ -381,7 +378,6 @@
     <modExtensions>
       <li Class="PhantomLimbsProjectors.HeldDrawExtension">
         <heldOffset>(0.1, 0)</heldOffset>
-        <aimAngleOffset>20</aimAngleOffset>
         <fireKickAngle>-45</fireKickAngle>
       </li>
     </modExtensions>
@@ -426,7 +422,8 @@
     <modExtensions>
       <li Class="PhantomLimbsProjectors.HeldDrawExtension">
         <heldOffset>(0.1, 0)</heldOffset>
-        <aimAngleOffset>30</aimAngleOffset>
+        <restOffset>(0, -0.2)</restOffset>
+        <restAngleOffset>-15</restAngleOffset>
         <fireKickAngle>-15</fireKickAngle>
         <fireKickTicks>5</fireKickTicks>
       </li>

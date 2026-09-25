@@ -3,6 +3,7 @@
   <name>Phantom Limbs: Projectors</name>
   <author>Hauntologist</author>
   <packageId>Hauntologist.PhantomLimbsProjectors</packageId>
+  <url>https://github.com/Spectrologer/Phantom-Limbs-Projectors</url>
   <description>Phantom limbs held together by psyfocus.
 
 The psy projector is a brain implant that projects a phantom in place of any lost limb or part. Phantoms work like flesh and fade when psyfocus runs low. Damage drains focus, rest and meditation restore it. A phantom can also be laid over a prosthetic, adding to what it can do.
@@ -11,7 +12,11 @@ Jade gauntlets let a Projector manifest weapons out of nothing: melee weapons, f
 
 Requires Royalty and Harmony. Ideology is supported but optional.
 
-Translations (French, German, Italian, Spanish, Simplified Chinese, Traditional Chinese, Japanese, Korean) are AI-generated.</description>
+Translations (French, German, Italian, Spanish, Simplified Chinese, Traditional Chinese, Japanese, Korean) are AI-generated.
+
+Source: https://github.com/Spectrologer/Phantom-Limbs-Projectors
+
+Usage: art, writing and concept may be reused with attribution to Hauntologist, no permission needed. Code is free to use without restriction.</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>

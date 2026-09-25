@@ -21,6 +21,12 @@ namespace PhantomLimbsProjectors
 
         /// <summary>Extra degrees, clockwise positive, applied only while the holder is aiming at a target. Mirrored when facing west.</summary>
         public float aimAngleOffset = 0f;
+
+        /// <summary>Screen-space nudge in cells applied only while the weapon is at rest (not aiming). X is mirrored when the pawn faces west.</summary>
+        public Vector2 restOffset = Vector2.zero;
+
+        /// <summary>Extra degrees, clockwise positive, applied only while the weapon is at rest (not aiming). Mirrored when facing west.</summary>
+        public float restAngleOffset = 0f;
     }
 
     [HarmonyPatch(typeof(PawnRenderUtility), nameof(PawnRenderUtility.DrawEquipmentAiming))]
@@ -38,12 +44,21 @@ namespace PhantomLimbsProjectors
             bool flipped = aimAngle > 200f && aimAngle < 340f;
             float sign = flipped ? -1f : 1f;
 
+            bool aiming = IsAiming(eq);
             drawLoc += new Vector3(ext.heldOffset.x * sign, 0f, ext.heldOffset.y);
+            if (!aiming)
+            {
+                drawLoc += new Vector3(ext.restOffset.x * sign, 0f, ext.restOffset.y);
+            }
 
             float delta = 0f;
-            if (ext.aimAngleOffset != 0f && IsAiming(eq))
+            if (ext.aimAngleOffset != 0f && aiming)
             {
                 delta += ext.aimAngleOffset;
+            }
+            if (ext.restAngleOffset != 0f && !aiming)
+            {
+                delta += ext.restAngleOffset;
             }
             if (ext.fireKickAngle != 0f && ext.fireKickTicks > 0)
             {

@@ -26,7 +26,7 @@
           <Fat>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Fat</Fat>
         </bodyTypeGraphicPaths>
         <parentTagDef>Body</parentTagDef>
-        <color>(120,190,140)</color>
+        <color>(255,255,255)</color>
         <drawData>
           <defaultData>
             <layer>61</layer>

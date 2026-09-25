@@ -13,15 +13,18 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/PhantomHelmet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
       <drawSize>1.34</drawSize>
     </graphicData>
     <uiIconScale>1.4</uiIconScale>
     <stuffCategories>
+      <li>Woody</li>
       <li>Metallic</li>
     </stuffCategories>
     <costStuffCount>40</costStuffCount>
     <costList>
       <Jade>5</Jade>
+      <Gold>5</Gold>
     </costList>
     <tradeTags>
       <li>Armor</li>
@@ -49,9 +52,10 @@
     <apparel>
       <countsAsClothingForNudity>false</countsAsClothingForNudity>
       <bodyPartGroups>
-        <li>UpperHead</li>
+        <li>FullHead</li>
       </bodyPartGroups>
       <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomHelmet/PhantomHelmet</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
       <layers>
         <li>Overhead</li>
       </layers>
@@ -64,9 +68,6 @@
     </apparel>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
-      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
-        <color>(255,255,255)</color>
-      </li>
     </comps>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">

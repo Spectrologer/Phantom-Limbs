@@ -7,7 +7,7 @@
     <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
     <description>Project a psychic weapon from your gauntlet. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new weapons with tiered research and psylink levels.</description>
     <level>0</level>
-    <iconPath>UI/Commands/Attack</iconPath>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_ManifestMelee</iconPath>
     <hostile>false</hostile>
     <targetRequired>false</targetRequired>
     <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
@@ -55,7 +55,7 @@
     <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
     <description>Project tiny jade pebbles from the forefinger of your gauntlet with psychic force. Making a finger gun only feels natural. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new shot styles with tiered research and psylink levels.</description>
     <level>0</level>
-    <iconPath>UI/Abilities/Stun</iconPath>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_ManifestRanged</iconPath>
     <hostile>false</hostile>
     <targetRequired>false</targetRequired>
     <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
@@ -85,9 +85,9 @@
         <maxLevel>5</maxLevel>
 
         <tiers>
-          <li><minLevel>2</minLevel><def>PLP_FingerSmg</def></li>
-          <li><minLevel>3</minLevel><def>PLP_FingerShotgun</def></li>
-          <li><minLevel>4</minLevel><def>PLP_FingerSniper</def></li>
+          <li><minLevel>2</minLevel><requiresPair>true</requiresPair><def>PLP_FingerSmg</def></li>
+          <li><minLevel>3</minLevel><requiresPair>true</requiresPair><def>PLP_FingerShotgun</def></li>
+          <li><minLevel>4</minLevel><requiresPair>true</requiresPair><def>PLP_FingerSniper</def></li>
           <li><minLevel>5</minLevel><requiresPair>true</requiresPair><def>PLP_FingerMinigun</def></li>
         </tiers>
       </li>
@@ -102,7 +102,7 @@
     <label>jeno cannon</label>
     <description>Concentrate psychic power into your gauntlet and fire it at a target. The gauntlet explodes on impact. Most people do this by accident their first time. Costs lots of focus, heat, and blood. Varying power depending on psylink level, maxing out at level 5.</description>
     <level>0</level>
-    <iconPath>UI/Abilities/Flashstorm</iconPath>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_JenoCannon</iconPath>
     <hostile>true</hostile>
     <targetRequired>true</targetRequired>
     <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
@@ -151,7 +151,7 @@
     <label>soma grenade</label>
     <description>Burn food, focus and blood to fire a mass of condensed liquid at a target. About as strong as a frag grenade, but only deal blunt or crushing damage. The area is left wet. Needs two animated gauntlets and a well-fed Projector.</description>
     <level>0</level>
-    <iconPath>UI/Commands/Attack</iconPath>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_SomaGrenade</iconPath>
     <hostile>true</hostile>
     <targetRequired>true</targetRequired>
     <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>

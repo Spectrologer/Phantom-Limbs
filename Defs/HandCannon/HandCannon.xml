@@ -186,7 +186,7 @@
     <defName>PLP_FireHandCannon</defName>
     <label>fire hand cannon</label>
     <description>Light the basin and fire a ball at a target. Uses powder and a ball from the inventory. The recoil throws the firer backward. Low shooting skill means more fizzles, burns and backfires.</description>
-    <iconPath>UI/Commands/Attack</iconPath>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_FireHandCannon</iconPath>
     <hostile>true</hostile>
     <aiCanUse>true</aiCanUse>
     <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>

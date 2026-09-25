@@ -13,10 +13,12 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/PhantomMask</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
       <drawSize>1.14</drawSize>
     </graphicData>
     <stuffCategories>
-      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Fabric</li>
     </stuffCategories>
     <costStuffCount>10</costStuffCount>
     <costList>
@@ -69,7 +71,6 @@
         <li>PhantomMask</li>
       </tags>
     </apparel>
-    <colorGenerator Class="ColorGenerator_StandardApparel" />
     <recipeMaker>
       <researchPrerequisite>PLP_Masks</researchPrerequisite>
       <recipeUsers>

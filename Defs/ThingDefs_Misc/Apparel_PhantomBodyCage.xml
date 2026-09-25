@@ -12,14 +12,17 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/PhantomBodyCage</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(162,157,152)</colorTwo>
       <drawSize>0.95</drawSize>
     </graphicData>
     <stuffCategories>
       <li>Metallic</li>
     </stuffCategories>
-    <costStuffCount>75</costStuffCount>
+    <costStuffCount>40</costStuffCount>
     <costList>
-      <Jade>10</Jade>
+      <Gold>7</Gold>
+      <Jade>7</Jade>
     </costList>
     <statBases>
       <WorkToMake>24000</WorkToMake>
@@ -47,7 +50,16 @@
         <li>Shoulders</li>
       </bodyPartGroups>
       <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomBodyCage/PhantomBodyCage</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
       <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <drawData>
+        <dataSouth>
+          <layer>66</layer>
+        </dataSouth>
+        <dataNorth>
+          <layer>66</layer>
+        </dataNorth>
+      </drawData>
       <layers>
         <li>Middle</li>
         <li>Shell</li>
@@ -60,11 +72,15 @@
       </defaultOutfitTags>
     </apparel>
     <comps>
-      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
-        <color>(255,255,255)</color>
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Fabric</li>
+          <li>Leathery</li>
+          <li>Woody</li>
+        </stuffCategories>
+        <costCount>20</costCount>
       </li>
     </comps>
-    <colorGenerator Class="ColorGenerator_StandardApparel" />
     <recipeMaker>
       <researchPrerequisite>PLP_BodyCasings</researchPrerequisite>
       <skillRequirements>
