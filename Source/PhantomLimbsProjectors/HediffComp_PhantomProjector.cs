@@ -16,6 +16,35 @@ namespace PhantomLimbsProjectors
 
         public bool Recovering => recovering;
 
+        private PhantomProjection.Status cachedStatus;
+        private int cachedStatusTick = -1;
+        private int cachedStatusHediffs = -1;
+        private float cachedStatusPsyfocus = -1f;
+
+        // Recomputed at most once per tick, or sooner if the hediff list or psyfocus moved under it (paused edits, casts).
+        public PhantomProjection.Status Status
+        {
+            get
+            {
+                if ((Find.TickManager?.TicksGame ?? -1) != cachedStatusTick
+                    || (Pawn.health?.hediffSet?.hediffs.Count ?? -1) != cachedStatusHediffs
+                    || (Pawn.psychicEntropy?.CurrentPsyfocus ?? -1f) != cachedStatusPsyfocus)
+                {
+                    RefreshStatus();
+                }
+                return cachedStatus;
+            }
+        }
+
+        public PhantomProjection.Status RefreshStatus()
+        {
+            cachedStatus = PhantomProjection.GetStatus(Pawn, Props.minSeverity, Props.maxSeverity);
+            cachedStatusTick = Find.TickManager?.TicksGame ?? -1;
+            cachedStatusHediffs = Pawn.health?.hediffSet?.hediffs.Count ?? -1;
+            cachedStatusPsyfocus = Pawn.psychicEntropy?.CurrentPsyfocus ?? -1f;
+            return cachedStatus;
+        }
+
         public static HediffComp_PhantomProjector For(Pawn pawn)
         {
             return (pawn.health?.hediffSet?.GetFirstHediffOfDef(PLPDefOf.PLP_Projector) as HediffWithComps)?.TryGetComp<HediffComp_PhantomProjector>();
@@ -53,7 +82,7 @@ namespace PhantomLimbsProjectors
             PhantomProjection.RestingRegen(Pawn, Props.restingPsyfocusPerDay, Props.downedPsyfocusPerDay, Props.tickInterval);
             PhantomProjection.DrainForBleeding(Pawn, Props.psyfocusPerBleedRate);
 
-            PhantomProjection.Status status = PhantomProjection.GetStatus(Pawn, Props.minSeverity, Props.maxSeverity);
+            PhantomProjection.Status status = RefreshStatus();
             UpdateRecovery(status);
             PhantomProjection.Scale(Pawn, status, recovering);
             PhantomFocus.Update(Pawn, this, status);
@@ -110,7 +139,7 @@ namespace PhantomLimbsProjectors
         {
             get
             {
-                PhantomProjection.Status status = PhantomProjection.GetStatus(Pawn, Props.minSeverity, Props.maxSeverity);
+                PhantomProjection.Status status = Status;
                 if (status.phantomCount == 0)
                 {
                     return null;

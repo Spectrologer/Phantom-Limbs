@@ -32,10 +32,9 @@ namespace PhantomLimbsProjectors
             Widgets.DrawWindowBackground(rect);
             Rect inner = rect.ContractedBy(6f);
 
-            PhantomProjection.Status status = PhantomProjection.GetStatus(pawn, props.minSeverity, props.maxSeverity);
-            HediffStage stage = PhantomProjection.StageAt(PLPDefOf.PLP_Manifestation, status.severity);
-
             HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
+            PhantomProjection.Status status = StatusFor(pawn, comp, props);
+            HediffStage stage = PhantomProjection.StageAt(PLPDefOf.PLP_Manifestation, status.severity);
 
             Text.Font = GameFont.Tiny;
             Widgets.Label(new Rect(inner.x, inner.y, inner.width, 16f), "PLP_GizmoLabel".Translate());
@@ -103,9 +102,15 @@ namespace PhantomLimbsProjectors
             return PLPDefOf.PLP_Manifestation.addedPartProps.partEfficiency + (stage?.partEfficiencyOffset ?? 0f);
         }
 
+        private static PhantomProjection.Status StatusFor(Pawn pawn, HediffComp_PhantomProjector comp, HediffCompProperties_PhantomProjector props)
+        {
+            return comp != null ? comp.Status : PhantomProjection.GetStatus(pawn, props.minSeverity, props.maxSeverity);
+        }
+
         public static string TipString(Pawn pawn, HediffCompProperties_PhantomProjector props)
         {
-            PhantomProjection.Status status = PhantomProjection.GetStatus(pawn, props.minSeverity, props.maxSeverity);
+            HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
+            PhantomProjection.Status status = StatusFor(pawn, comp, props);
             HediffStage stage = PhantomProjection.StageAt(PLPDefOf.PLP_Manifestation, status.severity);
             HediffStage top = PhantomProjection.StageAt(PLPDefOf.PLP_Manifestation, props.maxSeverity);
             string tip = "PLP_GizmoTip".Translate(
@@ -114,7 +119,6 @@ namespace PhantomLimbsProjectors
                 stage?.label ?? "",
                 Efficiency(stage).ToStringPercent(),
                 Efficiency(top).ToStringPercent());
-            HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
             if (comp != null && comp.Recovering)
             {
                 tip += "PLP_GizmoTipRecovering".Translate(

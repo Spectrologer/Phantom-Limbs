@@ -18,16 +18,20 @@ namespace PhantomLimbsProjectors
         public override AlertReport GetReport()
         {
             culprits.Clear();
-            HediffCompProperties_PhantomProjector props = PLPDefOf.PLP_Projector.CompProps<HediffCompProperties_PhantomProjector>();
             List<Pawn> pawns = PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists;
             for (int i = 0; i < pawns.Count; i++)
             {
                 Pawn pawn = pawns[i];
-                if (pawn.Dead || pawn.health?.hediffSet == null || !pawn.health.hediffSet.HasHediff(PLPDefOf.PLP_Projector))
+                if (pawn.Dead || pawn.health?.hediffSet == null)
                 {
                     continue;
                 }
-                PhantomProjection.Status status = PhantomProjection.GetStatus(pawn, props.minSeverity, props.maxSeverity);
+                HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
+                if (comp == null)
+                {
+                    continue;
+                }
+                PhantomProjection.Status status = comp.Status;
                 if (status.phantomCount > 0 && status.severity < 1f)
                 {
                     culprits.Add(pawn);

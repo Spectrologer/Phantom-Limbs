@@ -143,7 +143,7 @@ namespace PhantomLimbsProjectors
         public static void Set(Pawn pawn, HediffComp_PhantomProjector comp, HediffDef def)
         {
             comp.focus = def;
-            Update(pawn, comp, PhantomProjection.GetStatus(pawn, comp.Props.minSeverity, comp.Props.maxSeverity));
+            Update(pawn, comp, comp.RefreshStatus());
         }
 
         public static Gizmo Gizmo(Pawn pawn, HediffComp_PhantomProjector comp)

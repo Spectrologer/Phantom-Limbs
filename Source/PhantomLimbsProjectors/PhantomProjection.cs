@@ -9,11 +9,6 @@ namespace PhantomLimbsProjectors
     {
         public const float SeverityFloor = 0.001f;
 
-        private static readonly List<Hediff_MissingPart> tmpMissing = new List<Hediff_MissingPart>();
-        private static readonly List<Hediff_Injury> tmpInjuries = new List<Hediff_Injury>();
-        private static readonly List<Hediff> tmpPhantoms = new List<Hediff>();
-        private static readonly HashSet<BodyPartRecord> tmpPhantomParts = new HashSet<BodyPartRecord>();
-
         public static bool IsPhantom(HediffDef def)
         {
             return def.HasModExtension<PhantomPartExtension>();
@@ -43,11 +38,11 @@ namespace PhantomLimbsProjectors
 
         public static void ProjectMissing(Pawn pawn, List<BodyPartDef> limbs, HediffDef limbManifestation, List<PhantomBodyPartMapping> mappings)
         {
-            tmpMissing.Clear();
-            tmpMissing.AddRange(pawn.health.hediffSet.GetMissingPartsCommonAncestors());
-            for (int i = 0; i < tmpMissing.Count; i++)
+            // Snapshot: Manifest mutates the hediff list.
+            List<Hediff_MissingPart> missing = new List<Hediff_MissingPart>(pawn.health.hediffSet.GetMissingPartsCommonAncestors());
+            for (int i = 0; i < missing.Count; i++)
             {
-                BodyPartRecord part = tmpMissing[i].Part;
+                BodyPartRecord part = missing[i].Part;
                 if (part == null)
                 {
                     continue;
@@ -55,10 +50,9 @@ namespace PhantomLimbsProjectors
                 HediffDef manifestation = IsProjectableLimb(part.def, limbs) ? limbManifestation : MappedManifestation(part.def, mappings);
                 if (manifestation != null)
                 {
-                    Manifest(pawn, tmpMissing[i], manifestation);
+                    Manifest(pawn, missing[i], manifestation);
                 }
             }
-            tmpMissing.Clear();
         }
 
         private static HediffDef MappedManifestation(BodyPartDef def, List<PhantomBodyPartMapping> mappings)
@@ -81,11 +75,9 @@ namespace PhantomLimbsProjectors
             return props?.overlayHediff != null && !pawn.Dead && pawn.HasPsylink;
         }
 
-        private static readonly List<BodyPartRecord> tmpOverlayParts = new List<BodyPartRecord>();
-
         public static void OverlayProsthetics(Pawn pawn, HediffCompProperties_PhantomProjector props)
         {
-            tmpOverlayParts.Clear();
+            List<BodyPartRecord> overlayParts = new List<BodyPartRecord>();
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
             {
@@ -97,13 +89,12 @@ namespace PhantomLimbsProjectors
                 {
                     continue;
                 }
-                tmpOverlayParts.Add(added.Part);
+                overlayParts.Add(added.Part);
             }
-            for (int i = 0; i < tmpOverlayParts.Count; i++)
+            for (int i = 0; i < overlayParts.Count; i++)
             {
-                pawn.health.AddHediff(HediffMaker.MakeHediff(props.overlayHediff, pawn, tmpOverlayParts[i]), tmpOverlayParts[i]);
+                pawn.health.AddHediff(HediffMaker.MakeHediff(props.overlayHediff, pawn, overlayParts[i]), overlayParts[i]);
             }
-            tmpOverlayParts.Clear();
         }
 
         private static bool IsOverlayPart(BodyPartDef def, HediffCompProperties_PhantomProjector props)
@@ -224,17 +215,20 @@ namespace PhantomLimbsProjectors
         public static Status GetStatus(Pawn pawn, float minSeverity, float maxSeverity)
         {
             Status status = default(Status);
-            CollectPhantoms(pawn);
-            status.phantomCount = tmpPhantoms.Count;
-            for (int i = 0; i < tmpPhantoms.Count; i++)
+            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
             {
-                if (JadeLimbUtility.IsInert(tmpPhantoms[i]))
+                PhantomPartExtension ext = hediffs[i].def.GetModExtension<PhantomPartExtension>();
+                if (ext == null)
                 {
                     continue;
                 }
-                status.upkeep += tmpPhantoms[i].def.GetModExtension<PhantomPartExtension>().psyfocusCost;
+                status.phantomCount++;
+                if (!JadeLimbUtility.IsInert(hediffs[i]))
+                {
+                    status.upkeep += ext.psyfocusCost;
+                }
             }
-            tmpPhantoms.Clear();
             status.upkeep *= UpkeepFactor(pawn);
             status.upkeep += CompPhantomWeapon.HeldUpkeep(pawn);
             HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
@@ -303,10 +297,10 @@ namespace PhantomLimbsProjectors
                 return;
             }
             bool crossed = false;
-            CollectPhantoms(pawn);
-            for (int i = 0; i < tmpPhantoms.Count; i++)
+            List<Hediff> phantoms = CollectPhantoms(pawn);
+            for (int i = 0; i < phantoms.Count; i++)
             {
-                Hediff phantom = tmpPhantoms[i];
+                Hediff phantom = phantoms[i];
                 float severity = holdDown ? SeverityFloor : status.severity;
                 if (JadeLimbUtility.IsInert(phantom))
                 {
@@ -318,7 +312,6 @@ namespace PhantomLimbsProjectors
                 }
                 phantom.Severity = severity;
             }
-            tmpPhantoms.Clear();
             if (crossed)
             {
                 PhantomFx.Puff(pawn);
@@ -327,40 +320,38 @@ namespace PhantomLimbsProjectors
 
         public static void Regenerate(Pawn pawn, float regenPerInterval, float heatPerSeverity, float psyfocusPerSeverity)
         {
-            CollectPhantoms(pawn);
-            if (tmpPhantoms.Count == 0)
+            List<Hediff> phantoms = CollectPhantoms(pawn);
+            if (phantoms.Count == 0)
             {
                 return;
             }
-            tmpPhantomParts.Clear();
-            for (int i = 0; i < tmpPhantoms.Count; i++)
-            {
-                if (tmpPhantoms[i].Part != null)
-                {
-                    tmpPhantomParts.Add(tmpPhantoms[i].Part);
-                }
-            }
-            tmpPhantoms.Clear();
-
             float amount = regenPerInterval * pawn.GetStatValue(StatDefOf.PsychicSensitivity);
             if (amount <= 0f)
             {
-                tmpPhantomParts.Clear();
                 return;
             }
+            List<BodyPartRecord> phantomParts = new List<BodyPartRecord>(phantoms.Count);
+            for (int i = 0; i < phantoms.Count; i++)
+            {
+                if (phantoms[i].Part != null)
+                {
+                    phantomParts.Add(phantoms[i].Part);
+                }
+            }
 
-            tmpInjuries.Clear();
+            // Snapshot: healing removes spent injuries from the hediff list.
+            List<Hediff_Injury> injuries = new List<Hediff_Injury>();
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
             {
-                if (hediffs[i] is Hediff_Injury injury && IsOnPhantomPart(injury.Part))
+                if (hediffs[i] is Hediff_Injury injury && IsOnPhantomPart(injury.Part, phantomParts))
                 {
-                    tmpInjuries.Add(injury);
+                    injuries.Add(injury);
                 }
             }
-            for (int i = 0; i < tmpInjuries.Count; i++)
+            for (int i = 0; i < injuries.Count; i++)
             {
-                Hediff_Injury injury = tmpInjuries[i];
+                Hediff_Injury injury = injuries[i];
                 float heal = Mathf.Min(amount, injury.Severity);
                 if (pawn.psychicEntropy != null)
                 {
@@ -383,8 +374,6 @@ namespace PhantomLimbsProjectors
                     pawn.health.RemoveHediff(injury);
                 }
             }
-            tmpInjuries.Clear();
-            tmpPhantomParts.Clear();
         }
 
         public static bool HasAnyPhantom(Pawn pawn)
@@ -431,11 +420,11 @@ namespace PhantomLimbsProjectors
             }
         }
 
-        private static bool IsOnPhantomPart(BodyPartRecord part)
+        private static bool IsOnPhantomPart(BodyPartRecord part, List<BodyPartRecord> phantomParts)
         {
             for (BodyPartRecord p = part; p != null; p = p.parent)
             {
-                if (tmpPhantomParts.Contains(p))
+                if (phantomParts.Contains(p))
                 {
                     return true;
                 }
@@ -443,17 +432,19 @@ namespace PhantomLimbsProjectors
             return false;
         }
 
-        private static void CollectPhantoms(Pawn pawn)
+        // Snapshot for callers that change severity or the hediff list while iterating.
+        private static List<Hediff> CollectPhantoms(Pawn pawn)
         {
-            tmpPhantoms.Clear();
+            List<Hediff> phantoms = new List<Hediff>();
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
             {
                 if (IsPhantom(hediffs[i].def))
                 {
-                    tmpPhantoms.Add(hediffs[i]);
+                    phantoms.Add(hediffs[i]);
                 }
             }
+            return phantoms;
         }
     }
 }
