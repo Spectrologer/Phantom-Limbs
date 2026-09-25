@@ -15,6 +15,8 @@ namespace PhantomLimbsProjectors
 
         public override int CurStageIndex => def.StageAtSeverity(Mathf.Min(Severity + PsylinkBonus, def.maxSeverity));
 
+        private readonly TickThrottle removeCheck = new TickThrottle(TickThrottle.RemoveCheckInterval);
+
         public override bool ShouldRemove
         {
             get
@@ -23,7 +25,11 @@ namespace PhantomLimbsProjectors
                 {
                     return true;
                 }
-                return !PhantomWeaponOverlay.Allowed(pawn, HediffComp_PhantomProjector.For(pawn)?.Props);
+                if (removeCheck.Fresh(out bool cached))
+                {
+                    return cached;
+                }
+                return removeCheck.Set(!PhantomWeaponOverlay.Allowed(pawn, HediffComp_PhantomProjector.For(pawn)?.Props));
             }
         }
 

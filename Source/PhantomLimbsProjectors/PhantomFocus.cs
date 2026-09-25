@@ -26,11 +26,17 @@ namespace PhantomLimbsProjectors
     {
         public static void Postfix(VerbProperties __instance, Verb ownerVerb, ref float __result)
         {
-            if (__instance.IsMeleeAttack || ownerVerb?.EquipmentSource == null)
+            // Called for every ranged verb on every pawn; bail before touching hediffs whenever possible.
+            if (__instance.IsMeleeAttack || ownerVerb?.EquipmentSource == null || !PhantomFocus.AnyRangeFocus)
             {
                 return;
             }
-            List<Hediff> hediffs = ownerVerb.CasterPawn?.health?.hediffSet?.hediffs;
+            Pawn pawn = ownerVerb.CasterPawn;
+            if (pawn == null || !pawn.RaceProps.Humanlike)
+            {
+                return;
+            }
+            List<Hediff> hediffs = pawn.health?.hediffSet?.hediffs;
             if (hediffs == null)
             {
                 return;
@@ -39,10 +45,9 @@ namespace PhantomLimbsProjectors
             {
                 if (hediffs[i] is Hediff_PhantomFocus focus && focus.Severity >= 1f)
                 {
-                    float factor = focus.def.GetModExtension<PhantomFocusExtension>()?.rangeFactor ?? 0f;
-                    if (factor > 0f)
+                    if (focus.RangeFactor > 0f)
                     {
-                        __result *= factor;
+                        __result *= focus.RangeFactor;
                     }
                     return;
                 }
@@ -52,6 +57,22 @@ namespace PhantomLimbsProjectors
 
     public class Hediff_PhantomFocus : HediffWithComps
     {
+        private float rangeFactor = -1f;
+
+        private readonly TickThrottle removeCheck = new TickThrottle(TickThrottle.RemoveCheckInterval);
+
+        public float RangeFactor
+        {
+            get
+            {
+                if (rangeFactor < 0f)
+                {
+                    rangeFactor = def.GetModExtension<PhantomFocusExtension>()?.rangeFactor ?? 0f;
+                }
+                return rangeFactor;
+            }
+        }
+
         public override string LabelBase => PhantomFocus.LabelFor(def, pawn);
 
         public override int CurStageIndex
@@ -80,8 +101,12 @@ namespace PhantomLimbsProjectors
                 {
                     return true;
                 }
+                if (removeCheck.Fresh(out bool cached))
+                {
+                    return cached;
+                }
                 HediffComp_PhantomProjector comp = HediffComp_PhantomProjector.For(pawn);
-                return comp == null || comp.focus != def || !JadeGauntlets.Paired(pawn);
+                return removeCheck.Set(comp == null || comp.focus != def || !JadeGauntlets.Paired(pawn));
             }
         }
     }
@@ -91,6 +116,28 @@ namespace PhantomLimbsProjectors
         public const string NoneIconPath = "UI/Commands/Halt";
 
         private static readonly Dictionary<string, Texture2D> icons = new Dictionary<string, Texture2D>();
+
+        private static bool? anyRangeFocus;
+
+        // Whether any focus def can change range at all; false lets the range patch skip every pawn.
+        public static bool AnyRangeFocus
+        {
+            get
+            {
+                if (anyRangeFocus == null)
+                {
+                    bool any = false;
+                    List<HediffDef> defs = DefDatabase<HediffDef>.AllDefsListForReading;
+                    for (int i = 0; i < defs.Count && !any; i++)
+                    {
+                        any = typeof(Hediff_PhantomFocus).IsAssignableFrom(defs[i].hediffClass)
+                            && (defs[i].GetModExtension<PhantomFocusExtension>()?.rangeFactor ?? 0f) > 0f;
+                    }
+                    anyRangeFocus = any;
+                }
+                return anyRangeFocus.Value;
+            }
+        }
 
         public static string LabelFor(HediffDef def, Pawn pawn)
         {

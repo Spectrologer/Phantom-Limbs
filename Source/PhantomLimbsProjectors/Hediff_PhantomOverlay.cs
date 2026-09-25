@@ -4,6 +4,8 @@ namespace PhantomLimbsProjectors
 {
     public class Hediff_PhantomOverlay : HediffWithComps
     {
+        private readonly TickThrottle removeCheck = new TickThrottle(TickThrottle.RemoveCheckInterval);
+
         public override bool ShouldRemove
         {
             get
@@ -12,11 +14,12 @@ namespace PhantomLimbsProjectors
                 {
                     return true;
                 }
-                if (PhantomProjection.ProstheticUnder(pawn, Part) == null)
+                if (removeCheck.Fresh(out bool cached))
                 {
-                    return true;
+                    return cached;
                 }
-                return !PhantomProjection.CanOverlay(pawn, HediffComp_PhantomProjector.For(pawn)?.Props);
+                return removeCheck.Set(PhantomProjection.ProstheticUnder(pawn, Part) == null
+                    || !PhantomProjection.CanOverlay(pawn, HediffComp_PhantomProjector.For(pawn)?.Props));
             }
         }
 
