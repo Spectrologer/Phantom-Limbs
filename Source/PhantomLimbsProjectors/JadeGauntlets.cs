@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using RimWorld;
+using UnityEngine;
 using Verse;
 using Verse.Sound;
 
@@ -110,7 +111,7 @@ namespace PhantomLimbsProjectors
 
     public static class PhantomBloodCost
     {
-        private static readonly UnityEngine.Color BloodRed = new UnityEngine.Color(0.85f, 0.15f, 0.15f);
+        private static readonly Color BloodRed = new Color(0.85f, 0.15f, 0.15f);
 
         public static void Take(Pawn pawn, float amount)
         {
@@ -219,7 +220,7 @@ namespace PhantomLimbsProjectors
     {
         public static int Level(Pawn pawn, int maxLevel)
         {
-            return UnityEngine.Mathf.Clamp(pawn.GetPsylinkLevel(), 1, UnityEngine.Mathf.Max(1, maxLevel));
+            return Mathf.Clamp(pawn.GetPsylinkLevel(), 1, Mathf.Max(1, maxLevel));
         }
 
         public static ThingDef Pick(List<PsylinkTier> tiers, int level, ThingDef fallback)

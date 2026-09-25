@@ -40,12 +40,19 @@ namespace PhantomLimbsProjectors
                 }
             }
             var remove = AccessTools.Method(typeof(DefDatabase<ResearchProjectDef>), "Remove");
-            for (int i = 0; i < HiddenResearch.Length; i++)
+            if (remove == null)
             {
-                ResearchProjectDef def = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(HiddenResearch[i]);
-                if (def != null)
+                Log.Warning("[Phantom Limbs] DefDatabase<ResearchProjectDef>.Remove not found; simple mode leaves its research visible.");
+            }
+            else
+            {
+                for (int i = 0; i < HiddenResearch.Length; i++)
                 {
-                    remove.Invoke(null, new object[] { def });
+                    ResearchProjectDef def = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(HiddenResearch[i]);
+                    if (def != null)
+                    {
+                        remove.Invoke(null, new object[] { def });
+                    }
                 }
             }
         }
@@ -72,9 +79,10 @@ namespace PhantomLimbsProjectors
             {
                 return;
             }
+            var allRecipesCached = AccessTools.Field(typeof(ThingDef), "allRecipesCached");
             for (int i = 0; i < recipe.recipeUsers.Count; i++)
             {
-                AccessTools.Field(typeof(ThingDef), "allRecipesCached").SetValue(recipe.recipeUsers[i], null);
+                allRecipesCached?.SetValue(recipe.recipeUsers[i], null);
             }
             recipe.recipeUsers.Clear();
         }

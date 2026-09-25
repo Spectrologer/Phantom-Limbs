@@ -1,4 +1,5 @@
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace PhantomLimbsProjectors
@@ -15,7 +16,7 @@ namespace PhantomLimbsProjectors
             {
                 quality = QualityCategory.Normal;
             }
-            return UnityEngine.Mathf.Clamp01(curve.Evaluate((int)quality));
+            return Mathf.Clamp01(curve.Evaluate((int)quality));
         }
     }
 }

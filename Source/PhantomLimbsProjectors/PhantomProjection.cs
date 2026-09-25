@@ -141,7 +141,7 @@ namespace PhantomLimbsProjectors
             return false;
         }
 
-        public static bool HasOverlay(Pawn pawn, BodyPartRecord part)
+        private static bool HasOverlay(Pawn pawn, BodyPartRecord part)
         {
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
@@ -400,7 +400,7 @@ namespace PhantomLimbsProjectors
             return false;
         }
 
-        public static bool IsRestingForFocus(Pawn pawn)
+        private static bool IsRestingForFocus(Pawn pawn)
         {
             return pawn.Downed || (pawn.InBed() && pawn.Awake());
         }

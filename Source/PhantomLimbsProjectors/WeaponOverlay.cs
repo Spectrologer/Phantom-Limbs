@@ -1,4 +1,5 @@
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace PhantomLimbsProjectors
@@ -10,9 +11,9 @@ namespace PhantomLimbsProjectors
 
     public class Hediff_PhantomWeaponOverlay : HediffWithComps
     {
-        private float PsylinkBonus => (def.GetModExtension<WeaponOverlayExtension>()?.psylinkLevelSeverity ?? 0f) * UnityEngine.Mathf.Max(pawn.GetPsylinkLevel() - 1, 0);
+        private float PsylinkBonus => (def.GetModExtension<WeaponOverlayExtension>()?.psylinkLevelSeverity ?? 0f) * Mathf.Max(pawn.GetPsylinkLevel() - 1, 0);
 
-        public override int CurStageIndex => def.StageAtSeverity(UnityEngine.Mathf.Min(Severity + PsylinkBonus, def.maxSeverity));
+        public override int CurStageIndex => def.StageAtSeverity(Mathf.Min(Severity + PsylinkBonus, def.maxSeverity));
 
         public override bool ShouldRemove
         {

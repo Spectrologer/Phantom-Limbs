@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using System.Linq;
 using HarmonyLib;
@@ -113,14 +112,16 @@ namespace TwoToneTint
             Scribe_Defs.Look(ref stuff, "secondaryStuff");
         }
 
+        private string MaterialLine => HasStuff ? Props.label + ": " + stuff.LabelCap : null;
+
         public override string CompInspectStringExtra()
         {
-            return HasStuff ? Props.label + ": " + stuff.LabelCap : null;
+            return MaterialLine;
         }
 
         public override string GetDescriptionPart()
         {
-            return HasStuff ? Props.label + ": " + stuff.LabelCap : null;
+            return MaterialLine;
         }
 
         public override bool AllowStackWith(Thing other)
@@ -321,7 +322,6 @@ namespace TwoToneTint
     [HarmonyPatch(typeof(ApparelGraphicRecordGetter), nameof(ApparelGraphicRecordGetter.TryGetGraphicApparel))]
     public static class Patch_ApparelGraphic_TwoTone
     {
-        private static readonly HashSet<string> logged = new HashSet<string>();
 
         public static void Postfix(Apparel apparel, bool forStatue, bool __result, ref ApparelGraphicRecord rec)
         {
@@ -355,11 +355,6 @@ namespace TwoToneTint
             }
 
             rec = new ApparelGraphicRecord(tinted, rec.sourceApparel);
-
-            if (logged.Add(def.defName))
-            {
-                Log.Message("[Two Tone Tint] " + def.defName + ": worn graphic rebuilt with colorTwo " + colorTwo + " (path " + graphic.path + ")");
-            }
         }
     }
 }
