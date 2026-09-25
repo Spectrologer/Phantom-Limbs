@@ -7,7 +7,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>jade gauntlet</label>
-    <description>A jade hand. Can be installed on anyone, but it is useless by anyone but a Projector, who can animate it and use it to better shape psychic energy.</description>
+    <description>A jade hand. Can be installed on anyone, but it is useless by anyone but a Projector, who can animate it and use it to better control psychic energy.</description>
     <descriptionHyperlinks>
       <RecipeDef>PLP_InstallJadeGauntlet</RecipeDef>
       <HediffDef>PLP_JadeGauntlet</HediffDef>

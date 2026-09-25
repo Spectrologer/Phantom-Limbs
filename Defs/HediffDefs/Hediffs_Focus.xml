@@ -34,7 +34,7 @@
   <HediffDef ParentName="PLP_FocusBase">
     <defName>PLP_FocusReloads</defName>
     <label>focused reloads</label>
-    <description>A reserve of psyfocus held between shots. Ranged weapons are ready again sooner; melee strikes land harder. Applies only while psyfocus stays above the raised upkeep line.</description>
+    <description>A reserve of psyfocus held between shots. Ranged weapons are ready again sooner, melee strikes land harder. Applies only while psyfocus stays above the raised upkeep line.</description>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomFocusExtension">
         <meleeLabel>focused strikes</meleeLabel>
@@ -77,7 +77,7 @@
   <HediffDef ParentName="PLP_FocusBase">
     <defName>PLP_FocusRange</defName>
     <label>focused range</label>
-    <description>A reserve of psyfocus held for distance. Ranged weapons reach further; melee wielders run faster. Applies only while psyfocus stays above the raised upkeep line.</description>
+    <description>A reserve of psyfocus held for distance. Ranged weapons reach further, melee wielders run faster. Applies only while psyfocus stays above the raised upkeep line.</description>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomFocusExtension">
         <meleeLabel>focused reach</meleeLabel>

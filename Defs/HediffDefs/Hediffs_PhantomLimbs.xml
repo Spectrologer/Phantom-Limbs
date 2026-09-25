@@ -5,7 +5,7 @@
     <defName>PLP_Projector</defName>
     <label>psy projector</label>
     <labelNoun>a psy projector</labelNoun>
-    <description>A band of jade around the skull and over the eyes, its needles just through the bone and resting on the brain. It projects a phantom in place of any lost limb or part. The bearer is a Projector, and the projection is only as steady as their psyfocus and psychic sensitivity.\n\nIt never comes off. If it is ever torn loose, the bearer dies with it.</description>
+    <description>A band of jade around the skull or worn over the eyes, psy projectors all share one feature in that they are fitted with needles that push just through the skull and rest on the grey matter of the brain. With their new hotwired nervous system they can project phantoms in place of any lost limb or part. The bearer is then a Projector, and their projection is only as steady as their psyfocus and psychic sensitivity.\n\nIt never comes off. If it is ever torn loose, the bearer dies with it.</description>
     <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
     <spawnThingOnRemoved>PLP_Projector</spawnThingOnRemoved>
 
@@ -228,7 +228,7 @@
     <defName>PLP_FeatureManifestation</defName>
     <label>phantom feature</label>
     <labelNoun>a phantom feature</labelNoun>
-    <description>A small feature projected in place of a lost one. It can be hurt like flesh and costs little to hold.</description>
+    <description>A small feature projected in place of a lost one. It can be hurt like flesh and costs little concentration.</description>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.PhantomPartExtension">
         <psyfocusCost>0.02</psyfocusCost>
@@ -240,7 +240,7 @@
     <defName>PLP_OverlayManifestation</defName>
     <label>phantom overlay</label>
     <labelNoun>a phantom overlay</labelNoun>
-    <description>A phantom laid over a prosthetic, adding to its efficiency by as much as psyfocus and psychic sensitivity allow. Costs upkeep like any phantom.</description>
+    <description>A prosthetic reinforced with psychic energy. You can now feel phsyical pain from the prosthetic, but its efficiency is increased. Costs upkeep like any other phantom.</description>
     <hediffClass>PhantomLimbsProjectors.Hediff_PhantomOverlay</hediffClass>
     <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
     <comps>

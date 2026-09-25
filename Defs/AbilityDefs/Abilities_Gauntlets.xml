@@ -149,7 +149,7 @@
   <AbilityDef ParentName="PsycastBase">
     <defName>PLP_SunGrenade</defName>
     <label>soma grenade</label>
-    <description>Burn food, focus and blood to fire a mass of condensed liquid at a target. About as strong as a frag grenade, but only deal blunt or crushing damage. The area is left wet. Needs two animated gauntlets and a well-fed Projector.</description>
+    <description>Burn food, focus and blood to fire a mass of condensed liquid at a target. About as strong as a frag grenade, but only deals blunt or crushing damage. The area is left wet. Needs two animated gauntlets and a well-fed Projector. That's a lot of fluid.</description>
     <level>0</level>
     <iconPath>UI/Abilities/PhantomLimbs/Ability_SomaGrenade</iconPath>
     <hostile>true</hostile>

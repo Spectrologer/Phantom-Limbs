@@ -4,7 +4,7 @@
   <StatDef>
     <defName>PLP_UpkeepFactor</defName>
     <label>phantom upkeep</label>
-    <description>Multiplier on the psyfocus it costs to hold this pawn's phantoms. Lower is better.</description>
+    <description>Multiplier on the psyfocus it costs to hold this pawn's phantoms. Lower is good.</description>
     <category>BasicsPawn</category>
     <defaultBaseValue>1</defaultBaseValue>
     <minValue>0</minValue>

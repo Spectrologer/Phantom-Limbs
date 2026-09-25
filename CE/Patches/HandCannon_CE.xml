@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- With CE: the cannon needs Gunpowder research. Ammo is the mod's own hand cannon ball, same as vanilla. -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="PLP_HandCannon"]/recipeMaker/researchPrerequisite</xpath>
     <value>

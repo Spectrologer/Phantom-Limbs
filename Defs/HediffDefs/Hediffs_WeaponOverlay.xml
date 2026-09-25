@@ -5,7 +5,7 @@
     <defName>PLP_WeaponOverlayManifestation</defName>
     <label>phantom weapon overlay</label>
     <labelNoun>a phantom weapon overlay</labelNoun>
-    <description>A phantom laid over a weapon in a Projector's hand. Harder hits, quicker aim and faster shots that follow psyfocus and rise with psylink level. Costs upkeep. Gone the moment the weapon is put down or the bearer is no longer a Projector.</description>
+    <description>A phantom laid over a weapon in a Projector's hand. Psychic assistance rises with psylink level. Costs upkeep. Gone the moment the weapon is put down or the bearer is no longer a Projector.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_Projector</ThingDef>
     </descriptionHyperlinks>

@@ -5,7 +5,7 @@
     <defName>PLP_JadeGauntlet</defName>
     <label>jade gauntlet</label>
     <labelNoun>a jade gauntlet</labelNoun>
-    <description>A jade hand. Can be installed on anyone, but it is useless by anyone but a Projector, who can animate it and use it to better shape psychic energy.</description>
+    <description>A jade hand with two interlocking links at each knuckle. Can be installed on anyone, but are limp on anyone but a Projector, who can animate them and use it to shape psychic energy.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_JadeGauntlet</ThingDef>
       <AbilityDef>PLP_ManifestFinger</AbilityDef>

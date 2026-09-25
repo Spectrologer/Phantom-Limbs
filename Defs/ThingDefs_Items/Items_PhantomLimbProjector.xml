@@ -4,7 +4,7 @@
   <ThingDef ParentName="BodyPartBase">
     <defName>PLP_Projector</defName>
     <label>psy projector</label>
-    <description>A wide band of carved jade made to sit around the skull and over the eyes. Its inner face is set with needles that only just trepan the bone. Once it is on, it projects a phantom in place of any lost limb or part. \n\nIt cannot be taken off again. Prising it loose kills the wearer.</description>
+    <description>Jade made to sit around the skull or over the eyes. Its inner face is set with needles that only just trepan the bone. Once it is on, it projects a phantom in place of any lost limb or part. \n\nIt cannot be taken off again. Prising it loose kills the wearer.</description>
     <descriptionHyperlinks><RecipeDef>PLP_InstallProjector</RecipeDef></descriptionHyperlinks>
     <techLevel>Neolithic</techLevel>
     <thingCategories>

@@ -7,7 +7,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>body cage</label>
-    <description>Thin plates held together with wirey metal, covered inside with strands of jade. Allows the user to dissipate psychic heat across their body and hold more of it. Hard to get into, and doesn't offer as much protection as other plate armors. Its exposed nature makes it more vulnerable to piercing attacks, although when paired with a psychic helmet, this threat is mitigated somewhat.</description>
+    <description>Plates, wires, or other materials assembled in a cage around the body. Each one is unique. Allows the user to dissipate psychic heat across their body and hold more of it. Hard to get into, and doesn't offer as much protection as other plate armors. Its exposed nature makes it more vulnerable to piercing attacks, although when paired with a psychic helmet, this threat is mitigated somewhat.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_Projector</ThingDef>
     </descriptionHyperlinks>

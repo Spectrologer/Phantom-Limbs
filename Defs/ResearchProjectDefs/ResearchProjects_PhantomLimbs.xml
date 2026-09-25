@@ -5,13 +5,13 @@
     <defName>PLP_Research</defName>
     <label>phantom limbs</label>
     <generalTitle>Phantom limbs</generalTitle>
-    <generalDescription>Projecting limbs that are not there, and the jade that steadies the projection.</generalDescription>
+    <generalDescription>Meditate on where the psychic meets the real, and learn to project limbs that are not there.</generalDescription>
   </ResearchTabDef>
 
   <ResearchProjectDef>
     <defName>PLP_Projection</defName>
     <label>psy projection</label>
-    <description>Shape jade into a focus that projects a phantom limb in place of a lost one. Allows crafting the psy projector at a crafting spot.</description>
+    <description>Research methods for allowing more psychic projection inside of the body. Allows crafting the psy projector at a crafting spot.</description>
     <tab>PLP_Research</tab>
     <baseCost>1000</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -36,7 +36,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>ballistic projection</label>
-    <description>A jade hand that a Projector can fire through, throwing manifested force instead of shot. Allows crafting the jade gauntlet.</description>
+    <description>A jade hand designed for a Projector to manifest force through. Allows crafting the jade gauntlet, unlocking new abilities for a Projector.</description>
     <tab>PLP_Research</tab>
     <baseCost>800</baseCost>
     <techLevel>Neolithic</techLevel>
@@ -63,7 +63,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>body casings</label>
-    <description>Ahelmet that moves a blow off the head and into a limb, and a ribbed cuirass that soaks up neural heat and lets it out slowly. Allows crafting the phantom helmet and the body cage.</description>
+    <description> Discover new methods to manifest force where objects and psychic energy meet the body. Allows crafting the phantom helmet and the body cage.</description>
     <tab>PLP_Research</tab>
     <baseCost>800</baseCost>
     <techLevel>Medieval</techLevel>
@@ -91,7 +91,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>phantom masks</label>
-    <description>A mask that steadies a psy projector's work and lowers phantom upkeep. Allows crafting the phantom mask. Better quality, greater effect.</description>
+    <description>A mask with internal mirrors that allows a Projector to concentrate easier on their phantom limbs, lowering phantom limb and part upkeep. Better quality mask, greater effect. The design is rumored to originate with an ancient cult called the "Mimes". Allows crafting the phantom mask. </description>
     <tab>PLP_Research</tab>
     <baseCost>500</baseCost>
     <techLevel>Neolithic</techLevel>

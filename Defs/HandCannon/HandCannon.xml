@@ -9,7 +9,7 @@
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
     </modExtensions>
     <label>hand cannon</label>
-    <description>A basin that replaces a hand. Stuff it with powder and a ball, light it, and point.</description>
+    <description>A basin set over a wooden claw that replaces a hand. Stuff it with powder and a ball, light it, and point.</description>
     <descriptionHyperlinks>
       <RecipeDef>PLP_InstallHandCannon</RecipeDef>
       <HediffDef>PLP_HandCannon</HediffDef>
@@ -147,7 +147,7 @@
     <defName>PLP_HandCannon</defName>
     <label>hand cannon</label>
     <labelNoun>a hand cannon</labelNoun>
-    <description>A basin placed over a prosthetic hand. Does a reasonable job at bashing and firing balls; but it's bad for anything else.</description>
+    <description>A basin placed over a prosthetic hand. Does a reasonable job at bashing and firing balls, but it's bad for anything else.</description>
     <descriptionHyperlinks>
       <ThingDef>PLP_HandCannon</ThingDef>
       <AbilityDef>PLP_FireHandCannon</AbilityDef>
