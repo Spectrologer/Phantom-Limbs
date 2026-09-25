@@ -20,33 +20,6 @@ namespace PhantomLimbsProjectors
             }
         }
 
-        public override string LabelInBrackets
-        {
-            get
-            {
-                string label = base.LabelInBrackets;
-                Hediff_AddedPart under = Part != null ? PhantomProjection.ProstheticUnder(pawn, Part) : null;
-                if (under != null)
-                {
-                    string over = "PLP_OverlayOver".Translate(under.def.label);
-                    label = label.NullOrEmpty() ? over : label + ", " + over;
-                }
-                return label;
-            }
-        }
-
-        public override void PostAdd(DamageInfo? dinfo)
-        {
-            base.PostAdd(dinfo);
-            PhantomFx.Puff(pawn);
-        }
-
-        public override void PostRemoved()
-        {
-            base.PostRemoved();
-            PhantomFx.Puff(pawn);
-        }
-
         public override string TipStringExtra
         {
             get

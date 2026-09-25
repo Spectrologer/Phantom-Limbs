@@ -10,6 +10,12 @@
       <ThingDef>PLP_Projector</ThingDef>
     </descriptionHyperlinks>
     <hediffClass>PhantomLimbsProjectors.Hediff_PhantomWeaponOverlay</hediffClass>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_OverLabel">
+        <source>HeldWeapon</source>
+      </li>
+    </comps>
     <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>
     <isBad>false</isBad>
     <everCurableByItem>false</everCurableByItem>

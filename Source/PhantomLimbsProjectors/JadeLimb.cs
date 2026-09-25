@@ -57,19 +57,9 @@ namespace PhantomLimbsProjectors
         }
     }
 
+    // Kept as the def's hediffClass for save compatibility; the puff moved to HediffComp_PhantomFx.
     public class Hediff_JadeLimb : Hediff_AddedPart
     {
-        public override void PostAdd(DamageInfo? dinfo)
-        {
-            base.PostAdd(dinfo);
-            PhantomFx.Puff(pawn);
-        }
-
-        public override void PostRemoved()
-        {
-            base.PostRemoved();
-            PhantomFx.Puff(pawn);
-        }
     }
 
     public static class JadeLimbUtility

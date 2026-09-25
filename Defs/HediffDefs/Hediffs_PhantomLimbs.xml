@@ -93,6 +93,9 @@
   <HediffDef Name="PhantomManifestationBase" ParentName="AddedBodyPartBase" Abstract="True">
     <hediffClass>PhantomLimbsProjectors.Hediff_PhantomLimb</hediffClass>
     <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
+    </comps>
     <organicAddedBodypart>true</organicAddedBodypart>
     <initialSeverity>1.0</initialSeverity>
     <minSeverity>0.0</minSeverity>
@@ -234,6 +237,12 @@
     <description>A phantom laid over a prosthetic, adding to its efficiency by as much as psyfocus and psychic sensitivity allow. Costs upkeep like any phantom.</description>
     <hediffClass>PhantomLimbsProjectors.Hediff_PhantomOverlay</hediffClass>
     <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_OverLabel">
+        <source>ProstheticUnder</source>
+      </li>
+    </comps>
     <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>
     <isBad>false</isBad>
     <everCurableByItem>false</everCurableByItem>

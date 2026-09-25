@@ -41,6 +41,7 @@
       </li>
     </modExtensions>
     <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
       <li Class="PhantomLimbsProjectors.HediffCompProperties_JadeLimb">
         <tickInterval>250</tickInterval>
       </li>

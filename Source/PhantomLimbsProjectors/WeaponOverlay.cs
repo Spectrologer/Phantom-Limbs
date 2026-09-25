@@ -27,33 +27,6 @@ namespace PhantomLimbsProjectors
             }
         }
 
-        public override string LabelInBrackets
-        {
-            get
-            {
-                string label = base.LabelInBrackets;
-                Thing weapon = PhantomWeaponOverlay.Weapon(pawn);
-                if (weapon != null)
-                {
-                    string over = "PLP_OverlayOver".Translate(weapon.LabelNoCount);
-                    label = label.NullOrEmpty() ? over : label + ", " + over;
-                }
-                return label;
-            }
-        }
-
-        public override void PostAdd(DamageInfo? dinfo)
-        {
-            base.PostAdd(dinfo);
-            PhantomFx.Puff(pawn);
-        }
-
-        public override void PostRemoved()
-        {
-            base.PostRemoved();
-            PhantomFx.Puff(pawn);
-        }
-
         public override string TipStringExtra
         {
             get

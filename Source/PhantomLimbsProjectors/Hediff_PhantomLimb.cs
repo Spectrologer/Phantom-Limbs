@@ -5,18 +5,6 @@ namespace PhantomLimbsProjectors
 {
     public class Hediff_PhantomLimb : Hediff_AddedPart
     {
-        public override void PostAdd(DamageInfo? dinfo)
-        {
-            base.PostAdd(dinfo);
-            PhantomFx.Puff(pawn);
-        }
-
-        public override void PostRemoved()
-        {
-            base.PostRemoved();
-            PhantomFx.Puff(pawn);
-        }
-
         public override string TipStringExtra => base.TipStringExtra + PhantomProjection.UpkeepLine(this) + PhantomProjection.EfficiencyLine(this);
 
         public override float PainOffset
