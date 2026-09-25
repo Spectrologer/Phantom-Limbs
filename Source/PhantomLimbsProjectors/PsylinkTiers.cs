@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -19,7 +20,8 @@ namespace PhantomLimbsProjectors
             return Mathf.Clamp(pawn.GetPsylinkLevel(), 1, Mathf.Max(1, maxLevel));
         }
 
-        public static ThingDef Pick(List<PsylinkTier> tiers, int level, ThingDef fallback)
+        // Highest tier at or below level, optionally filtered by an extra gate. Falls back when nothing qualifies.
+        public static ThingDef Pick(List<PsylinkTier> tiers, int level, ThingDef fallback, Func<PsylinkTier, bool> allowed = null)
         {
             ThingDef best = fallback;
             int bestLevel = int.MinValue;
@@ -27,7 +29,7 @@ namespace PhantomLimbsProjectors
             {
                 for (int i = 0; i < tiers.Count; i++)
                 {
-                    if (tiers[i].def != null && tiers[i].minLevel <= level && tiers[i].minLevel > bestLevel)
+                    if (tiers[i].def != null && tiers[i].minLevel <= level && tiers[i].minLevel > bestLevel && (allowed == null || allowed(tiers[i])))
                     {
                         best = tiers[i].def;
                         bestLevel = tiers[i].minLevel;

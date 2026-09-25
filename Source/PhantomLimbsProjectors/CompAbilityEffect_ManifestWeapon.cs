@@ -25,25 +25,22 @@ namespace PhantomLimbsProjectors
 
         private List<PsylinkTier> allTiers;
 
+        // The chosen tier if unlocked, else the highest unlocked tier.
         public ThingDef WeaponFor(Pawn pawn)
         {
-            int level = PsylinkTiers.Level(pawn, Props.maxLevel);
             ThingDef chosen = (parent as Psycast_ManifestWeapon)?.chosen;
-            ThingDef last = null;
             List<PsylinkTier> tiers = AllTiers();
-            for (int i = 0; i < tiers.Count; i++)
+            if (chosen != null)
             {
-                if (tiers[i].minLevel > level || !ColonyTech.Allows(pawn, tiers[i].def) || (tiers[i].requiresPair && !JadeGauntlets.Paired(pawn)))
+                for (int i = 0; i < tiers.Count; i++)
                 {
-                    continue;
+                    if (tiers[i].def == chosen && Unlocked(pawn, tiers[i]))
+                    {
+                        return chosen;
+                    }
                 }
-                if (tiers[i].def == chosen)
-                {
-                    return chosen;
-                }
-                last = tiers[i].def;
             }
-            return last;
+            return PsylinkTiers.Pick(tiers, PsylinkTiers.Level(pawn, Props.maxLevel), null, t => Unlocked(pawn, t));
         }
 
         public List<PsylinkTier> AllTiers()
@@ -72,6 +69,12 @@ namespace PhantomLimbsProjectors
             return allTiers;
         }
 
+        private bool Unlocked(Pawn pawn, PsylinkTier tier)
+        {
+            return LockedReason(pawn, tier) == null;
+        }
+
+        // The one place the gate rules live: psylink level, then colony tech, then paired gauntlets.
         public string LockedReason(Pawn pawn, PsylinkTier tier)
         {
             if (tier.minLevel > PsylinkTiers.Level(pawn, Props.maxLevel))
@@ -120,15 +123,14 @@ namespace PhantomLimbsProjectors
             List<PsylinkTier> tiers = AllTiers();
             for (int i = 0; i < tiers.Count; i++)
             {
-                ThingDef def = tiers[i].def;
-                if (tiers[i].minLevel <= level && !ColonyTech.Allows(pawn, def))
+                // Level locks are implied by the tier line; only list what else blocks a reachable tier.
+                if (tiers[i].minLevel > level)
                 {
-                    string line = "PLP_Manifest_TechLocked".Translate(def.LabelCap, def.techLevel.ToStringHuman()).Resolve();
-                    tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
+                    continue;
                 }
-                else if (tiers[i].minLevel <= level && tiers[i].requiresPair && !JadeGauntlets.Paired(pawn))
+                string line = LockedReason(pawn, tiers[i]);
+                if (line != null)
                 {
-                    string line = "PLP_Manifest_PairLocked".Translate(def.LabelCap).Resolve();
                     tip = tip.NullOrEmpty() ? line : tip + "\n" + line;
                 }
             }
