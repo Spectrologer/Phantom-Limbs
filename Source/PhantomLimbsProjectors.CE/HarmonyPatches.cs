@@ -46,6 +46,16 @@ namespace PhantomLimbsProjectors.CE
             return AccessTools.Method(typeof(CompAmmoUser), "TryUnload", new[] { typeof(Thing).MakeByRefType(), typeof(bool) });
         }
 
+        public static bool Prepare(MethodBase original)
+        {
+            if (original != null || TargetMethod() != null)
+            {
+                return true;
+            }
+            Log.Warning("[Phantom Limbs: Projectors] CompAmmoUser.TryUnload(out Thing, bool) is gone; unloading a psychic magazine yields real ammo.");
+            return false;
+        }
+
         public static bool Prefix(CompAmmoUser __instance, ref Thing droppedAmmo, ref bool __result)
         {
             HediffComp_PhantomAmmo comp = HediffComp_PhantomAmmo.For(__instance.Holder);

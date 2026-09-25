@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Reflection;
 using CombatExtended;
 using RimWorld.Planet;
 using UnityEngine;
@@ -42,8 +41,7 @@ namespace PhantomLimbsProjectors.CE
 
         private static Texture2D SliderTexture(string name)
         {
-            FieldInfo field = typeof(Gizmo_Slider).GetField(name, BindingFlags.NonPublic | BindingFlags.Static);
-            Texture2D tex = field?.GetValue(null) as Texture2D;
+            Texture2D tex = Reflect.StaticValue<Texture2D>(typeof(Gizmo_Slider), name, "the psychic ammo bar stays uncoloured");
             return tex != null && tex.isReadable ? tex : null;
         }
 

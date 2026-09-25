@@ -1,5 +1,5 @@
+using System;
 using System.Collections.Generic;
-using System.Reflection;
 using RimWorld;
 using Verse;
 
@@ -41,8 +41,9 @@ namespace PhantomLimbsProjectors
 
     public class CompPhantomHelmetDivert : ThingComp
     {
-        private static readonly MethodInfo ChooseHitPartMethod =
-            typeof(DamageWorker_AddInjury).GetMethod("ChooseHitPart", BindingFlags.NonPublic | BindingFlags.Instance);
+        private static readonly Func<DamageWorker_AddInjury, DamageInfo, Pawn, BodyPartRecord> chooseHitPart =
+            Reflect.Delegate<Func<DamageWorker_AddInjury, DamageInfo, Pawn, BodyPartRecord>>(
+                Reflect.Method(typeof(DamageWorker_AddInjury), "ChooseHitPart", "the phantom helmet only diverts hits that already name a part"));
 
         public override void PostPreApplyDamage(ref DamageInfo dinfo, out bool absorbed)
         {
@@ -94,11 +95,7 @@ namespace PhantomLimbsProjectors
 
         private static BodyPartRecord RollHitPart(DamageInfo dinfo, Pawn pawn)
         {
-            if (ChooseHitPartMethod != null && dinfo.Def.Worker is DamageWorker_AddInjury worker)
-            {
-                return ChooseHitPartMethod.Invoke(worker, new object[] { dinfo, pawn }) as BodyPartRecord;
-            }
-            return null;
+            return chooseHitPart != null && dinfo.Def.Worker is DamageWorker_AddInjury worker ? chooseHitPart(worker, dinfo, pawn) : null;
         }
 
         private static BodyPartRecord RandomLimbPart(Pawn pawn, PhantomHelmetExtension ext)

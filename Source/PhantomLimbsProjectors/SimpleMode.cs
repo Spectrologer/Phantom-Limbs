@@ -1,5 +1,6 @@
+using System;
 using System.Collections.Generic;
-using HarmonyLib;
+using System.Reflection;
 using RimWorld;
 using Verse;
 
@@ -40,10 +41,10 @@ namespace PhantomLimbsProjectors
                     HideRecipe(recipes[i]);
                 }
             }
-            var remove = AccessTools.Method(typeof(DefDatabase<ResearchProjectDef>), "Remove");
+            Action<ResearchProjectDef> remove = Reflect.Delegate<Action<ResearchProjectDef>>(
+                Reflect.Method(typeof(DefDatabase<ResearchProjectDef>), "Remove", "simple mode leaves its research visible"));
             if (remove == null)
             {
-                Log.Warning("[Phantom Limbs] DefDatabase<ResearchProjectDef>.Remove not found; simple mode leaves its research visible.");
                 return;
             }
             // Snapshot: Remove edits the list being read.
@@ -52,7 +53,7 @@ namespace PhantomLimbsProjectors
             {
                 if (research[i].HasModExtension<SimpleModeHidden>())
                 {
-                    remove.Invoke(null, new object[] { research[i] });
+                    remove(research[i]);
                 }
             }
         }
@@ -79,12 +80,14 @@ namespace PhantomLimbsProjectors
             {
                 return;
             }
-            var allRecipesCached = AccessTools.Field(typeof(ThingDef), "allRecipesCached");
             for (int i = 0; i < recipe.recipeUsers.Count; i++)
             {
-                allRecipesCached?.SetValue(recipe.recipeUsers[i], null);
+                AllRecipesCached?.SetValue(recipe.recipeUsers[i], null);
             }
             recipe.recipeUsers.Clear();
         }
+
+        private static readonly FieldInfo AllRecipesCached =
+            Reflect.Field(typeof(ThingDef), "allRecipesCached", "hidden recipes may stay listed on workbenches that were already built");
     }
 }
