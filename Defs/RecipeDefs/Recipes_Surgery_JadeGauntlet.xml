@@ -3,6 +3,9 @@
 
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>PLP_InstallJadeGauntlet</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
     <label>install jade gauntlet</label>
     <description>Install a jade gauntlet in place of a hand. Needs a Projector. It cannot be removed through surgery, but can potentially be recovered through other means.</description>
     <descriptionHyperlinks>

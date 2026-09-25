@@ -32,6 +32,9 @@
 
   <ResearchProjectDef>
     <defName>PLP_BallisticProjection</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
     <label>ballistic projection</label>
     <description>A jade hand that a Projector can fire through, throwing manifested force instead of shot. Allows crafting the jade gauntlet.</description>
     <tab>PLP_Research</tab>
@@ -56,6 +59,9 @@
 
   <ResearchProjectDef>
     <defName>PLP_BodyCasings</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
     <label>body casings</label>
     <description>Ahelmet that moves a blow off the head and into a limb, and a ribbed cuirass that soaks up neural heat and lets it out slowly. Allows crafting the phantom helmet and the body cage.</description>
     <tab>PLP_Research</tab>
@@ -81,6 +87,9 @@
 
   <ResearchProjectDef>
     <defName>PLP_Masks</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
     <label>phantom masks</label>
     <description>A mask that steadies a psy projector's work and lowers phantom upkeep. Allows crafting the phantom mask. Better quality, greater effect.</description>
     <tab>PLP_Research</tab>

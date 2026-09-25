@@ -3,6 +3,9 @@
 
   <ThingDef ParentName="BodyPartBase">
     <defName>PLP_JadeGauntlet</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
     <label>jade gauntlet</label>
     <description>A jade hand. Can be installed on anyone, but it is useless by anyone but a Projector, who can animate it and use it to better shape psychic energy.</description>
     <descriptionHyperlinks>

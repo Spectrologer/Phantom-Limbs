@@ -160,11 +160,7 @@ namespace PhantomLimbsProjectors
 
         private static bool IsProjectableLimb(BodyPartDef def, List<BodyPartDef> parts)
         {
-            if (parts.NullOrEmpty())
-            {
-                return def == BodyPartDefOf.Arm || def == BodyPartDefOf.Leg;
-            }
-            return parts.Contains(def);
+            return parts != null && parts.Contains(def);
         }
 
         private static void Manifest(Pawn pawn, Hediff_MissingPart missing, HediffDef manifestation)

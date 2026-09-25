@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace PhantomLimbsProjectors
@@ -7,6 +9,7 @@ namespace PhantomLimbsProjectors
     {
         public int tickInterval = 250;
 
+        // Arms and legs when left unset.
         public List<BodyPartDef> projectableParts;
 
         public List<PhantomBodyPartMapping> minorParts;
@@ -20,6 +23,12 @@ namespace PhantomLimbsProjectors
 
         public float focusReserve = 0.15f;
         public List<PhantomFocusOption> focusOptions;
+        public string focusNoneIconPath = "UI/Commands/Halt";
+
+        public Color gizmoBarColor = new Color(0.45f, 0.3f, 0.7f);
+        public Color gizmoEmptyColor = new Color(0.03f, 0.035f, 0.05f);
+        public Color gizmoUpkeepMarkColor = new Color(0.95f, 0.95f, 0.95f);
+        public Color gizmoReserveMarkColor = new Color(0.5f, 0.85f, 0.6f);
 
         public float regenPerInterval = 0.06f;
 
@@ -42,6 +51,15 @@ namespace PhantomLimbsProjectors
         public HediffCompProperties_PhantomProjector()
         {
             compClass = typeof(HediffComp_PhantomProjector);
+        }
+
+        public override void ResolveReferences(HediffDef parent)
+        {
+            base.ResolveReferences(parent);
+            if (projectableParts.NullOrEmpty())
+            {
+                projectableParts = new List<BodyPartDef> { BodyPartDefOf.Arm, BodyPartDefOf.Leg };
+            }
         }
     }
 }

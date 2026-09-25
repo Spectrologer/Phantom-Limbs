@@ -113,8 +113,6 @@ namespace PhantomLimbsProjectors
 
     public static class PhantomFocus
     {
-        public const string NoneIconPath = "UI/Commands/Halt";
-
         private static readonly Dictionary<string, Texture2D> icons = new Dictionary<string, Texture2D>();
 
         private static bool? anyRangeFocus;
@@ -230,7 +228,7 @@ namespace PhantomLimbsProjectors
             {
                 defaultDesc += "\n\n" + comp.focus.description;
             }
-            icon = PhantomFocus.Icon(current >= 0 ? options[current].iconPath ?? PhantomFocus.NoneIconPath : PhantomFocus.NoneIconPath);
+            icon = PhantomFocus.Icon(current >= 0 ? options[current].iconPath ?? comp.Props.focusNoneIconPath : comp.Props.focusNoneIconPath);
             action = delegate
             {
                 int next = current + 1;

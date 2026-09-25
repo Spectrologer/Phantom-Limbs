@@ -74,6 +74,12 @@
           <li><hediff>PLP_FocusAccuracy</hediff><iconPath>UI/Commands/Attack</iconPath></li>
           <li><hediff>PLP_FocusRange</hediff><iconPath>UI/Commands/Draft</iconPath></li>
         </focusOptions>
+        <focusNoneIconPath>UI/Commands/Halt</focusNoneIconPath>
+
+        <gizmoBarColor>(0.45, 0.3, 0.7)</gizmoBarColor>
+        <gizmoEmptyColor>(0.03, 0.035, 0.05)</gizmoEmptyColor>
+        <gizmoUpkeepMarkColor>(0.95, 0.95, 0.95)</gizmoUpkeepMarkColor>
+        <gizmoReserveMarkColor>(0.5, 0.85, 0.6)</gizmoReserveMarkColor>
 
         <regenPerInterval>0.06</regenPerInterval>
         <neuralHeatPerSeverityHealed>8</neuralHeatPerSeverityHealed>

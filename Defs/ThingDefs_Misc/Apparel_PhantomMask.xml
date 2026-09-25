@@ -34,6 +34,7 @@
       <EquipDelay>1.5</EquipDelay>
     </statBases>
     <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
       <li Class="PhantomLimbsProjectors.PhantomMaskExtension">
 
         <reductionByQuality>

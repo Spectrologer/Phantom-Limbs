@@ -70,6 +70,7 @@
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
     </comps>
     <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
       <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">
 
         <divertChanceByQuality>

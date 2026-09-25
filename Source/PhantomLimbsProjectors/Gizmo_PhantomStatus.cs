@@ -1,15 +1,23 @@
+using System.Collections.Generic;
 using UnityEngine;
 using Verse;
 
 namespace PhantomLimbsProjectors
 {
-    [StaticConstructorOnStartup]
     public class Gizmo_PhantomStatus : Gizmo
     {
-        private static readonly Texture2D BarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.45f, 0.3f, 0.7f));
-        private static readonly Texture2D EmptyBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.03f, 0.035f, 0.05f));
-        private static readonly Texture2D UpkeepMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.95f, 0.95f, 0.95f));
-        private static readonly Texture2D ReserveMarkTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.5f, 0.85f, 0.6f));
+        // Colours come from the projector comp props; textures are made once per colour.
+        private static readonly Dictionary<Color, Texture2D> solidTextures = new Dictionary<Color, Texture2D>();
+
+        private static Texture2D Solid(Color color)
+        {
+            if (!solidTextures.TryGetValue(color, out Texture2D tex))
+            {
+                tex = SolidColorMaterials.NewSolidColorTexture(color);
+                solidTextures[color] = tex;
+            }
+            return tex;
+        }
 
         private readonly Pawn pawn;
         private readonly HediffCompProperties_PhantomProjector props;
@@ -50,16 +58,16 @@ namespace PhantomLimbsProjectors
             }
 
             Rect bar = new Rect(inner.x, inner.y + 18f, inner.width, 18f);
-            Widgets.FillableBar(bar, Mathf.Clamp01(status.psyfocus), BarTex, EmptyBarTex, doBorder: true);
+            Widgets.FillableBar(bar, Mathf.Clamp01(status.psyfocus), Solid(props.gizmoBarColor), Solid(props.gizmoEmptyColor), doBorder: true);
             float baseUpkeep = status.upkeep - status.reserve;
             if (baseUpkeep > 0f)
             {
-                DrawMark(bar, baseUpkeep, UpkeepMarkTex);
+                DrawMark(bar, baseUpkeep, Solid(props.gizmoUpkeepMarkColor));
             }
             string upkeepText = baseUpkeep.ToStringPercent();
             if (status.reserve > 0f)
             {
-                DrawMark(bar, status.upkeep, ReserveMarkTex);
+                DrawMark(bar, status.upkeep, Solid(props.gizmoReserveMarkColor));
                 upkeepText += " + " + status.reserve.ToStringPercent();
             }
             Text.Anchor = TextAnchor.MiddleCenter;

@@ -5,14 +5,15 @@ using Verse;
 
 namespace PhantomLimbsProjectors
 {
+    // Marks a def that simple mode hides: things go untradeable and lose their recipes, recipes lose their users, research is removed.
+    public class SimpleModeHidden : DefModExtension
+    {
+    }
+
     [StaticConstructorOnStartup]
     public static class SimpleModeStartup
     {
         public static readonly bool AppliedSimpleMode;
-
-        private static readonly string[] HiddenResearch = { "PLP_BallisticProjection", "PLP_BodyCasings", "PLP_Masks" };
-        private static readonly string[] HiddenThings = { "PLP_JadeGauntlet", "PLP_BodyCage", "PLP_Helmet", "PLP_Mask", "PLP_HandCannon" };
-        private static readonly string[] HiddenRecipes = { "PLP_InstallJadeGauntlet", "PLP_InstallHandCannon" };
 
         static SimpleModeStartup()
         {
@@ -22,19 +23,19 @@ namespace PhantomLimbsProjectors
                 return;
             }
             HashSet<ThingDef> hiddenThings = new HashSet<ThingDef>();
-            for (int i = 0; i < HiddenThings.Length; i++)
+            List<ThingDef> things = DefDatabase<ThingDef>.AllDefsListForReading;
+            for (int i = 0; i < things.Count; i++)
             {
-                ThingDef def = DefDatabase<ThingDef>.GetNamedSilentFail(HiddenThings[i]);
-                if (def != null)
+                if (things[i].HasModExtension<SimpleModeHidden>())
                 {
-                    def.tradeability = Tradeability.None;
-                    hiddenThings.Add(def);
+                    things[i].tradeability = Tradeability.None;
+                    hiddenThings.Add(things[i]);
                 }
             }
             List<RecipeDef> recipes = DefDatabase<RecipeDef>.AllDefsListForReading;
             for (int i = 0; i < recipes.Count; i++)
             {
-                if (System.Array.IndexOf(HiddenRecipes, recipes[i].defName) >= 0 || MakesHidden(recipes[i], hiddenThings))
+                if (recipes[i].HasModExtension<SimpleModeHidden>() || MakesHidden(recipes[i], hiddenThings))
                 {
                     HideRecipe(recipes[i]);
                 }
@@ -43,16 +44,15 @@ namespace PhantomLimbsProjectors
             if (remove == null)
             {
                 Log.Warning("[Phantom Limbs] DefDatabase<ResearchProjectDef>.Remove not found; simple mode leaves its research visible.");
+                return;
             }
-            else
+            // Snapshot: Remove edits the list being read.
+            List<ResearchProjectDef> research = new List<ResearchProjectDef>(DefDatabase<ResearchProjectDef>.AllDefsListForReading);
+            for (int i = 0; i < research.Count; i++)
             {
-                for (int i = 0; i < HiddenResearch.Length; i++)
+                if (research[i].HasModExtension<SimpleModeHidden>())
                 {
-                    ResearchProjectDef def = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(HiddenResearch[i]);
-                    if (def != null)
-                    {
-                        remove.Invoke(null, new object[] { def });
-                    }
+                    remove.Invoke(null, new object[] { research[i] });
                 }
             }
         }
