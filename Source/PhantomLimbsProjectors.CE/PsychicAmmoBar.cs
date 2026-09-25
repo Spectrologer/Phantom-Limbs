@@ -99,7 +99,7 @@ namespace PhantomLimbsProjectors.CE
                 {
                     found = found ?? comp;
                 }
-                else if (pawn.equipment?.Primary?.TryGetComp<CompAmmoUser>() != null)
+                else if (HediffComp_PhantomAmmo.HeldAmmoUser(pawn) != null)
                 {
                     return null;
                 }

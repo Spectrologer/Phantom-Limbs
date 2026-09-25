@@ -38,8 +38,6 @@ namespace PhantomLimbsProjectors.CE
     [StaticConstructorOnStartup]
     public class HediffComp_PhantomAmmo : HediffComp
     {
-        private static readonly Dictionary<ThingDef, float> researchCostCache = new Dictionary<ThingDef, float>();
-
         public bool enabled = true;
 
         private bool psychic;
@@ -130,7 +128,7 @@ namespace PhantomLimbsProjectors.CE
                 return;
             }
             ThingWithComps weapon = Pawn.equipment?.Primary;
-            CompAmmoUser ammo = weapon?.TryGetComp<CompAmmoUser>();
+            CompAmmoUser ammo = AmmoUserOf(weapon);
             if (psychic)
             {
                 if (weapon != loadedWeapon || ammo == null)
@@ -171,7 +169,7 @@ namespace PhantomLimbsProjectors.CE
             {
                 return;
             }
-            CompAmmoUser ammo = loadedWeapon.TryGetComp<CompAmmoUser>();
+            CompAmmoUser ammo = AmmoUserOf(loadedWeapon);
             int spent = ammo == null ? 0 : expected - ammo.CurMagCount;
             if (spent <= 0)
             {
@@ -210,7 +208,7 @@ namespace PhantomLimbsProjectors.CE
             {
                 icon = ContentFinder<Texture2D>.Get(Props.toggleIconPath, reportFailure: false) ?? BaseContent.BadTex;
             }
-            AmmoDef type = FillType(Pawn.equipment?.Primary?.TryGetComp<CompAmmoUser>());
+            AmmoDef type = FillType(HeldAmmoUser(Pawn));
             float factor = CostFactor(type);
             string desc = "PLP_PsychicAmmo_ToggleDesc".Translate(
                 (Props.psyfocusPerRound * factor).ToStringPercent("0.#"),
@@ -238,7 +236,7 @@ namespace PhantomLimbsProjectors.CE
 
         private string BlockedReason()
         {
-            CompAmmoUser ammo = Pawn.equipment?.Primary?.TryGetComp<CompAmmoUser>();
+            CompAmmoUser ammo = HeldAmmoUser(Pawn);
             if (ammo == null || !ammo.UseAmmo || !ammo.HasMagazine || ammo.IsAOEWeapon)
             {
                 return "PLP_PsychicAmmo_BadWeapon".Translate().Resolve();
@@ -260,7 +258,7 @@ namespace PhantomLimbsProjectors.CE
                 return;
             }
             ThingWithComps weapon = Pawn.equipment?.Primary;
-            CompAmmoUser ammo = weapon?.TryGetComp<CompAmmoUser>();
+            CompAmmoUser ammo = AmmoUserOf(weapon);
             if (!Eligible(ammo) || Affordable(FillType(ammo)) < 1)
             {
                 return;
@@ -288,7 +286,7 @@ namespace PhantomLimbsProjectors.CE
         public static bool Covers(Pawn pawn, Thing weapon)
         {
             HediffComp_PhantomAmmo comp = For(pawn);
-            return comp != null && weapon != null && weapon == pawn.equipment?.Primary && comp.Eligible(weapon.TryGetComp<CompAmmoUser>());
+            return comp != null && weapon != null && weapon == pawn.equipment?.Primary && comp.Eligible(AmmoUserOf(weapon));
         }
 
         private bool Eligible(CompAmmoUser ammo)
@@ -326,7 +324,7 @@ namespace PhantomLimbsProjectors.CE
         {
             if (psychic && loadedWeapon != null && !loadedWeapon.Destroyed)
             {
-                CompAmmoUser ammo = loadedWeapon.TryGetComp<CompAmmoUser>();
+                CompAmmoUser ammo = AmmoUserOf(loadedWeapon);
                 if (ammo != null && ammo.CurMagCount > 0 && ammo.CurMagCount <= expected)
                 {
                     ammo.CurMagCount = 0;
@@ -353,59 +351,91 @@ namespace PhantomLimbsProjectors.CE
 
         private void Charge(int rounds, Thing weapon, AmmoDef type)
         {
-            float factor = CostFactor(type);
-            Pawn.psychicEntropy.OffsetPsyfocusDirectly(-rounds * Props.psyfocusPerRound * factor);
-            if (Props.heatPerRound > 0f)
-            {
-                Pawn.psychicEntropy.TryAddEntropy(rounds * Props.heatPerRound * factor, weapon, scale: true, overLimit: true);
-            }
-            pendingBloodLoss += rounds * Props.bloodLossPerRound * factor;
+            pendingBloodLoss += PhantomAmmoCost.Charge(Pawn, Props, rounds, weapon, type);
         }
 
         private int Affordable(AmmoDef type)
         {
-            if (Pawn.psychicEntropy == null)
+            return PhantomAmmoCost.Affordable(Pawn, Props, type, pendingBloodLoss);
+        }
+
+        public float CostFactor(AmmoDef type)
+        {
+            return PhantomAmmoCost.Factor(Props, type);
+        }
+
+        private static CompAmmoUser AmmoUserOf(Thing weapon)
+        {
+            return weapon?.TryGetComp<CompAmmoUser>();
+        }
+
+        public static CompAmmoUser HeldAmmoUser(Pawn pawn)
+        {
+            return AmmoUserOf(pawn.equipment?.Primary);
+        }
+    }
+
+    // Psyfocus, heat and blood per round. Pure functions of the props, the pawn and the ammo type.
+    public static class PhantomAmmoCost
+    {
+        private static readonly Dictionary<ThingDef, float> researchCostCache = new Dictionary<ThingDef, float>();
+
+        // Takes psyfocus and heat now; returns the blood loss owed, which the comp settles on its next tick.
+        public static float Charge(Pawn pawn, HediffCompProperties_PhantomAmmo props, int rounds, Thing weapon, AmmoDef type)
+        {
+            float factor = Factor(props, type);
+            pawn.psychicEntropy.OffsetPsyfocusDirectly(-rounds * props.psyfocusPerRound * factor);
+            if (props.heatPerRound > 0f)
+            {
+                pawn.psychicEntropy.TryAddEntropy(rounds * props.heatPerRound * factor, weapon, scale: true, overLimit: true);
+            }
+            return rounds * props.bloodLossPerRound * factor;
+        }
+
+        public static int Affordable(Pawn pawn, HediffCompProperties_PhantomAmmo props, AmmoDef type, float bloodOwed)
+        {
+            if (pawn.psychicEntropy == null)
             {
                 return 0;
             }
-            float factor = CostFactor(type);
+            float factor = Factor(props, type);
             int count = int.MaxValue;
-            if (Props.psyfocusPerRound > 0f)
+            if (props.psyfocusPerRound > 0f)
             {
-                count = Mathf.Min(count, Mathf.FloorToInt(Pawn.psychicEntropy.CurrentPsyfocus / (Props.psyfocusPerRound * factor)));
+                count = Mathf.Min(count, Mathf.FloorToInt(pawn.psychicEntropy.CurrentPsyfocus / (props.psyfocusPerRound * factor)));
             }
-            if (Props.heatPerRound > 0f && Pawn.psychicEntropy.limitEntropyAmount)
+            if (props.heatPerRound > 0f && pawn.psychicEntropy.limitEntropyAmount)
             {
-                float perRound = Props.heatPerRound * factor * Pawn.GetStatValue(StatDefOf.PsychicEntropyGain);
-                float headroom = Pawn.psychicEntropy.MaxEntropy - Pawn.psychicEntropy.EntropyValue;
+                float perRound = props.heatPerRound * factor * pawn.GetStatValue(StatDefOf.PsychicEntropyGain);
+                float headroom = pawn.psychicEntropy.MaxEntropy - pawn.psychicEntropy.EntropyValue;
                 count = Mathf.Min(count, perRound > 0f ? Mathf.FloorToInt(headroom / perRound) : count);
             }
-            if (Props.bloodLossPerRound > 0f)
+            if (props.bloodLossPerRound > 0f)
             {
-                float bloodLoss = (Pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss)?.Severity ?? 0f) + pendingBloodLoss;
-                count = Mathf.Min(count, Mathf.FloorToInt((Props.maxBloodLoss - bloodLoss) / (Props.bloodLossPerRound * factor)));
+                float bloodLoss = (pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss)?.Severity ?? 0f) + bloodOwed;
+                count = Mathf.Min(count, Mathf.FloorToInt((props.maxBloodLoss - bloodLoss) / (props.bloodLossPerRound * factor)));
             }
             return count;
         }
 
-        public float CostFactor(AmmoDef type)
+        public static float Factor(HediffCompProperties_PhantomAmmo props, AmmoDef type)
         {
             if (type == null)
             {
                 return 1f;
             }
-            float factor = Props.researchCostFactor?.Evaluate(ResearchCost(type)) ?? 1f;
-            for (int i = 0; i < Props.ammoClassFactors.Count; i++)
+            float factor = props.researchCostFactor?.Evaluate(ResearchCost(type)) ?? 1f;
+            for (int i = 0; i < props.ammoClassFactors.Count; i++)
             {
-                if (Props.ammoClassFactors[i].ammoClass == type.ammoClass)
+                if (props.ammoClassFactors[i].ammoClass == type.ammoClass)
                 {
-                    factor *= Props.ammoClassFactors[i].factor;
+                    factor *= props.ammoClassFactors[i].factor;
                 }
             }
             return Mathf.Max(factor, 0.01f);
         }
 
-        private static float ResearchCost(ThingDef ammo)
+        public static float ResearchCost(ThingDef ammo)
         {
             if (researchCostCache.TryGetValue(ammo, out float cached))
             {
