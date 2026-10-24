@@ -14,6 +14,7 @@
       <texPath>Things/Item/PhantomLimbs/PhantomHelmet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(162,157,152)</colorTwo>
       <drawSize>1.34</drawSize>
     </graphicData>
     <uiIconScale>1.4</uiIconScale>
@@ -68,6 +69,12 @@
     </apparel>
     <comps>
       <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Fabric</li>
+        </stuffCategories>
+        <costCount>10</costCount>
+      </li>
     </comps>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
