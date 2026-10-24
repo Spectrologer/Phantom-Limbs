@@ -78,6 +78,10 @@
     </comps>
     <modExtensions>
       <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+      <li Class="PhantomLimbsProjectors.AlternateGraphicExtension">
+        <texPath>Things/Item/PhantomLimbs/PhantomHelmetClassic</texPath>
+        <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomHelmetClassic/PhantomHelmetClassic</wornGraphicPath>
+      </li>
       <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">
 
         <divertChanceByQuality>

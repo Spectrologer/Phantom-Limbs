@@ -41,6 +41,7 @@
   <PLP_Settings_UpkeepScaleDesc>Scales every phantom upkeep: limbs, parts, overlays, jade limbs and manifested weapons. 100% is the default.</PLP_Settings_UpkeepScaleDesc>
   <PLP_Settings_Reset>Reset to default</PLP_Settings_Reset>
   <PLP_Settings_ShowProjector>Show psy projector on pawns</PLP_Settings_ShowProjector>
+  <PLP_Settings_ClassicHelmet>Classic phantom helmet look</PLP_Settings_ClassicHelmet>
   <PLP_Settings_SimpleMode>Simple mode</PLP_Settings_SimpleMode>
   <PLP_Settings_SimpleModeDesc>Only the psy projector, phantom limbs and overlays. Hides the jade gauntlet and its psycasts, manifested weapons, body cage, helmet and mask, along with their research.</PLP_Settings_SimpleModeDesc>
   <PLP_Settings_RestartNeeded>Restart the game to apply.</PLP_Settings_RestartNeeded>

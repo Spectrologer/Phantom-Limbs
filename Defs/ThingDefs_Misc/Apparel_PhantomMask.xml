@@ -13,12 +13,13 @@
     <graphicData>
       <texPath>Things/Item/PhantomLimbs/PhantomMask</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <shaderType>Cutout</shaderType>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(162,157,152)</colorTwo>
       <drawSize>1.14</drawSize>
     </graphicData>
     <stuffCategories>
+      <li>Metallic</li>
       <li>Woody</li>
-      <li>Fabric</li>
     </stuffCategories>
     <costStuffCount>10</costStuffCount>
     <costList>
@@ -56,6 +57,7 @@
         <li>Mouth</li>
       </bodyPartGroups>
       <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomMask/PhantomMask</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
       <renderSkipFlags>
         <li>None</li>
       </renderSkipFlags>
@@ -82,8 +84,12 @@
       <displayPriority>166</displayPriority>
     </recipeMaker>
     <comps>
-      <li Class="PhantomLimbsProjectors.CompProperties_PhantomTint">
-        <color>(255,255,255)</color>
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Fabric</li>
+          <li>Leathery</li>
+        </stuffCategories>
+        <costCount>10</costCount>
       </li>
     </comps>
   </ThingDef>

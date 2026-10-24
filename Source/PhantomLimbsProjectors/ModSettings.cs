@@ -17,12 +17,15 @@ namespace PhantomLimbsProjectors
 
         public bool showProjector = true;
 
+        public bool classicHelmet;
+
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_Values.Look(ref upkeepScale, "upkeepScale", DefaultUpkeepScale);
             Scribe_Values.Look(ref simpleMode, "simpleMode", false);
             Scribe_Values.Look(ref showProjector, "showProjector", true);
+            Scribe_Values.Look(ref classicHelmet, "classicHelmet", false);
         }
     }
 
@@ -40,6 +43,8 @@ namespace PhantomLimbsProjectors
         public static bool SimpleMode => Settings?.simpleMode ?? false;
 
         public static bool ShowProjector => Settings?.showProjector ?? true;
+
+        public static bool ClassicHelmet => Settings?.classicHelmet ?? false;
 
         public override string SettingsCategory()
         {
@@ -63,6 +68,9 @@ namespace PhantomLimbsProjectors
             {
                 RefreshProjectorGraphics();
             }
+            listing.Gap();
+            listing.CheckboxLabeled("PLP_Settings_ClassicHelmet".Translate(), ref Settings.classicHelmet);
+            AlternateGraphics.Apply(Settings.classicHelmet);
             listing.Gap();
             listing.CheckboxLabeled("PLP_Settings_SimpleMode".Translate(), ref Settings.simpleMode, "PLP_Settings_SimpleModeDesc".Translate());
             if (Settings.simpleMode != SimpleModeStartup.AppliedSimpleMode)
