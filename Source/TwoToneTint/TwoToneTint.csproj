@@ -1,11 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
+  <!-- net10.0 builds for RimWorld 1.7, net472 for RimWorld 1.6 -->
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFrameworks>net10.0;net472</TargetFrameworks>
     <LangVersion>latest</LangVersion>
     <RootNamespace>TwoToneTint</RootNamespace>
     <AssemblyName>TwoToneTint</AssemblyName>
-    <OutputPath>..\..\TwoToneTint\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DebugType>none</DebugType>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
@@ -15,10 +15,20 @@
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <RimWorldManaged>C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldManaged>
-    <HarmonyDll>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyDll>
+    <HarmonyRoot>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077</HarmonyRoot>
   </PropertyGroup>
 
-  <ItemGroup>
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <OutputPath>..\..\1.7\TwoToneTint\Assemblies\</OutputPath>
+    <HarmonyDll>$(HarmonyRoot)\1.7\Assemblies\0Harmony.dll</HarmonyDll>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net472'">
+    <OutputPath>..\..\1.6\TwoToneTint\Assemblies\</OutputPath>
+    <HarmonyDll>$(HarmonyRoot)\1.6\Assemblies\0Harmony.dll</HarmonyDll>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
     <Reference Include="Assembly-CSharp">
       <HintPath>$(RimWorldManaged)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
@@ -27,6 +37,13 @@
       <HintPath>$(RimWorldManaged)\UnityStubs.dll</HintPath>
       <Private>false</Private>
     </Reference>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Reference Include="0Harmony">
       <HintPath>$(HarmonyDll)</HintPath>
       <Private>false</Private>

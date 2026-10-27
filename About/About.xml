@@ -18,6 +18,7 @@ Source: https://github.com/Spectrologer/Phantom-Limbs-Projectors
 
 Usage: art, writing and concept may be reused with attribution to Hauntologist, no permission needed. Code is free to use without restriction.</description>
   <supportedVersions>
+    <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
   <modDependencies>

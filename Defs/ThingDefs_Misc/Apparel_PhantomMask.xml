@@ -18,8 +18,8 @@
       <drawSize>1.14</drawSize>
     </graphicData>
     <stuffCategories>
-      <li>Metallic</li>
-      <li>Woody</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
     </stuffCategories>
     <costStuffCount>10</costStuffCount>
     <costList>
@@ -86,8 +86,8 @@
     <comps>
       <li Class="TwoToneTint.CompProperties_SecondaryStuff">
         <stuffCategories>
-          <li>Fabric</li>
-          <li>Leathery</li>
+          <li>Metallic</li>
+          <li>Woody</li>
         </stuffCategories>
         <costCount>10</costCount>
       </li>
