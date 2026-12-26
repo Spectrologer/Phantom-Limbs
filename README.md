@@ -1,7 +1,5 @@
 # Phantom Limbs
 
-Two RimWorld mods. Supports RimWorld 1.6 and 1.7.
-
 | Mod | Contents | Requires |
 | --- | --- | --- |
 | [Phantom Limbs: Projectors](https://steamcommunity.com/sharedfiles/filedetails/?id=3801721179) | Brain implant that replaces missing body parts using psyfocus. Gauntlets that create weapons. | Harmony, Royalty |
