@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>ファントムの血</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>このファントムは自らの体内を視覚化する特異な能力によって,サングオファージのアルカイトを乗っ取りました.プロジェクターの{PAWN_labelShort}は今やファントムの血を持っています.ヒスイガントレットと具現化した武器はもう機能せず,ファントムボディが形成されると,頭部に収まらない,または頭蓋内に収まらない義肢やインプラントは一切受け付けられなくなります.しかし頭部が生き残っている限り,ファントム臓器を生み出すことができます.サイキック制御とアルカイト技術の悪用という新たな組み合わせにより,超局所的な現実改変の力を得ました.サングオファージになることは決してありません.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>肉体の喪失</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort}は肉体を失いました.サイフォーカスを維持し,頭部を守ってください.さもないと死亡するかもしれません.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>ファントムボディ減衰中.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>このポーンを生かすにはサイフォーカスを管理してください.サイ再生をオフにするか,瞑想を始めてください.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>ネオ臓器生成</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>ネオ臓器を管理します.ファントムには,自らの身体の境界内にあるすべてを制御できる潜在能力があります.新しい臓器のアイデアを練ることからこの過程を始めましょう.ファントムがその形と機能を思い描く間,数時間かかります.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>臓器: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>次の除去まで{0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>すでに{0}個の臓器を保持しています.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>ファントムボディが必要です.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>育成</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>除去</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>完成まで{0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>この臓器を育成します.まずその概念について,次にその機能を支える仕組みについて,3時間の瞑想が必要です.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>すでに{0}を育成中です.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>キャンセル</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>導入済み</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>{0}を育成中: {1}.瞑想中に進行します.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>({0}を育成中)</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort}は{1}を育成しました.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>マップ上の隠れたポーンに印を付けます.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>ネオ臓器</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>サイフォーカスコスト: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>サイフォーカスが{0}必要です.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>届く範囲に電力網がありません.最も近い電力線に印を付けました.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>このマップには電力網がありません.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0}が無効化されました.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>コピーできる特性がありません.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>出血していません.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort}は今や自分を殺した者そのものです.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>サイフォーカスはすでに満タンです.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>空で,排出するニューラルヒートもありません.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>ファントムのどこにでも義肢を許可</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>オンにすると,ファントムは頭部だけでなく,あらゆる身体部位に義肢,天然の身体部位,インプラントを受け入れられます.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>シンプルモード</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>オンにすると,ファントムはネオ臓器を育成できず,ボディポップも得られません.臓器と四肢の投影,およびファントムボディは変わりません.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>バニラの臓器アイコン</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>オンにすると,ネオ臓器,その能力,臓器生成ボタンが,描き下ろしのアイコンの代わりに色付けしたバニラのアイコンを使用します.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>導入済みの臓器</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>臓器</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>空き</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>頑丈になる.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>睡眠が不要になる.安全のため定期的に入れ替える必要がある.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>過剰摂取が無効.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>あなたの行動で誰かが気を悪くすることはない.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>視覚強化,眼の保護,頭部の保護.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>老化,毒,病気が無効.一緒にいると鬱陶しい存在になる.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>食べ物がより美味しく,より満たされるようになる.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>衣服の着心地と防護性能が向上する.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>サイフォーカスを貯めて後で使う.ヒートを捨てる.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>心情が良いと全般的な能力値ボーナス.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>大きくなり,より強く殴る.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>よろめきが無効.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>非常ボタン.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>宇宙での保護.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>侮辱が無効.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>マップ上の誰の声でも聞こえる.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>電力網上で最も電力を消費している機器を無効化する.無効化した機器の消費電力に等しいニューラルヒートがかかる.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>対象のポーンから特性を1つ得る.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>酸吐き,消火泡,火吐きを1日1回使える.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>出血を止める.1日1回.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>サイフォーカスを消費して跳躍.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>自分を殺した者になる.</PLPH_Summary_Memecede>
+
+</LanguageData>

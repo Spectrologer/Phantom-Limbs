@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>너브졸트</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>가장 가까운 전력망에서 전력을 가장 많이 끌어 쓰는 장치를 무력화합니다. 그 전력 사용량만큼 신경열이 듭니다.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>에피조</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>접촉한 인물의 특성을 하나 복사합니다. 지난번에 복사한 특성을 대체합니다.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>시멘타이트</PLPH_Cementite.label>
+  <PLPH_Cementite.description>가장 심한 상처의 출혈을 멈춥니다.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>스프로잉기 도약</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>몸을 수축했다가 빠르게 늘려 먼 곳으로 도약합니다.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>도약</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>비취옥 폐</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>비취옥 폐에서 초집중을 다시 채우거나, 비어 있으면 신경열을 그곳으로 배출합니다.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>산 뱉기</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>지역에 산을 뱉습니다.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>불 뱉기</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>불타는 담즙을 일직선으로 뱉습니다.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>물 뱉기</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>지역에 방화 액체를 뱉습니다.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>몸 탈출</PLPH_PopBody.label>
+  <PLPH_PopBody.description>머리와 척수를 몸에서 발사해 20칸 이내의 원하는 거리까지 날아갑니다. 벽을 뚫고, 문을 열어젖히고, 경로에 있는 사람을 몇 명이든 무력화할 만큼 강력합니다. 거리, 장애물, 초집중 수준에 따라 뇌 손상을 입을 수 있지만, 헬멧을 쓰고 있다면 완전히 막을 수 있습니다...\n\n터무니없고 끔찍해 보일 수도 있지만, 이것은 환영에게서 남는 살덩이를 제거하는 가장 쉬운 방법이며, 환영 신체가 약속하는 정신적 자유에 비하면 아무것도 아닙니다. 언제든 제자리에서 이 능력을 사용해 뇌나 중추신경계 손상의 위험 없이 더 품위 있게 몸을 벗어버릴 수도 있습니다.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>몸 탈출</PLPH_PopBody.verbProperties.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>心靈投射</PLP_Projection.label>
+  <PLP_Projection.description>研究將身體內部可視化的方法。可在手工製作點製作心靈投射器。</PLP_Projection.description>
+  <PLP_BallisticProjection.label>彈道投射</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>一種專為投射者設計、用以顯現力量的翡翠手。可製作翡翠手甲，為投射者解鎖新能力。</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>軀體護殼</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>探索在物體及心靈能量與身體交會之處顯現力量的新方法。可製作幻影頭盔與軀體籠甲。</PLP_BodyCasings.description>
+  <PLP_Masks.label>幻影面具</PLP_Masks.label>
+  <PLP_Masks.description>一種內建鏡子的面具，讓投射者更容易專注於幻肢，降低幻肢與幻影部位的維持消耗。面具品質越好，效果越強。可製作幻影面具。據傳這種設計源自一個名為「默劇者」的古老教派。</PLP_Masks.description>
+</LanguageData>

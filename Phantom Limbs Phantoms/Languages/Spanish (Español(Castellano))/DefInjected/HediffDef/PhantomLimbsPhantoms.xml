@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Rigidline.label>Rigidline</PLPH_Rigidline.label>
+  <PLPH_Rigidline.description>Un órgano perfectamente geométrico que te hace más resistente. Este Fantasma tiene una bonificación de armadura según su nivel psíquico, incluso completamente desnudo. Con nivel psíquico uno, obtienes el equivalente a una chaqueta de cuero resistente. Con nivel 6, obtienes el equivalente a una servoarmadura catafracta.</PLPH_Rigidline.description>
+  <PLPH_Oenicle.label>Oenicle</PLPH_Oenicle.label>
+  <PLPH_Oenicle.description>Un pequeño tipo-órgano que duerme por ti. A diferencia de la descarga psíquica de un supresor de sueño, el Oenicle no penaliza la consciencia y solo requiere un 10% adicional de mantenimiento de psifoco. El mantenimiento se reduce un 1% por nivel psíquico. No dormir nunca suele afectar negativamente al estado mental de un personaje. ¿Quizá rotarlo cada semana o dos? Quién sabe qué podría pasar cuando un Fantasma o el Oenicle se rompan.</PLPH_Oenicle.description>
+  <PLPH_KidneyBean.label>Kidney Bean</PLPH_KidneyBean.label>
+  <PLPH_KidneyBean.description>Un pequeño órgano con forma de alubia para sustituir a tu viejo y patético riñón. Este Fantasma no puede sufrir lagunas por el alcohol ni sobredosis por drogas. Diviértete. Ten cuidado. Acumula mejoras.</PLPH_KidneyBean.description>
+  <PLPH_Shadelites.label>Shadelites</PLPH_Shadelites.label>
+  <PLPH_Shadelites.description>Pensar intensamente en este órgano con forma de gafas de sol, capaz de alterar la realidad, te hace más guay. Los personajes obtienen una bonificación al estado de ánimo al interactuar con este Fantasma, de 1 a 15, según el nivel psíquico, en una escala de 1 a 6. Este órgano reconceptualiza de forma automática y completa todo lo que hace el personaje, así que sus acciones nunca causarán un pensamiento negativo. Ahora es tan fácil ser guay.</PLPH_Shadelites.description>
+  <PLPH_Shabrirach.label>Shabrirach</PLPH_Shabrirach.label>
+  <PLPH_Shabrirach.description>Un órgano que parece un racimo de deliciosas uvas doradas. Este personaje tiene una bonificación a la eficacia óptica del 10% al 25% según el nivel psíquico. Además, si perdiera un ojo, pierde en su lugar una de sus uvas. De alguna forma solo tienes una uva. Esto no es una ciencia. Se restablece cada día. Los impactos en la cabeza van al torso en su lugar.</PLPH_Shabrirach.description>
+  <PLPH_Indorilite.label>Indorilite</PLPH_Indorilite.label>
+  <PLPH_Indorilite.description>Este tipo-órgano azul te hace inmune a infecciones, venenos, la edad y enfermedades, y otorga una bonificación de combate universal contra los mecanoides. Pero odia a todo el mundo. Los personajes que interactúan contigo reciben -15 al estado de ánimo, que disminuye hasta -5 según el nivel psíquico.</PLPH_Indorilite.description>
+  <PLPH_Jungushmore.label>Jungushmore</PLPH_Jungushmore.label>
+  <PLPH_Jungushmore.description>Un órgano con forma de sándwich que hace que la comida sepa mejor y alimente más. Recibe pensamientos positivos y saciedad adicional de hasta +12 según el nivel psíquico (de 1 a 6) al comer casi cualquier cosa. El canibalismo sigue causando pensamientos negativos, pero solo porque es difícil imaginarlo de esa manera. Un psicópata, un caníbal o simplemente tener cualquier ethos útil podría permitir igualmente esta bonificación.</PLPH_Jungushmore.description>
+  <PLPH_Yesterfilm.label>Yesterfilm</PLPH_Yesterfilm.label>
+  <PLPH_Yesterfilm.description>Un sustituto de tu piel que interactúa mejor con la ropa. Como ahora todo te queda perfecto, toda la ropa y la armadura protegen mejor. La ropa andrajosa no te molesta. Todo parece de calidad legendaria según tu nivel de psienlace. Naturalmente, esto hace que la armadura sea más eficaz en todos los aspectos.</PLPH_Yesterfilm.description>
+  <PLPH_JadeLung.label>Jade Lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Un órgano cómicamente grande con forma de batería que puede almacenar psifoco. Activa esta reserva para recargar tu psifoco hasta el 100%, según el nivel psíquico de 1 a 6. Se puede usar en cualquier momento, pero tienes que cargarlo con psifoco, representado por una línea verde resaltada en tu barra de mantenimiento psíquico. Como alternativa, el pulmón se puede usar vacío como disipador de calor, aliviándote hasta tu capacidad de calentamiento actual. Liberar calentamiento tiene un tiempo de recarga de 3 horas.</PLPH_JadeLung.description>
+  <PLPH_GoldHeart.label>Gold Heart</PLPH_GoldHeart.label>
+  <PLPH_GoldHeart.description>Un corazón mejor y más lujoso. Crece según tu estado de ánimo, otorgando una mayor eficacia de la parte de hasta el 150% y bonificaciones universales a las estadísticas. A diferencia de otros órganos, esta bonificación no depende de tu nivel psíquico, sino de lo equilibrado que estés, hasta un 100% de estado de ánimo.</PLPH_GoldHeart.description>
+  <PLPH_Expanden.label>Expanden</PLPH_Expanden.label>
+  <PLPH_Expanden.description>Imaginar este órgano con forma de globo te hace más grande. Este Fantasma es un 15% más grande y sus ataques cuerpo a cuerpo golpean más fuerte, pero también es un 10% más fácil de alcanzar. -1% de probabilidad de aceptar esos golpes, hasta 6 según el nivel psíquico.</PLPH_Expanden.description>
+  <PLPH_Hypestraw.label>Hypestraw</PLPH_Hypestraw.label>
+  <PLPH_Hypestraw.description>Un órgano resbaladizo con forma de pajita que aumenta la velocidad de movimiento del personaje cuando recibe daño. Este fantasma también es inmune a las ralentizaciones al desengancharse, lo que convierte incluso al peleador más mediocre en un útil controlador y flanqueador en los combates cuerpo a cuerpo caóticos.</PLPH_Hypestraw.description>
+  <PLPH_Hellcone.label>Hellcone</PLPH_Hellcone.label>
+  <PLPH_Hellcone.description>Un órgano con forma de cono que produce sustancias químicas estimulantes en momentos de estrés. Este Fantasma ahora puede caer un 20% por debajo de su mantenimiento de psifoco y seguir con vida. Y cuando se acerca a menos del 30% de ese límite, obtiene una bonificación del 10% para seguir adelante. Cuesta rechazar una segunda oportunidad, así que crees que querrás este órgano. Se renueva una vez al día.</PLPH_Hellcone.description>
+  <PLPH_Voidorb.label>Voidorb</PLPH_Voidorb.label>
+  <PLPH_Voidorb.description>Una burbuja hueca que contiene una reserva de oxígeno. Cuando el personaje queda desprotegido en el vacío del espacio, este órgano se expande alrededor de su cabeza y obtiene 2 horas de protección de emergencia. Se restablece una vez al día. Este aumento de la capacidad pulmonar también otorga una bonificación a la velocidad de movimiento, según el nivel de psifoco, y facilita moverse por el agua.</PLPH_Voidorb.description>
+  <PLPH_VoidorbBubble.label>burbuja voidorb</PLPH_VoidorbBubble.label>
+  <PLPH_VoidorbBubble.description>Protección contra el vacío de un Voidorb.</PLPH_VoidorbBubble.description>
+  <PLPH_Stoicline.label>Stoicline</PLPH_Stoicline.label>
+  <PLPH_Stoicline.description>Un órgano rígido y monolítico que te hace inmune a los insultos. Cuando te insultan, los insultos rebotan, como en la goma, y vuelven al personaje que insulta, pegándosele como si fueran de pegamento. Eso le enfada aún más. Funciona con un Orcear, pero ten cuidado: si todo el mundo en la base te odia, podrías provocar un desastre en espiral de rabietas. Además, si tienes un dormitorio, todas tus crisis mentales consisten en esconderte en tu habitación. Las dos cosas no están relacionadas.</PLPH_Stoicline.description>
+  <PLPH_Orcear.label>Orcear</PLPH_Orcear.label>
+  <PLPH_Orcear.description>Orejas con forma de engranaje que te hacen escuchar mejor. Este fantasma puede oír a todos los personajes del mapa, incluidos los no descubiertos tras los muros. Es genial para las incursiones, pero terrible para tu salud mental fuera de las actividades estrictamente marciales, porque los personajes que hablan mal de ti pueden causarte pensamientos negativos. El nivel de burbuja incluido también otorga inmunidad a las náuseas. Por suerte, se puede activar y desactivar sin tener que reconcentrarse.</PLPH_Orcear.description>
+  <PLPH_Nervejolt.label>Nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Haz algo con ese sistema nervioso que te cuelga flácido del cuello y que solo sirve para que parezcas una medusa. Este órgano con forma de enchufe te permite conectarte a un conducto eléctrico y arrasar cualquier dispositivo conectado a esa red. Siempre ataca al dispositivo más potente. Da igual si has reclamado el sistema o si sabes exactamente dónde está. Si estás lo bastante cerca de un conducto, puedes estirar esos tentáculos del sistema nervioso central y enchufarte. Solo es posible con un Cuerpo Fantasma, por el control preciso que requiere. Solo está limitado por la cantidad de calentamiento neural que puedas soportar.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>Epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Una mandíbula mucho más digna que la anterior. Usando las máquinas imaginarias de su interior, puedes consumir parte de un personaje para obtener uno de sus rasgos. Puedes obtener un rasgo nuevo una vez al día, pero sustituye al anterior. No causa pensamientos negativos en el objetivo, porque basta con comerte un poco de su pelo, o algo así. No es para tanto. Con nivel psíquico 5, obtienes dos rasgos en su lugar.</PLPH_Epijaw.description>
+  <PLPH_Llabra.label>Llabra</PLPH_Llabra.label>
+  <PLPH_Llabra.description>Un combo garganta-estómago más estilizado que te permite elaborar en casa tus propios líquidos improvisados. Te permite escupir ácido estomacal, fuego o espuma extintora, una vez cada uno al día.</PLPH_Llabra.description>
+  <PLPH_Cementite.label>Cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Un órgano espeso como la melaza que coagula la sangre. Al activarlo, purga y rezuma hemógeno-cemento en forma de pensamiento por todo el sistema vesicular. Esto detiene el sangrado de hasta 4 fuentes según el nivel psíquico, de 1 a 6. Una vez al día.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>Sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Un órgano con forma de muelle slinky tan grande como tu torso. Solo se puede usar con la elasticidad potencial de un Cuerpo Fantasma. Te permite dar grandes saltos a cambio de un coste de psifoco que se abarata según tu nivel psíquico. Otorga una bonificación fija de armadura equivalente a llevar una chaqueta antibalas. Por todas esas espirales.</PLPH_Sproingy.description>
+  <PLPH_Memecede.label>Memecede</PLPH_Memecede.label>
+  <PLPH_Memecede.description>Un órgano rojo intenso con forma de ankh donde ahora residen tus pensamientos. Si murieras, en su lugar sobrescribirías la consciencia de tu atacante. La energía para hacerlo se extrae de lo que queda de tu antiguo cuerpo de carne, destruyéndolo en el proceso. Si mueres por algo que no sea otro personaje, bueno, mala suerte, supongo. Por desgracia (¿o por suerte owo?), esto también funciona con animales.</PLPH_Memecede.description>
+  <PLPH_MemecedeHost.label>sobrescrito</PLPH_MemecedeHost.label>
+  <PLPH_MemecedeHost.description>Sobrescrito por el Memecede de un Fantasma.</PLPH_MemecedeHost.description>
+  <PLPH_Phantom.label>sangre fantasma</PLPH_Phantom.label>
+  <PLPH_Phantom.description>Este Proyector tiene sangre fantasma. Sus guanteletes de jade y sus armas manifestadas ya no funcionan y, una vez que se forme su cuerpo fantasma, ya no podrá recibir ninguna prótesis ni implante que no quepa en su cráneo; pero mientras su cabeza sobreviva, podrá crear órganos fantasma. La capacidad única de este Fantasma para visualizar su interior le ha permitido secuestrar el xenogermen de sanguífago de su cuerpo y, en su lugar, dirigir su psifoco más hacia dentro. Cortarle la cabeza convierte al fantasma en lo que es, básicamente, una medusa de sistema nervioso central.
+
+Si el psifoco cae por debajo de su mantenimiento total (30% o más), el cuerpo fantasma morirá y el Fantasma con él. Los Fantasmas reciben el doble de regeneración de psifoco al estar incapacitados o descansando.</PLPH_Phantom.description>
+  <PLPH_OrganManifestation.label>órgano fantasma</PLPH_OrganManifestation.label>
+  <PLPH_OrganManifestation.description>Un órgano proyectado por un Fantasma en lugar de uno perdido.</PLPH_OrganManifestation.description>
+  <PLPH_OrganManifestation.labelNoun>un órgano fantasma</PLPH_OrganManifestation.labelNoun>
+  <PLPH_PhantomBody.label>cuerpo fantasma</PLPH_PhantomBody.label>
+  <PLPH_PhantomBody.description>Este Fantasma se está concentrando en la idea de su cuerpo. Si pierde la concentración, morirá.</PLPH_PhantomBody.description>
+  <PLPH_PhantomBody.labelNoun>un cuerpo fantasma</PLPH_PhantomBody.labelNoun>
+  <PLPH_Manifestation.label>miembro fantasma</PLPH_Manifestation.label>
+  <PLPH_Manifestation.description>Un miembro proyectado por un Fantasma en lugar de uno perdido.</PLPH_Manifestation.description>
+  <PLPH_Manifestation.labelNoun>un miembro fantasma</PLPH_Manifestation.labelNoun>
+  <PLPH_EyeManifestation.label>ojo fantasma</PLPH_EyeManifestation.label>
+  <PLPH_EyeManifestation.description>Un ojo proyectado por un Fantasma en lugar de uno perdido.</PLPH_EyeManifestation.description>
+  <PLPH_EyeManifestation.labelNoun>un ojo fantasma</PLPH_EyeManifestation.labelNoun>
+  <PLPH_PartManifestation.label>parte fantasma</PLPH_PartManifestation.label>
+  <PLPH_PartManifestation.description>Una parte del cuerpo proyectada por un Fantasma en lugar de una perdida.</PLPH_PartManifestation.description>
+  <PLPH_PartManifestation.labelNoun>una parte fantasma</PLPH_PartManifestation.labelNoun>
+  <PLPH_FeatureManifestation.label>rasgo fantasma</PLPH_FeatureManifestation.label>
+  <PLPH_FeatureManifestation.description>Un pequeño rasgo proyectado por un Fantasma en lugar de uno perdido.</PLPH_FeatureManifestation.description>
+  <PLPH_FeatureManifestation.labelNoun>un rasgo fantasma</PLPH_FeatureManifestation.labelNoun>
+</LanguageData>

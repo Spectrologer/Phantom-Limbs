@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>psiproyección</PLP_Projection.label>
+  <PLP_Projection.description>Investiga métodos para visualizar el interior del cuerpo. Permite fabricar el psiproyector en un punto de artesanía.</PLP_Projection.description>
+  <PLP_BallisticProjection.label>proyección balística</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>Una mano de jade diseñada para que un Proyector manifieste fuerza a través de ella. Permite fabricar el guantelete de jade, lo que desbloquea nuevas habilidades para un Proyector.</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>carcasas corporales</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>Descubre nuevos métodos para manifestar fuerza allí donde los objetos y la energía psíquica se encuentran con el cuerpo. Permite fabricar el casco fantasma y la jaula corporal.</PLP_BodyCasings.description>
+  <PLP_Masks.label>máscaras fantasma</PLP_Masks.label>
+  <PLP_Masks.description>Una máscara con espejos internos que permite a un Proyector concentrarse con más facilidad en sus miembros fantasma, reduciendo el mantenimiento de miembros y partes fantasma. Mayor calidad de la máscara, mayor efecto. Permite fabricar la máscara fantasma. Se rumorea que el diseño proviene de un antiguo culto llamado los "Mimos".</PLP_Masks.description>
+</LanguageData>

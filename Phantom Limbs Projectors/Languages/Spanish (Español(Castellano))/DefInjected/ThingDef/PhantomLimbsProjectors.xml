@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>granada soma</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>cañón de mano</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Un cuenco montado sobre una garra de madera que sustituye a una mano. Rellénalo de pólvora y una bola, enciéndelo y apunta.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>bola de cañón de mano</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>Una bola de acero con su propia carga de pólvora. Munición para el cañón de mano.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>bala de cañón</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>guantelete de jade</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Una mano de jade. Se puede implantar en cualquiera, pero es inútil en cualquiera que no sea un Proyector, que puede animarla y usarla para controlar mejor la energía psíquica.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>psiproyector</PLP_Projector.label>
+  <PLP_Projector.description>Gafas de jade. Su cara interior lleva espejos y agujas que apenas trepanan el hueso. Una vez puestas, proyectan un fantasma en lugar de cualquier miembro o parte perdidos.\n\nYa no se pueden quitar. Quitarlas mata a quien las lleva.</PLP_Projector.description>
+  <PLP_BodyCage.label>jaula corporal</PLP_BodyCage.label>
+  <PLP_BodyCage.description>Placas, cables u otros materiales ensamblados en una jaula alrededor del cuerpo. Cada una es única. Permite a su portador disipar el calentamiento psíquico por todo el cuerpo y acumular más. Es difícil de poner y no ofrece tanta protección como otras armaduras de placas. Su naturaleza expuesta la hace más vulnerable a los ataques perforantes, aunque combinada con un casco psíquico esta amenaza se mitiga en parte.</PLP_BodyCage.description>
+  <PLP_Helmet.label>casco fantasma</PLP_Helmet.label>
+  <PLP_Helmet.description>Placas, cables u otros materiales ensamblados en una jaula alrededor del cráneo. Cada uno es único. Si el portador tiene un psiproyector, un golpe que caería en la cabeza o el torso puede desviarse a una extremidad; con más frecuencia cuanto mejor esté hecho.</PLP_Helmet.description>
+  <PLP_Mask.label>máscara fantasma</PLP_Mask.label>
+  <PLP_Mask.description>Una máscara rígida de metal y jade con espejos internos que estabiliza un psiproyector y reduce el mantenimiento fantasma. Mayor calidad, mayor efecto.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>ikwa psíquico</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>Ikwa manifestado. Perforante. Ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa cuando sale de la mano o cuando el portador ya no puede pagar.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>cabeza</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>martillo psíquico</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>Martillo manifestado. Contundente. Ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa cuando sale de la mano o cuando el portador ya no puede pagar.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>cabeza</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>labrys psíquica</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>Labrys manifestada. Cortante. Ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa cuando sale de la mano o cuando el portador ya no puede pagar.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>filo</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>mono-espada psíquica</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>Mono-espada manifestada. Cortante y perforante. Ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa cuando sale de la mano o cuando el portador ya no puede pagar.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>empuñadura</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>punta</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>filo</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>gran chakram</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>Chakram manifestado. Cortante. Pesado y lento. Ignora la armadura. Cada golpe cuesta un poco de psifoco. Se disipa cuando sale de la mano o cuando el portador ya no puede pagar.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>empuñadura</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>cabeza</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>pistola de dedo</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>Una pistola de dedo: un dedo apuntando a un objetivo, que dispara proyectiles de fuerza manifestada que ignoran la armadura, a la mitad del alcance de una pistola. Cada disparo cuesta psifoco, bastante calentamiento neural y una gota de sangre. Se disipa cuando su portador ya no puede pagar o cuando sale de su mano. Crece con el psienlace del portador: una pistola mediocre en el nivel 1, una ráfaga de tres disparos en el 3, los proyectiles de un rifle de carga en el 5. Hacer una pistola con los dedos resulta de lo más natural.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>mano</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>pistola de dedo (ráfaga)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>Una pistola de dedo con psienlace de nivel 3: tres proyectiles de fuerza manifestada en ráfaga, que ignoran la armadura, a la mitad del alcance de una pistola. Cada disparo cuesta psifoco, bastante calentamiento neural y una gota de sangre. Se disipa cuando su portador ya no puede pagar o cuando sale de su mano. El retroceso es imaginario, pero muy real.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>mano</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>pistola de dedo (perdigones)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>Una pistola de dedo con psienlace de nivel 3: una única descarga amplia y potente de fuerza manifestada, que ignora la armadura, solo a quemarropa. Cada disparo cuesta psifoco, bastante calentamiento neural y una gota de sangre. Se disipa cuando su portador ya no puede pagar o cuando sale de su mano. El proyector debe imitar la forma de una escopeta, así que requiere dos guanteletes para usarla.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>mano</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>pistola de dedo (cargada)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>Una pistola de dedo con psienlace de nivel 4: un único proyectil pesado de fuerza manifestada a larga distancia, que ignora la armadura, tras apuntar largo rato. Cada disparo cuesta psifoco, bastante calentamiento neural y una gota de sangre. Se disipa cuando su portador ya no puede pagar o cuando sale de su mano. El proyector debe imitar la forma de un rifle, así que requiere dos guanteletes para usarla.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>mano</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>pistola de dedo (tormenta)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>Una pistola de dedo con psienlace de nivel 5: veinte proyectiles débiles de fuerza manifestada en una única ráfaga larga, que ignoran la armadura. Cada disparo cuesta psifoco, calentamiento neural y sangre, un poco de cada. Se disipa cuando su portador ya no puede pagar o cuando sale de su mano. El proyector debe imitar la forma de una minigun, así que requiere dos guanteletes para usarla.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>mano</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>proyectil de pistola de dedo</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>proyectil de dedo cargado</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>perdigones de pistola de dedo</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>chispa de pistola de dedo</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>disparo de cañón jeno</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>disparo de cañón jeno</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>disparo de cañón jeno</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

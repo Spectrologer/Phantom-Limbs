@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef>
+    <defName>PLPH_Phantom</defName>
+    <label>phantom blood</label>
+    <description>This former Projector now has phantom blood. Their psy projector has been ejected, and external projections are no longer possible. Jade gauntlets and manifested weapons no longer function, and they can no longer receive any prosthesis or implant that does not fit into their skull once their phantom body forms. 
+    
+    However, as long as their head survives, they can create phantom organs. This Phantom's unique ability to visualize their internals allowed them to hijack the sanguophage xenogerm in their body and instead pull their psyfocus more inward. Severing the head turns the phantom into what is essentially a central nervous system jellyfish, allowing it to inhabit foreign bodies.
+
+If psyfocus drops below their total upkeep (30% or more), the phantom body will die and the Phantom with it. A Throne Phantom can't move instead. Phantoms receive double downed and resting psyfocus regen.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <abilities><li>PLPH_PopBody</li><li>PLPH_PopThrone</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.PhantomPathExtension">
+        <organParts>
+          <li>Heart</li>
+          <li>Lung</li>
+          <li>Kidney</li>
+          <li>Liver</li>
+          <li>Stomach</li>
+          <li>Spine</li>
+          <li>Ribcage</li>
+          <li>Pelvis</li>
+          <li>Sternum</li>
+        </organParts>
+        <organHediff>PLPH_OrganManifestation</organHediff>
+        <bodyHediff>PLPH_PhantomBody</bodyHediff>
+        <bodyColor>(0.59, 0.27, 0.86, 0.6)</bodyColor>
+        <bodyTexPath>Things/PLPH/PhantomBody/PhantomBody</bodyTexPath>
+        <useNoiseBody>false</useNoiseBody>
+        <artNoise>true</artNoise>
+        <artNoiseColor>(0.59, 0.27, 0.86, 1)</artNoiseColor>
+        <artOpacity>0.75</artOpacity>
+        <manifestPsyfocus>1.0</manifestPsyfocus>
+        <restingPsyfocusFactor>2.0</restingPsyfocusFactor>
+        <downedPsyfocusFactor>2.0</downedPsyfocusFactor>
+      </li>
+    </modExtensions>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.HediffCompProperties_NeoOrgans" />
+    </comps>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <descriptionHyperlinks>
+      <HediffDef>PLP_Projector</HediffDef>
+    </descriptionHyperlinks>
+  </HediffDef>
+
+</Defs>

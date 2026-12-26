@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <JobDef>
+    <defName>PLPH_DyeThrone</defName>
+    <driverClass>PhantomLimbsPhantoms.JobDriver_DyeThrone</driverClass>
+    <reportString>dyeing floating throne.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>PLPH_InhabitCorpse</defName>
+    <driverClass>PhantomLimbsPhantoms.JobDriver_InhabitCorpse</driverClass>
+    <reportString>inhabiting TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>PLPH_LeaveAnimalBody</defName>
+    <driverClass>PhantomLimbsPhantoms.JobDriver_LeaveAnimalBody</driverClass>
+    <reportString>leaving host body.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>PLPH_LoadCarrier</defName>
+    <driverClass>PhantomLimbsPhantoms.JobDriver_LoadCarrier</driverClass>
+    <reportString>loading TargetA.</reportString>
+  </JobDef>
+
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>神經電擊</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>癱瘓最近電網上耗電最多的設備。消耗與其耗電量相等的神經熱。</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>外顎</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>從觸碰的人物身上複製一項特性。會取代上次複製的特性。</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>水泥體</PLPH_Cementite.label>
+  <PLPH_Cementite.description>止住最嚴重傷口的流血。</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>彈彈簧跳躍</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>收縮身體再迅速伸展，跳到遠處。</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>跳躍</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>翡翠肺</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>用翡翠肺補充精神力；若肺已空，則將神經熱排入其中。</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>噴吐酸液</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>向一片區域噴吐酸液。</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>噴吐火焰</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>沿直線噴吐燃燒的膽汁。</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>噴吐水</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>向一片區域噴吐阻燃液體。</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>彈出軀體</PLPH_PopBody.label>
+  <PLPH_PopBody.description>將你的頭顱與脊髓從身體裡發射出去，最遠可達20格內的任意距離。力道足以擊穿牆壁、撞開門，並擊倒途中任意數量的人。視距離、障礙物與你的精神力水準，可能造成腦損傷，不過如果戴著頭盔，就可以完全避免……\n\n這也許看起來荒唐又恐怖，但這是幻影者甩掉多餘肉塊最簡單的方法，而且跟幻影軀體所許諾的心靈自由相比，這根本不算什麼。你也隨時可以選擇原地使用此能力，以更體面的方式蛻下身體，完全沒有損傷大腦或中樞神經系統的風險。</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>彈出軀體</PLPH_PopBody.verbProperties.label>
+</LanguageData>

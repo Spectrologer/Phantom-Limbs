@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>PLP_Mask</defName>
+    <label>phantom mask</label>
+    <description>A hard mask of metal and jade with internal mirrors that steadies a psy projector and lowers phantom upkeep. Better quality, greater effect.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+    </descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/PhantomMask</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(162,157,152)</colorTwo>
+      <drawSize>1.425</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>10</costStuffCount>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <MaxHitPoints>90</MaxHitPoints>
+      <Mass>0.1</Mass>
+      <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.05</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+      <li Class="PhantomLimbsProjectors.PhantomMaskExtension">
+
+        <reductionByQuality>
+          <points>
+            <li>(0, 0.15)</li>
+            <li>(1, 0.25)</li>
+            <li>(2, 0.33)</li>
+            <li>(3, 0.40)</li>
+            <li>(4, 0.47)</li>
+            <li>(5, 0.55)</li>
+            <li>(6, 0.66)</li>
+          </points>
+        </reductionByQuality>
+      </li>
+    </modExtensions>
+    <apparel>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+      <bodyPartGroups>
+        <li>Mouth</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomMask/PhantomMask</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <drawData>
+        <defaultData>
+          <layer>67</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>-3</layer>
+        </dataNorth>
+      </drawData>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PhantomMask</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <researchPrerequisite>PLP_Masks</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <displayPriority>166</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Metallic</li>
+          <li>Woody</li>
+        </stuffCategories>
+        <costCount>10</costCount>
+        <dyedPartTexPath>Things/Item/PhantomLimbs/PhantomMask_DyedPart</dyedPartTexPath>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>소마 수류탄</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>손 대포</PLP_HandCannon.label>
+  <PLP_HandCannon.description>손을 대신하는 나무 갈고리 위에 얹은 대야입니다. 화약과 탄을 채우고, 불을 붙이고, 겨누면 됩니다.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>손 대포 탄</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>자체 장약이 든 강철 탄입니다. 손 대포의 탄약입니다.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>포탄</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>비취옥 건틀릿</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>비취옥 손입니다. 누구에게나 이식할 수 있지만 투영자가 아니면 쓸모가 없습니다. 투영자는 이것을 움직여 정신 에너지를 더 잘 다루는 데 쓸 수 있습니다.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>정신 투영기</PLP_Projector.label>
+  <PLP_Projector.description>비취옥 고글입니다. 안쪽 면에는 내부 거울과 뼈를 겨우 뚫는 정도의 바늘이 박혀 있습니다. 착용하면 잃은 팔다리나 부위 대신 환영을 투영합니다.\n\n다시는 벗을 수 없습니다. 제거하면 착용자가 죽습니다.</PLP_Projector.description>
+  <PLP_BodyCage.label>신체 우리</PLP_BodyCage.label>
+  <PLP_BodyCage.description>판, 철사 등의 재료를 몸 주위에 우리처럼 조립한 것입니다. 하나하나가 모두 다릅니다. 사용자가 정신적 열을 온몸으로 분산시키고 더 많이 담을 수 있게 해 줍니다. 입기 어렵고, 다른 판금 갑옷만큼 보호력이 좋지 않습니다. 노출된 구조 때문에 찌르기 공격에 더 취약하지만, 정신 투구와 함께 착용하면 이 위협이 어느 정도 완화됩니다.</PLP_BodyCage.description>
+  <PLP_Helmet.label>환영 투구</PLP_Helmet.label>
+  <PLP_Helmet.description>판, 철사 등의 재료를 두개골 주위에 우리처럼 조립한 것입니다. 하나하나가 모두 다릅니다. 정신 투영기를 지닌 착용자라면 머리나 몸통에 맞을 타격을 팔다리로 끌어올 수 있으며, 잘 만들수록 더 자주 그렇게 됩니다.</PLP_Helmet.description>
+  <PLP_Mask.label>환영 가면</PLP_Mask.label>
+  <PLP_Mask.description>내부 거울이 달린 금속과 비취옥의 단단한 가면으로, 정신 투영기를 안정시키고 환영 유지비를 낮춥니다. 품질이 좋을수록 효과가 큽니다.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>정신 단창</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>구현된 단창입니다. 찌르기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>머리</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>정신 망치</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>구현된 망치입니다. 분쇄 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>머리</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>정신 양날도끼</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>구현된 양날도끼입니다. 베기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>칼날</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>정신 단분자검</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>구현된 단분자검입니다. 베기 및 찌르기 피해를 주며 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>손잡이</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>칼끝</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>칼날</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>대형 차크람</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>구현된 차크람입니다. 베기 피해를 줍니다. 무겁고 느립니다. 방어도를 무시합니다. 휘두를 때마다 초집중을 약간 소모합니다. 떨어뜨리거나 사용자가 비용을 감당할 수 없으면 소멸합니다.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>손잡이</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>머리</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>손가락 총</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>손가락 총: 대상에게 겨눈 손가락으로 방어도를 무시하는 구현된 힘의 탄을 권총의 절반 사거리로 쏩니다. 사격할 때마다 초집중, 상당한 신경열, 혈액 한 방울을 소모합니다. 사용자가 비용을 감당할 수 없거나 손을 떠나면 소멸합니다. 사용자의 정신력 증폭과 함께 성장하여, 1단계에서는 형편없는 권총, 3단계에서는 3점사, 5단계에서는 차지 라이플의 탄이 됩니다. 손가락 총을 만드는 건 그저 자연스럽게 느껴집니다.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>손</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>손가락 총 (점사)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>정신력 증폭 3단계의 손가락 총: 방어도를 무시하는 구현된 힘의 탄 세 발을 점사로, 권총의 절반 사거리로 쏩니다. 사격할 때마다 초집중, 상당한 신경열, 혈액 한 방울을 소모합니다. 사용자가 비용을 감당할 수 없거나 손을 떠나면 소멸합니다. 반동은 상상이지만, 아주 실감 납니다.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>손</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>손가락 총 (산탄)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>정신력 증폭 3단계의 손가락 총: 방어도를 무시하는 구현된 힘의 강력한 산탄 한 발을 근거리에서만 쏩니다. 사격할 때마다 초집중, 상당한 신경열, 혈액 한 방울을 소모합니다. 사용자가 비용을 감당할 수 없거나 손을 떠나면 소멸합니다. 투영자가 산탄총 모양을 흉내 내야 하므로 사용하려면 건틀릿이 두 개 필요합니다.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>손</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>손가락 총 (충전)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>정신력 증폭 4단계의 손가락 총: 긴 조준 후 방어도를 무시하는 구현된 힘의 강력한 탄 한 발을 장거리로 쏩니다. 사격할 때마다 초집중, 상당한 신경열, 혈액 한 방울을 소모합니다. 사용자가 비용을 감당할 수 없거나 손을 떠나면 소멸합니다. 투영자가 소총 모양을 흉내 내야 하므로 사용하려면 건틀릿이 두 개 필요합니다.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>손</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>손가락 총 (폭풍)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>정신력 증폭 5단계의 손가락 총: 방어도를 무시하는 구현된 힘의 약한 탄 20발을 한 번의 긴 연사로 쏩니다. 사격할 때마다 초집중, 신경열, 혈액을 각각 약간씩 소모합니다. 사용자가 비용을 감당할 수 없거나 손을 떠나면 소멸합니다. 투영자가 미니건 모양을 흉내 내야 하므로 사용하려면 건틀릿이 두 개 필요합니다.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>손</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>손가락 총 탄</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>충전된 손가락 탄</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>손가락 총 산탄</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>손가락 총 불꽃</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>제노 캐논 포탄</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>제노 캐논 포탄</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>제노 캐논 포탄</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

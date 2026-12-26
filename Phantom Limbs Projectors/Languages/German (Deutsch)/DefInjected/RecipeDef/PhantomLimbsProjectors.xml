@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_InstallHandCannon.label>Handkanone implantieren</PLP_InstallHandCannon.label>
+  <PLP_InstallHandCannon.description>Implantiert eine Handkanone anstelle einer Hand.</PLP_InstallHandCannon.description>
+  <PLP_InstallHandCannon.jobString>Implantiert Handkanone.</PLP_InstallHandCannon.jobString>
+  <PLP_AmputateLimb.label>Gliedmaße amputieren</PLP_AmputateLimb.label>
+  <PLP_AmputateLimb.description>Amputiert einen gesunden Arm oder ein gesundes Bein.</PLP_AmputateLimb.description>
+  <PLP_AmputateLimb.jobString>Amputiert Gliedmaße.</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>Jade-Panzerhandschuh implantieren</PLP_InstallJadeGauntlet.label>
+  <PLP_InstallJadeGauntlet.description>Implantiert einen Jade-Panzerhandschuh anstelle einer Hand. Benötigt einen Projektor. Er kann nicht operativ entfernt, aber möglicherweise auf anderem Weg zurückgewonnen werden.</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallJadeGauntlet.jobString>Implantiert Jade-Panzerhandschuh.</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.label>Psyprojektor implantieren</PLP_InstallProjector.label>
+  <PLP_InstallProjector.description>Implantiert einen Psyprojektor ins Gehirn.</PLP_InstallProjector.description>
+  <PLP_InstallProjector.jobString>Implantiert Psyprojektor.</PLP_InstallProjector.jobString>
+</LanguageData>

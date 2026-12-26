@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PLPH_PopBodyFlyer</defName>
+    <thingClass>PhantomLimbsPhantoms.PopBodyFlyer</thingClass>
+    <pawnFlyer>
+      <heightFactor>0.25</heightFactor>
+    </pawnFlyer>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.PopBodyFlyerExtension">
+        <bloodTrailChance>0.6</bloodTrailChance>
+        <hiddenAfterLandingTicks>180</hiddenAfterLandingTicks>
+        <flickerTicks>60</flickerTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

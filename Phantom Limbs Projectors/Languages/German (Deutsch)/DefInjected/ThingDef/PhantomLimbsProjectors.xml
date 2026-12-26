@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>Soma-Granate</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>Handkanone</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Ein Becken auf einer Holzklaue, die eine Hand ersetzt. Mit Pulver und einer Kugel stopfen, anzünden und zielen.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>Handkanonenkugel</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>Eine Stahlkugel mit eigener Pulverladung. Munition für die Handkanone.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>Kanonenkugel</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>Jade-Panzerhandschuh</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Eine Jadehand. Kann bei jedem implantiert werden, ist aber bei allen außer einem Projektor nutzlos; dieser kann sie beleben und damit mentale Energie besser kontrollieren.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>Psyprojektor</PLP_Projector.label>
+  <PLP_Projector.description>Eine Jadebrille. Ihre Innenseite ist mit inneren Spiegeln und Nadeln besetzt, die den Knochen gerade so durchbohren. Einmal aufgesetzt, projiziert sie ein Phantom anstelle jeder verlorenen Gliedmaße und jedes verlorenen Teils.\n\nSie kann nicht wieder abgenommen werden. Das Abnehmen tötet den Träger.</PLP_Projector.description>
+  <PLP_BodyCage.label>Körperkäfig</PLP_BodyCage.label>
+  <PLP_BodyCage.description>Platten, Drähte oder andere Materialien, die zu einem Käfig um den Körper zusammengesetzt sind. Jeder ist ein Unikat. Ermöglicht dem Träger, mentale Hitze über den ganzen Körper abzuleiten und mehr davon zu halten. Schwer anzulegen und bietet nicht so viel Schutz wie andere Plattenrüstungen. Durch seine offene Bauweise ist er anfälliger für stechende Angriffe, doch zusammen mit einem Psyhelm wird diese Gefahr etwas gemindert.</PLP_BodyCage.description>
+  <PLP_Helmet.label>Phantomhelm</PLP_Helmet.label>
+  <PLP_Helmet.description>Platten, Drähte oder andere Materialien, die zu einem Käfig um den Schädel zusammengesetzt sind. Jeder ist ein Unikat. Bei einem Träger mit Psyprojektor kann ein Treffer, der Kopf oder Torso treffen würde, stattdessen auf eine Gliedmaße gelenkt werden; je besser die Verarbeitung, desto häufiger.</PLP_Helmet.description>
+  <PLP_Mask.label>Phantommaske</PLP_Mask.label>
+  <PLP_Mask.description>Eine harte Maske aus Metall und Jade mit inneren Spiegeln, die einen Psyprojektor stabilisiert und den Phantomunterhalt senkt. Bessere Qualität, stärkere Wirkung.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>Psycho-Ikwa</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>Manifestiertes Ikwa. Stechend. Ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich auf, wenn es die Hand verlässt oder der Träger nicht mehr zahlen kann.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>Kopf</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>Psycho-Hammer</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>Manifestierter Hammer. Quetschend. Ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich auf, wenn er die Hand verlässt oder der Träger nicht mehr zahlen kann.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>Kopf</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>Psycho-Labrys</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>Manifestierte Labrys. Schneidend. Ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich auf, wenn sie die Hand verlässt oder der Träger nicht mehr zahlen kann.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>Klinge</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>Psycho-Monoschwert</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>Manifestiertes Monoschwert. Schneidend und stechend. Ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich auf, wenn es die Hand verlässt oder der Träger nicht mehr zahlen kann.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>Griff</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>Spitze</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>Klinge</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>Groß-Chakram</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>Manifestiertes Chakram. Schneidend. Schwer und langsam. Ignoriert Rüstung. Jeder Schlag kostet etwas Psyfokus. Löst sich auf, wenn es die Hand verlässt oder der Träger nicht mehr zahlen kann.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>Griff</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>Kopf</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>Fingerpistole</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>Eine Fingerpistole: ein auf ein Ziel gerichteter Finger, der rüstungsignorierende Geschosse aus manifestierter Kraft verschießt, mit halber Pistolenreichweite. Jeder Schuss kostet Psyfokus, eine Menge Neuralhitze und einen Tropfen Blut. Sie löst sich auf, wenn ihr Träger nicht mehr zahlen kann oder sie seine Hand verlässt. Sie wächst mit dem Psylink des Trägers: eine schwache Handfeuerwaffe auf Stufe 1, ein Dreierfeuerstoß auf Stufe 3, die Geschosse eines Ladungsgewehrs auf Stufe 5. Eine Fingerpistole zu formen, fühlt sich einfach natürlich an.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>Hand</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>Fingerpistole (Feuerstoß)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>Eine Fingerpistole bei Psylinkstufe 3: drei Geschosse aus manifestierter Kraft in einem Feuerstoß, rüstungsignorierend, mit halber Pistolenreichweite. Jeder Schuss kostet Psyfokus, eine Menge Neuralhitze und einen Tropfen Blut. Sie löst sich auf, wenn ihr Träger nicht mehr zahlen kann oder sie seine Hand verlässt. Der Rückstoß ist eingebildet, aber sehr real.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>Hand</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>Fingerpistole (Schrot)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>Eine Fingerpistole bei Psylinkstufe 3: eine schwere Streuladung aus manifestierter Kraft, rüstungsignorierend, nur auf kurze Distanz. Jeder Schuss kostet Psyfokus, eine Menge Neuralhitze und einen Tropfen Blut. Sie löst sich auf, wenn ihr Träger nicht mehr zahlen kann oder sie seine Hand verlässt. Der Projektor muss die Form einer Schrotflinte nachahmen, daher braucht man zwei Panzerhandschuhe.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>Hand</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>Fingerpistole (aufgeladen)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>Eine Fingerpistole bei Psylinkstufe 4: ein schweres Geschoss aus manifestierter Kraft auf große Distanz, rüstungsignorierend, nach langem Zielen. Jeder Schuss kostet Psyfokus, eine Menge Neuralhitze und einen Tropfen Blut. Sie löst sich auf, wenn ihr Träger nicht mehr zahlen kann oder sie seine Hand verlässt. Der Projektor muss die Form eines Gewehrs nachahmen, daher braucht man zwei Panzerhandschuhe.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>Hand</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>Fingerpistole (Sturm)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>Eine Fingerpistole bei Psylinkstufe 5: zwanzig schwache Geschosse aus manifestierter Kraft in einem langen Feuerstoß, rüstungsignorierend. Jeder Schuss kostet Psyfokus, Neuralhitze und Blut, von allem ein wenig. Löst sich auf, wenn ihr Träger nicht mehr zahlen kann oder sie seine Hand verlässt. Der Projektor muss die Form einer Minigun nachahmen, daher braucht man zwei Panzerhandschuhe.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>Hand</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>Fingerpistolengeschoss</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>aufgeladenes Fingergeschoss</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>Fingerpistolenschrot</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>Fingerpistolenfunke</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>Jeno-Kanonenschuss</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ScenPartDef>
+    <defName>PLPH_StartAsPhantom</defName>
+    <label>start as Phantom</label>
+    <category>Fixed</category>
+    <scenPartClass>PhantomLimbsPhantoms.ScenPart_StartAsPhantom</scenPartClass>
+    <summaryPriority>460</summaryPriority>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>PLPH_TheRaid</defName>
+    <label>the raid</label>
+    <category>Fixed</category>
+    <scenPartClass>PhantomLimbsPhantoms.ScenPart_TheRaid</scenPartClass>
+    <summaryPriority>470</summaryPriority>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>PLPH_ColdTile</defName>
+    <label>random cold tile</label>
+    <category>Fixed</category>
+    <scenPartClass>PhantomLimbsPhantoms.ScenPart_ColdTile</scenPartClass>
+    <summaryPriority>480</summaryPriority>
+  </ScenPartDef>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>PLPH_ThePhantom</defName>
+    <label>The Phantom</label>
+    <description>The ground is shaking, the walls have collapsed. The village is finally being overrun by the flesh creatures that have harassed you for so long. The situation looks grim, but you've been developing a secret weapon.</description>
+    <scenario>
+      <summary>Start as one tribal Phantom in a village under fleshbeast attack. Get rid of your weak human body and inhabit one of the beasts youve collected during your studies on phantom use.</summary>
+      <playerFaction>
+        <def>PlayerFaction</def>
+        <factionDef>PlayerTribe</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnCount>1</pawnCount>
+          <pawnChoiceCount>8</pawnChoiceCount>
+        </li>
+        <li Class="PhantomLimbsPhantoms.ScenPart_ColdTile">
+          <def>PLPH_ColdTile</def>
+          <layerDef>Surface</layerDef>
+          <maxTemperature>0</maxTemperature>
+        </li>
+        <li Class="PhantomLimbsPhantoms.ScenPart_StartAsPhantom">
+          <def>PLPH_StartAsPhantom</def>
+        </li>
+        <li Class="PhantomLimbsPhantoms.ScenPart_TheRaid">
+          <def>PLPH_TheRaid</def>
+          <layout>PLPH_RaidLayout</layout>
+          <projector>PLP_Projector</projector>
+          <psylinkLevel>1</psylinkLevel>
+          <thrumboKinds>
+            <li>Mastodon</li>
+            <li>Elephant</li>
+          </thrumboKinds>
+          <roomCorpseKinds>
+            <li>Warg</li>
+            <li>Bear_Grizzly</li>
+          </roomCorpseKinds>
+          <guestKind>Tribal_Warrior</guestKind>
+          <burrowPoints>200~300</burrowPoints>
+          <burrowEmergeDelay>3000~6000</burrowEmergeDelay>
+          <burrowSpawnDelay>300~600</burrowSpawnDelay>
+          <firstBurrowEmergeDelay>250~1000</firstBurrowEmergeDelay>
+          <beastClearRadius>10</beastClearRadius>
+          <burrowMtbDays>4</burrowMtbDays>
+          <firstBurrowDay>3</firstBurrowDay>
+          <burrowPointsFactor>0.6</burrowPointsFactor>
+          <storytellerFactors>
+            <li><storyteller>Cassandra</storyteller><factor>1</factor></li>
+            <li><storyteller>Phoebe</storyteller><factor>2</factor></li>
+            <li><storyteller>Randy</storyteller><factor>1</factor></li>
+          </storytellerFactors>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

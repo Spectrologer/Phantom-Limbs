@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef>
+    <defName>PLPH_FloatingThrone</defName>
+    <label>floating throne</label>
+    <description>A throne for a Phantom who is only a head. The Phantom's spine and CNS are tucked into a reservoir within the throne, and there is room for nerves to reach out from the reserve to manipulate objects. Thrones allow unhindered movement over terrain, faster depending on their material construction. If they're alone in a caravan, they can even cross the ocean. Be careful: if you are downed over a body of water, your Throne Phantom will sink if the throne is not made out of wood. The throne also provides a seat wherever you are. They also allow for free meditation, allowing you to effectively meditate anywhere. Hits below the head damage the throne; metal and stone thrones have more hit points. If the throne breaks, the Phantom dies. Only head apparel can be worn, and unarmed attacks are limited to the head. Can be safely removed, regaining your phantom body.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <drawerType>MapMeshOnly</drawerType>
+    <altitudeLayer>Item</altitudeLayer>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <alwaysHaulable>true</alwaysHaulable>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <pathCost>14</pathCost>
+    <techLevel>Medieval</techLevel>
+    <tradeability>All</tradeability>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/PLPH/FloatingThrone/FloatingThrone_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToMake>4000</WorkToMake>
+      <Mass>10</Mass>
+      <Flammability>1.0</Flammability>
+      <DeteriorationRate>2</DeteriorationRate>
+      <Comfort>0.75</Comfort>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>PLPH_FloatingThrones</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Fabric</li>
+          <li>Leathery</li>
+        </stuffCategories>
+        <costCount>30</costCount>
+        <label>Textile</label>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="FurnitureBase">
+    <defName>PLPH_ThronePedestal</defName>
+    <label>throne pedestal</label>
+    <description>A pedestal for use by Phantoms with a phantom body or Throne Phantoms. Phantoms can safely tuck their spine and CNS into the hollow inside while sleeping; both Throne Phantoms and regular Phantoms may use this as a bed. Throne Phantoms get a slight bonus to psyfocus recovery, and their throne is repaired.</description>
+    <thingClass>PhantomLimbsPhantoms.Building_ThronePedestal</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <canOverlapZones>false</canOverlapZones>
+    <graphicData>
+      <texPath>Things/PLPH/ThronePedestal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.6</drawSize>
+      <drawOffset>(0, 0, 0.54)</drawOffset>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>42</pathCost>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Mass>8</Mass>
+      <Flammability>1.0</Flammability>
+      <Comfort>0.75</Comfort>
+      <BedRestEffectiveness>1</BedRestEffectiveness>
+      <ImmunityGainSpeedFactor>1.07</ImmunityGainSpeedFactor>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <researchPrerequisites>
+      <li>PLPH_FloatingThrones</li>
+    </researchPrerequisites>
+    <building>
+      <paintable>true</paintable>
+      <bed_humanlike>true</bed_humanlike>
+      <bed_canBeMedical>true</bed_canBeMedical>
+      <bed_healPerDay>4</bed_healPerDay>
+      <buildingTags>
+        <li>Bed</li>
+      </buildingTags>
+    </building>
+    <comps>
+      <li Class="CompProperties_AssignableToPawn">
+        <drawAssignmentOverlay>false</drawAssignmentOverlay>
+        <compClass>CompAssignableToPawn_Bed</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.ThronePedestalExtension">
+        <headOffset>(0, 0, 1.05)</headOffset>
+        <thronedHeadOffset>(0, 0, 1.26)</thronedHeadOffset>
+        <flickerTicks>60</flickerTicks>
+        <throneRepairPerDay>0.25</throneRepairPerDay>
+        <thronePsyfocusPerDayByLevel><li>0.10</li><li>0.15</li><li>0.20</li><li>0.25</li><li>0.30</li><li>0.35</li></thronePsyfocusPerDayByLevel>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

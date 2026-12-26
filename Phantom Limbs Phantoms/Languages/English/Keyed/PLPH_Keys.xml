@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>Phantom blood</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>This Phantom's unique ability to visualize their internals allowed them to hijack the sanguophage archites. Your projector {PAWN_labelShort} now has phantom blood. Their jade gauntlets and manifested weapons no longer function, and they can no longer receive any prosthesis or implant that does not fit onto their head or into their skull once their phantom body forms, but as long as their head survives, they can create phantom organs. Their new combination of psychic control and exploitation of archite technology grants them hyper-local reality-bending power. They can never be a sanguophage.\n\nThe psy projector is forcefully ejected from your head. It is no longer relevant with the power of phantom blood.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelHellcone>Hellcone activated</PLPH_LetterLabelHellcone>
+  <PLPH_LetterHellcone>{PAWN_labelShort}'s Hellcone activated at low psyfocus: +{1} psyfocus.</PLPH_LetterHellcone>
+
+  <PLPH_LetterLabelBodyManifested>Physical body lost</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort} has lost their physical body. Make sure to maintain their psyfocus, and protect their head, or they may die.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>Phantom body fading</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>Manage your psyfocus to keep this pawn alive. Turn off psy regeneration, or begin meditating.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>Neo Organ Generation</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>Manage neo organs. The Phantom has the potential to control everything within the boundaries of their body. Begin this process by brainstorming ideas for new organs. Takes a few hours while the phantom imagines their form and function.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>Organs: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>Next removal in {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>Already holding {0} organs.</PLPH_NeoOrgans_Full>
+  <PLPH_AnimalBody_Inhabit>Inhabit corpse</PLPH_AnimalBody_Inhabit>
+  <PLPH_AnimalBody_InhabitDesc>Invade a fresh corpse. Takes 2 hours while you become comfortable inside of the host body.</PLPH_AnimalBody_InhabitDesc>
+  <PLPH_AnimalBody_Leave>Leave body</PLPH_AnimalBody_Leave>
+  <PLPH_AnimalBody_LeaveDesc>Safely leave the corpse without causing damage. Takes 1 hour.</PLPH_AnimalBody_LeaveDesc>
+  <PLPH_AnimalBody_NotAnimal>Not an animal or mechanoid.</PLPH_AnimalBody_NotAnimal>
+  <PLPH_Raid_BurrowLabel>Pit burrow</PLPH_Raid_BurrowLabel>
+  <PLPH_Raid_BurrowText>A pit burrow is opening near the village. Fleshbeasts will climb out of it.</PLPH_Raid_BurrowText>
+  <PLPH_Raid_JoinLabel>Tribals join</PLPH_Raid_JoinLabel>
+  <PLPH_Raid_JoinText>The inhabitants are inspired by your fighting. They decide to join you in retaking the village.</PLPH_Raid_JoinText>
+  <PLPH_AnimalBody_LoadCarrier>Load {0} into {1}</PLPH_AnimalBody_LoadCarrier>
+  <PLPH_AnimalBody_CarrierFull>full</PLPH_AnimalBody_CarrierFull>
+  <PLPH_AnimalBody_NotMechanitor>Only a mechanitor can inhabit a mechanoid.</PLPH_AnimalBody_NotMechanitor>
+  <PLPH_Overclock_NotInhabiting>Not inhabiting a body.</PLPH_Overclock_NotInhabiting>
+  <PLPH_AnimalBody_Blood>blood {0}</PLPH_AnimalBody_Blood>
+  <PLPH_AnimalBody_Bleeding>Bleeding: {0}/day</PLPH_AnimalBody_Bleeding>
+  <PLPH_AnimalBody_BleedOut>Bleeds out in: {0}</PLPH_AnimalBody_BleedOut>
+  <PLPH_AnimalBody_UsedUp>{0}'s host body was used up.</PLPH_AnimalBody_UsedUp>
+  <PLPH_AnimalBody_BloodNote>When blood runs out, the body is no longer usable.</PLPH_AnimalBody_BloodNote>
+  <PLPH_AnimalBody_TooSmall>Too small.</PLPH_AnimalBody_TooSmall>
+  <PLPH_AnimalBody_NotFresh>Not fresh.</PLPH_AnimalBody_NotFresh>
+  <PLPH_AnimalBody_NotIntact>Missing its head, brain or torso.</PLPH_AnimalBody_NotIntact>
+  <PLPH_AnimalBody_CantEquip>can't be used in a host body</PLPH_AnimalBody_CantEquip>
+  <PLPH_AnimalBody_TemperaturePart>Host body ({0})</PLPH_AnimalBody_TemperaturePart>
+  <PLPH_AnimalBody_SpeedPart>Host body ({0})</PLPH_AnimalBody_SpeedPart>
+
+  <PLPH_SankIntoDepths>{0} sank into the depths...</PLPH_SankIntoDepths>
+
+  <PLPH_Throne_Materials>Materials: {0}</PLPH_Throne_Materials>
+  <PLPH_Throne_HitPoints>Hit points: {0} / {1}</PLPH_Throne_HitPoints>
+  <PLPH_Throne_MoveSpeed>Move speed: {0}</PLPH_Throne_MoveSpeed>
+  <PLPH_Throne_Comfort>Comfort: {0} ({1})</PLPH_Throne_Comfort>
+  <PLPH_Throne_Insulation>Insulation: cold {0}, heat {1}</PLPH_Throne_Insulation>
+  <PLPH_Throne_HeatRecovery>Neural heat recovery: {0}</PLPH_Throne_HeatRecovery>
+  <PLPH_Throne_Floats>Floats if downed over water.</PLPH_Throne_Floats>
+  <PLPH_Throne_Sinks>Sinks if downed over water.</PLPH_Throne_Sinks>
+
+  <PLPH_ThroneHealth>Throne health</PLPH_ThroneHealth>
+  <PLPH_ThroneHealthDesc>Hits below the head damage the throne. If the throne breaks, the Phantom dies. Repairs while resting on a throne pedestal.</PLPH_ThroneHealthDesc>
+
+  <PLPH_NeoOrgans_NotOnThrone>Not usable with a floating throne.</PLPH_NeoOrgans_NotOnThrone>
+  <PLPH_NeoOrgans_NeedsBody>Requires a phantom body.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>Grow</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>Remove</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>Ready in {0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>Grow this organ. Takes three hours of meditation on the concept and then the mechanisms behind its function.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>Already growing {0}.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>Cancel</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>Installed</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>Growing {0}: {1}. Progresses while meditating.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>(growing {0})</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort} has grown a {1}.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>Mark hidden pawns on the map.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>Neo organs</PLPH_NeoOrgan_MoveSpeed>
+  <PLPH_Hellcone_Threshold>{0}: below {1}</PLPH_Hellcone_Threshold>
+  <PLPH_Hellcone_ThresholdDesc>Activates by itself once per day when psyfocus falls below {0}, giving +{1} psyfocus. Click to change the threshold.</PLPH_Hellcone_ThresholdDesc>
+
+  <PLPH_Ability_PsyfocusCost>Psyfocus cost: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>Needs {0} psyfocus.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>No power network within reach. The nearest conduit is marked.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>No power network on this map.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0} was disabled.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>No traits to copy.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>Not bleeding.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort} is now their own killer.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>Psyfocus is already full.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>Empty, and there is no neural heat to vent.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>Allow prosthetics anywhere on Phantoms</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>When on, Phantoms can receive prosthetics, natural body parts and implants on any body part, even after their phantom body forms.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>Simple mode</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>When on, Phantoms cannot grow neo organs and do not get Pop body. Organ and limb projection and the phantom body are unchanged.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>Vanilla organ icons</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_EasyMode>Easy mode</PLPH_Setting_EasyMode>
+  <PLPH_Setting_EasyModeDesc>When on, exotic traders sell phantom blood. Anyone who uses it becomes a Phantom at once; a psylink and the psy projector implant are added if they lack them.</PLPH_Setting_EasyModeDesc>
+  <PLPH_ProjectorPhantomDesc>The psy projector implant. It is a precursor to the Phantom's internal projection: phantom parts, their upkeep and regeneration.\n\nIt never comes off. In most cases, if it is ever torn loose, the Phantom dies with it.</PLPH_ProjectorPhantomDesc>
+  <PLPH_PhantomBlood_AlreadyPhantom>{PAWN_labelShort} already has phantom blood.</PLPH_PhantomBlood_AlreadyPhantom>
+  <PLPH_Setting_VanillaIconsDesc>When on, neo organs, their abilities and the organ generation button use tinted vanilla icons instead of the drawn ones.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>Installed organs</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>Organs</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>Empty</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>Makes you tougher.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>Removes sleep need. Needs to be cycled out for safety.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>Immune to overdose.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>Your actions never leave bad memories. Others get a mood buff from talking with you.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>Enhanced vision, eye protection, and head protection.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>Immune to age, poison, and most diseases. Makes you annoying to be around. Combat bonus against mechanoids.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>Makes food taste better and feel more nourishing. Can eat leather and plant matter, and graze.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>Clothes feel and protect better.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>Store psyfocus for later use. Dump heat.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>Universal stat bonuses for good moods.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>Be larger, hit harder. Knock back adjacent pawns.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>Immune to stagger. Faster while injured.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>Panic button. Requires a phantom body.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>Space protection. Faster with high psyfocus and in water. Protects from rain and fallout.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>Immune to insults. Others may be inspired by talking with you.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>Hear anyone on the map. Immune to vomiting.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>Disable the strongest power consumer on a grid. Costs neural heat based on the disabled device's power use, less at higher psy level. Requires a phantom body.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>Gain a trait from a target pawn, once per day.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>Use spit acid, firefoam, and fire, once per day.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>Stop bleeding, once per day.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>Leap for psyfocus. Flak jacket armor. Requires a phantom body.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>Become your killer.</PLPH_Summary_Memecede>
+
+  <PLPH_ThroneHeadApparelOnly>only head apparel can be worn with a floating throne</PLPH_ThroneHeadApparelOnly>
+
+</LanguageData>

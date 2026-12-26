@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>Sang fantôme</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>La capacité unique de ce Fantôme à visualiser son intérieur lui a permis de détourner les archites sanguophages. Votre Projecteur {PAWN_labelShort} a désormais du sang fantôme. Ses gantelets de jade et ses armes manifestées ne fonctionnent plus, et une fois son corps fantôme formé, il ne peut plus recevoir de prothèse ni d'implant qui ne tienne pas sur sa tête ou dans son crâne ; mais tant que sa tête survit, il peut créer des organes fantômes. Sa nouvelle combinaison de contrôle psychique et d'exploitation de la technologie archite lui confère un pouvoir hyperlocal de distorsion de la réalité. Il ne pourra jamais être un sanguophage.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>Corps physique perdu</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort} a perdu son corps physique. Veillez à maintenir sa concentration psychique et à protéger sa tête, sinon il risque de mourir.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>Le corps fantôme s'estompe.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>Gérez votre concentration psychique pour garder ce colon en vie. Désactivez la régénération psy, ou commencez à méditer.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>Génération de néo-organes</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>Gérer les néo-organes. Le Fantôme a le potentiel de contrôler tout ce qui se trouve dans les limites de son corps. Commencez ce processus en imaginant des idées de nouveaux organes. Prend quelques heures, le temps que le Fantôme imagine leur forme et leur fonction.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>Organes : {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>Prochain retrait dans {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>Possède déjà {0} organes.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>Nécessite un corps fantôme.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>Développer</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>Retirer</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>Prêt dans {0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>Développer cet organe. Nécessite trois heures de méditation sur le concept, puis sur les mécanismes de son fonctionnement.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>Développe déjà : {0}.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>Annuler</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>Installé</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>Développement de {0} : {1}. Progresse pendant la méditation.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>(en développement : {0})</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort} a développé un nouvel organe : {1}.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>Signale les personnes cachées sur la carte.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>Néo-organes</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>Coût en concentration psychique : {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>Nécessite {0} de concentration psychique.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>Aucun réseau électrique à portée. Le câble le plus proche est signalé.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>Aucun réseau électrique sur cette carte.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0} a été désactivé.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>Aucun trait à copier.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>Ne saigne pas.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort} est désormais son propre meurtrier.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>La concentration psychique est déjà au maximum.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>Vide, et il n'y a pas d'échauffement neuronal à évacuer.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>Autoriser les prothèses partout sur les Fantômes</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>Si activé, les Fantômes peuvent recevoir des prothèses, des parties du corps naturelles et des implants sur n'importe quelle partie du corps, et pas seulement dans la tête.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>Mode simple</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>Si activé, les Fantômes ne peuvent pas développer de néo-organes et n'obtiennent pas l'éjection corporelle. La projection d'organes et de membres ainsi que le corps fantôme restent inchangés.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>Icônes d'organes vanilla</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>Si activé, les néo-organes, leurs capacités et le bouton de génération d'organes utilisent des icônes vanilla teintées au lieu des icônes dessinées.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>Organes installés</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>Organes</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>Vide</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>Vous rend plus résistant.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>Supprime le besoin de sommeil. À remplacer régulièrement par sécurité.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>Immunisé contre les overdoses.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>Vos actions ne contrarient jamais personne.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>Vision améliorée, protection des yeux et protection de la tête.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>Immunisé contre l'âge, le poison et les maladies. Vous rend pénible à côtoyer.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>Rend la nourriture plus savoureuse et plus nourrissante.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>Les vêtements sont plus agréables et protègent mieux.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>Stocke de la concentration psychique pour plus tard. Évacue l'échauffement.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>Bonus de stats universels quand l'humeur est bonne.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>Soyez plus grand, frappez plus fort.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>Immunisé contre le ralentissement.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>Bouton panique.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>Protection spatiale.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>Immunisé contre les insultes.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>Entendez n'importe qui sur la carte.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>Désactive le plus gros consommateur d'électricité d'un réseau. Coûte un échauffement neuronal égal à la consommation de l'appareil désactivé.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>Obtenez un trait d'une personne ciblée.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>Crachez de l'acide, de la mousse anti-incendie et du feu, une fois par jour.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>Arrête les saignements, une fois par jour.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>Bondissez contre de la concentration psychique.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>Devenez votre meurtrier.</PLPH_Summary_Memecede>
+
+</LanguageData>

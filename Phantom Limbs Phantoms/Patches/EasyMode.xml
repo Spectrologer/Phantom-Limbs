@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Orbital_Exotic" or defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="PhantomLimbsPhantoms.StockGenerator_PhantomBlood">
+        <thingDef>PLPH_PhantomBlood</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

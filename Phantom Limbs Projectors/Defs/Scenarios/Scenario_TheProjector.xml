@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ScenPartDef>
+    <defName>PLP_CaptivityStart</defName>
+    <label>captivity start</label>
+    <category>Fixed</category>
+    <scenPartClass>PhantomLimbsProjectors.ScenPart_CaptivityStart</scenPartClass>
+    <summaryPriority>470</summaryPriority>
+  </ScenPartDef>
+
+  <PhantomLimbsProjectors.CaptivityLayoutDef>
+    <defName>PLP_CaptivityLab</defName>
+    <rows>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,WWWWWWWWWWWWWWW,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....WccccW...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....WccccW...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....WccccW...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....VccccV...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,WWWDWWW..WWDWWW,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,C....W....W...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....W....W...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....V....V...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....W....W...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....D....D...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....W....W...W,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,W....WWWWWWWWWW,,,,,,,,,,,,,,,,,,</li>
+      <li>++++++WDWW..........Dfffffffff,,,,,,,,,</li>
+      <li>,,,,,,W..W..........W,,,,fffffffff,,,,,</li>
+      <li>,,,,,,W..V..........W,,,,fffffffff,,,,,</li>
+      <li>,,,,,,WWWWWWWDWWWWWWW++++FFFFFFFFf,,,,,</li>
+      <li>,,,,,,WwwwwWssWtttttW,,,,ffffFffff,,,,,</li>
+      <li>,,,,,,WwwwwWssWtttttW,,,,ffffFffff,,,,,</li>
+      <li>,,,,,,WwwwwWssWtttttW,,,,ffffFffff,,,,,</li>
+      <li>,,,,,,WwwwwdssdtttttW,,,,ffffFffff,,,,,</li>
+      <li>,,,,,,WwwwwWssWtttttW,,,,ffffFFfff,,,,,</li>
+      <li>,,,,,,WwwwwWssWtttttW,,,,fffffffff,,,,,</li>
+      <li>,,,,,,WWWWWWWWWWWWWWW,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+      <li>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</li>
+    </rows>
+    <key>
+      <li><symbol>W</symbol><terrain>PavedTile</terrain><thing>Wall</thing><stuff>Steel</stuff><conduit>true</conduit></li>
+      <li><symbol>D</symbol><terrain>PavedTile</terrain><thing>Door</thing><stuff>Steel</stuff><conduit>true</conduit></li>
+      <li><symbol>d</symbol><terrain>PavedTile</terrain><thing>Door</thing><stuff>WoodLog</stuff><conduit>true</conduit></li>
+      <li><symbol>V</symbol><terrain>PavedTile</terrain><thing>Vent</thing></li>
+      <li><symbol>C</symbol><terrain>PavedTile</terrain><thing>Cooler</thing><rot>West</rot></li>
+      <li><symbol>.</symbol><terrain>PavedTile</terrain></li>
+      <li><symbol>c</symbol><terrain>Concrete</terrain></li>
+      <li><symbol>w</symbol><terrain>WoodPlankFloor</terrain></li>
+      <li><symbol>s</symbol><terrain>TileSlate</terrain></li>
+      <li><symbol>t</symbol><terrain>SterileTile</terrain></li>
+      <li><symbol>f</symbol><terrain>FlagstoneMarble</terrain><roofed>false</roofed></li>
+      <li><symbol>F</symbol><terrain>FlagstoneMarble</terrain><conduit>true</conduit><roofed>false</roofed></li>
+      <li><symbol>+</symbol><conduit>true</conduit><roofed>false</roofed></li>
+    </key>
+    <things>
+      <li MayRequire="Ludeon.RimWorld.Biotech"><def>ToxifierGenerator</def><cell>(6,0)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Biotech"><def>ToxifierGenerator</def><cell>(6,2)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Biotech"><def>ToxifierGenerator</def><cell>(6,4)</cell></li>
+      <li><def>Turret_MiniTurret</def><stuff>Steel</stuff><cell>(14,11)</cell></li>
+      <li><def>Shelf</def><stuff>Steel</stuff><cell>(7,17)</cell><rot>East</rot></li>
+      <li><def>MealSurvivalPack</def><cell>(7,17)</cell><count>2</count></li>
+      <li><def>Shelf</def><stuff>Steel</stuff><cell>(10,17)</cell><rot>East</rot></li>
+      <li><def>MealSurvivalPack</def><cell>(10,17)</cell><count>3</count></li>
+      <li MayRequire="Ludeon.RimWorld.Ideology"><def>LightBall</def><cell>(12,17)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Ideology"><def>Loudspeaker</def><cell>(13,17)</cell></li>
+      <li><def>TubeTelevision</def><cell>(14,17)</cell><rot>South</rot></li>
+      <li MayRequire="Ludeon.RimWorld.Ideology"><def>Loudspeaker</def><cell>(15,17)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly"><def>SleepSuppressor</def><cell>(17,17)</cell></li>
+      <li><def>MealSurvivalPack</def><cell>(7,18)</cell><count>3</count></li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey"><def>Pallet_SurvivalMeals</def><cell>(8,17)</cell></li>
+      <li><def>Leather_Chinchilla</def><cell>(10,18)</cell><count>75</count></li>
+      <li><def>Shelf</def><stuff>Steel</stuff><cell>(7,19)</cell><rot>East</rot></li>
+      <li><def>MealSurvivalPack</def><cell>(7,19)</cell><count>5</count></li>
+      <li><def>ShelfSmall</def><stuff>Steel</stuff><cell>(10,19)</cell></li>
+      <li><def>MealSurvivalPack</def><cell>(10,19)</cell><count>2</count></li>
+      <li><def>WallLamp</def><cell>(10,19)</cell><rot>East</rot></li>
+      <li><def>WallLamp</def><cell>(12,19)</cell><rot>West</rot></li>
+      <li MayRequire="Ludeon.RimWorld.Ideology"><def>Burnbong</def><cell>(12,19)</cell></li>
+      <li><def>Armchair</def><stuff>Cloth</stuff><cell>(14,19)</cell></li>
+      <li><def>WallLamp</def><cell>(15,19)</cell><rot>East</rot></li>
+      <li><def>WallLamp</def><cell>(17,19)</cell><rot>West</rot></li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly"><def>FrenzyInducer</def><cell>(17,19)</cell></li>
+      <li><def>MealSurvivalPack</def><cell>(7,20)</cell><count>6</count></li>
+      <li><def>StandingLamp</def><cell>(8,20)</cell></li>
+      <li><def>MechSerumHealer</def><cell>(10,20)</cell></li>
+      <li><def>Battery</def><cell>(19,19)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly"><def>SecurityDoor</def><cell>(13,21)</cell></li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly"><def>ProximityDetector</def><cell>(15,22)</cell></li>
+      <li><def>WallLamp</def><cell>(7,23)</cell><rot>West</rot></li>
+      <li><def>WallLamp</def><cell>(10,23)</cell><rot>East</rot></li>
+      <li><def>WallLamp</def><cell>(12,23)</cell><rot>West</rot></li>
+      <li><def>WallLamp</def><cell>(15,23)</cell><rot>East</rot></li>
+      <li><def>HospitalBed</def><stuff>Steel</stuff><cell>(18,23)</cell><rot>South</rot></li>
+      <li><def>WallLamp</def><cell>(19,23)</cell><rot>East</rot></li>
+      <li><def>CommsConsole</def><cell>(7,23)</cell><rot>East</rot></li>
+      <li><def>DiningChair</def><stuff>Steel</stuff><cell>(14,25)</cell><rot>East</rot></li>
+      <li><def>Table1x2c</def><stuff>Steel</stuff><cell>(15,24)</cell></li>
+      <li><def>StandingLamp</def><cell>(17,27)</cell></li>
+      <li><def>ToolCabinet</def><cell>(18,27)</cell><rot>South</rot></li>
+      <li><def>FloodLight</def><cell>(25,27)</cell></li>
+      <li><def>Turret_MiniTurret</def><stuff>Obsidian</stuff><cell>(0,29)</cell></li>
+      <li><def>WallLamp</def><cell>(11,29)</cell></li>
+      <li><def>TableMachining</def><cell>(15,29)</cell><rot>South</rot></li>
+      <li><def>WallLamp</def><cell>(16,29)</cell></li>
+      <li><def>Kibble</def><cell>(7,30)</cell><count>75</count></li>
+      <li><def>WallLamp</def><cell>(8,30)</cell></li>
+      <li><def>Kibble</def><cell>(8,30)</cell><count>75</count></li>
+      <li><def>DiningChair</def><stuff>Steel</stuff><cell>(16,30)</cell></li>
+      <li><def>ShipLandingBeacon</def><cell>(25,30)</cell></li>
+      <li><def>ShipLandingBeacon</def><cell>(33,30)</cell></li>
+      <li><def>Kibble</def><cell>(7,31)</cell><count>75</count></li>
+      <li><def>AnimalBed</def><stuff>Cloth</stuff><cell>(8,31)</cell></li>
+      <li><def>Dresser</def><stuff>WoodLog</stuff><cell>(7,33)</cell><rot>South</rot></li>
+      <li><def>StandingLamp</def><cell>(9,33)</cell></li>
+      <li><def>StandingLamp</def><cell>(10,33)</cell></li>
+      <li><def>StandingLamp</def><cell>(12,33)</cell></li>
+      <li><def>FlatscreenTelevision</def><cell>(16,33)</cell><rot>South</rot></li>
+      <li><def>StandingLamp</def><cell>(19,33)</cell></li>
+      <li><def>Turret_MiniTurret</def><stuff>Gold</stuff><cell>(38,33)</cell></li>
+      <li><def>EndTable</def><stuff>WoodLog</stuff><cell>(10,35)</cell></li>
+      <li><def>Armchair</def><stuff>Cloth</stuff><cell>(16,35)</cell></li>
+      <li><def>DiningChair</def><stuff>WoodLog</stuff><cell>(18,36)</cell><rot>South</rot></li>
+      <li><def>Bookcase</def><stuff>WoodLog</stuff><cell>(19,35)</cell><rot>West</rot></li>
+      <li><def>SimpleResearchBench</def><stuff>Steel</stuff><cell>(17,37)</cell><rot>South</rot></li>
+      <li><def>Stool</def><stuff>WoodLog</stuff><cell>(7,38)</cell></li>
+      <li><def>DoubleBed</def><stuff>WoodLog</stuff><cell>(8,37)</cell></li>
+      <li><def>ShipLandingBeacon</def><cell>(25,38)</cell></li>
+      <li><def>ShipLandingBeacon</def><cell>(33,38)</cell></li>
+      <li><def>Turret_MiniTurret</def><stuff>Obsidian</stuff><cell>(13,44)</cell></li>
+    </things>
+
+    <pawnCell>(15,20)</pawnCell>
+
+    <captorCell>(9,35)</captorCell>
+    <captorWanderRadius>2</captorWanderRadius>
+    <captorFactions>
+      <li>Pirate</li>
+      <li>OutlanderRough</li>
+    </captorFactions>
+    <captorApparel>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_LabCoat</li>
+    </captorApparel>
+    <captorUnarmed>true</captorUnarmed>
+    <captorWeapon>Gun_PumpShotgun</captorWeapon>
+
+    <animals>
+      <li><kind>Chinchilla</kind><cell>(7,30)</cell><brainHediffs><li>PLP_Projector</li></brainHediffs></li>
+      <li><kind>Chinchilla</kind><cell>(8,30)</cell><brainHediffs><li>PLP_Projector</li></brainHediffs></li>
+      <li><kind>Chinchilla</kind><cell>(7,31)</cell><brainHediffs><li>PLP_Projector</li></brainHediffs></li>
+      <li><kind>Chinchilla</kind><cell>(8,31)</cell><brainHediffs><li>PLP_Projector</li></brainHediffs></li>
+    </animals>
+  </PhantomLimbsProjectors.CaptivityLayoutDef>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>PLP_TheProjector</defName>
+    <label>The Projector</label>
+    <description>You've been blasted with radio waves, sounds, and images for as long as you can remember. You've only known this small room, your captor, and nothing else. One day, the TV tells you that you should "escape". You should be able to, but you'll need to get the drop on your captor and disable the security turrets safely before you can leave. Just as you think this, a knife appears in your hand. Is this a sign?\n\nYou are one tribal.</description>
+    <scenario>
+      <summary>Start with one tribal pawn with a psy projector and two jade gauntlets installed. Escape your captor and decide what to do from there.</summary>
+      <playerFaction>
+        <def>PlayerFaction</def>
+        <factionDef>PlayerTribe</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnCount>1</pawnCount>
+          <pawnChoiceCount>8</pawnChoiceCount>
+        </li>
+        <li Class="PhantomLimbsProjectors.ScenPart_CaptivityStart">
+          <def>PLP_CaptivityStart</def>
+          <layout>PLP_CaptivityLab</layout>
+          <projector>PLP_Projector</projector>
+          <gauntlet>PLP_JadeGauntlet</gauntlet>
+          <gauntletCount>2</gauntletCount>
+          <psylinkLevel>1</psylinkLevel>
+          <nameChance>0.8</nameChance>
+          <names>
+            <li>Lucy</li>
+            <li>Vector</li>
+            <li>Ermac</li>
+          </names>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

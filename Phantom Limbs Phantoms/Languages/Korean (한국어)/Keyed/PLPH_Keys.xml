@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>환영의 피</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>이 환영은 자신의 내부를 시각화하는 고유한 능력으로 생귀오파지 초월입자를 장악했습니다. 당신의 투영자 {PAWN_labelShort}에게는 이제 환영의 피가 흐릅니다. 비취옥 건틀릿과 구현된 무기는 더 이상 작동하지 않으며, 환영 신체가 형성되면 머리에 맞지 않거나 두개골 안에 들어가지 않는 보철물이나 이식물은 더 이상 받을 수 없습니다. 하지만 머리가 살아 있는 한 환영 장기를 만들어낼 수 있습니다. 정신 제어와 초월입자 기술의 악용이라는 새로운 조합으로 초국소적인 현실 왜곡 능력을 얻었습니다. 결코 생귀오파지가 될 수 없습니다.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>육체 상실</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort}(이)가 육체를 잃었습니다. 초집중을 유지하고 머리를 보호하십시오. 그렇지 않으면 사망할 수 있습니다.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>환영 신체 흐려짐.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>이 인물을 살리려면 초집중을 관리하십시오. 정신 재생을 끄거나 명상을 시작하십시오.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>네오 장기 생성</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>네오 장기를 관리합니다. 환영은 자기 몸의 경계 안에 있는 모든 것을 제어할 잠재력을 지니고 있습니다. 새 장기에 대한 아이디어를 구상하는 것으로 이 과정을 시작하십시오. 환영이 장기의 형태와 기능을 상상하는 동안 몇 시간이 걸립니다.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>장기: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>다음 제거까지 {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>이미 장기 {0}개를 지니고 있습니다.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>환영 신체가 필요합니다.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>기르기</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>제거</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>{0} 후 완성</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>이 장기를 기릅니다. 먼저 개념에 대해, 이어서 그 기능을 뒷받침하는 원리에 대해 3시간 동안 명상해야 합니다.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>이미 {0}(을)를 기르는 중입니다.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>취소</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>설치됨</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>{0} 기르는 중: {1}. 명상하는 동안 진행됩니다.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>({0} 기르는 중)</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort}(이)가 {1}(을)를 길러냈습니다.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>지도에 숨은 인물을 표시합니다.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>네오 장기</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>초집중 비용: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>초집중 {0} 필요.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>닿는 범위에 전력망이 없습니다. 가장 가까운 전선을 표시했습니다.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>이 지도에는 전력망이 없습니다.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0}(이)가 무력화되었습니다.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>복사할 특성이 없습니다.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>출혈 중이 아닙니다.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort}(은)는 이제 자신을 죽인 자가 되었습니다.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>초집중이 이미 가득 찼습니다.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>비어 있으며, 배출할 신경열도 없습니다.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>환영에게 어디든 보철물 허용</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>켜면 환영이 머리뿐 아니라 모든 신체 부위에 보철물, 자연 신체 부위, 이식물을 받을 수 있습니다.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>간단 모드</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>켜면 환영이 네오 장기를 기를 수 없고 몸 탈출 능력을 얻지 못합니다. 장기와 팔다리 투영, 환영 신체는 그대로입니다.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>바닐라 장기 아이콘</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>켜면 네오 장기, 그 능력, 장기 생성 버튼에 직접 그린 아이콘 대신 색을 입힌 바닐라 아이콘을 사용합니다.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>설치된 장기</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>장기</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>비어 있음</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>더 튼튼해집니다.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>수면 욕구가 사라집니다. 안전을 위해 주기적으로 교체해야 합니다.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>약물 과용 면역.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>당신의 행동이 누구도 언짢게 하지 않습니다.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>시력 강화, 눈 보호, 머리 보호.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>노화, 독, 질병 면역. 곁에 있으면 짜증나는 존재가 됩니다.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>음식이 더 맛있고 더 든든하게 느껴집니다.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>옷의 착용감과 보호력이 좋아집니다.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>초집중을 저장해 두었다가 나중에 사용합니다. 열을 버립니다.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>기분이 좋을 때 전반적인 능력치 보너스.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>더 커지고 더 세게 칩니다.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>비틀거림 면역.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>비상 버튼.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>우주 보호.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>모욕 면역.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>지도 위 누구의 소리든 듣습니다.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>전력망에서 가장 강한 전력 소비 장치를 무력화합니다. 무력화한 장치의 전력 사용량만큼 신경열이 듭니다.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>대상 인물에게서 특성을 하나 얻습니다.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>산 뱉기, 소화 거품, 불 뱉기를 하루에 한 번씩 사용합니다.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>출혈을 멈춥니다. 하루에 한 번.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>초집중을 소모해 도약합니다.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>자신을 죽인 자가 됩니다.</PLPH_Summary_Memecede>
+
+</LanguageData>

@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef Name="PLPH_NeoOrganBase" Abstract="True">
+    <hediffClass>PhantomLimbsPhantoms.Hediff_NeoOrgan</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1</initialSeverity>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>6</maxSeverity>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Rigidline</defName>
+    <label>Rigidline</label>
+    <description>A perfectly geometrical organ that makes you tougher. This Phantom has an armor bonus depending on psy level, even when completely naked. At psy level one, you get the equivalent of a durable leather jacket. At level 6, you get the equivalent of cataphract armor.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Rigidline</iconPath>
+        <iconColor>(0.62, 0.62, 0.62)</iconColor>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <minSeverity>0</minSeverity>
+        <statOffsets><ArmorRating_Sharp>0.24</ArmorRating_Sharp><ArmorRating_Blunt>0.07</ArmorRating_Blunt><ArmorRating_Heat>0.45</ArmorRating_Heat></statOffsets>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <statOffsets><ArmorRating_Sharp>0.43</ArmorRating_Sharp><ArmorRating_Blunt>0.16</ArmorRating_Blunt><ArmorRating_Heat>0.48</ArmorRating_Heat></statOffsets>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <statOffsets><ArmorRating_Sharp>0.62</ArmorRating_Sharp><ArmorRating_Blunt>0.24</ArmorRating_Blunt><ArmorRating_Heat>0.51</ArmorRating_Heat></statOffsets>
+      </li>
+      <li> 
+        <minSeverity>4</minSeverity>
+        <statOffsets><ArmorRating_Sharp>0.82</ArmorRating_Sharp><ArmorRating_Blunt>0.33</ArmorRating_Blunt><ArmorRating_Heat>0.54</ArmorRating_Heat></statOffsets>
+      </li>
+      <li>
+        <minSeverity>5</minSeverity>
+        <statOffsets><ArmorRating_Sharp>1.01</ArmorRating_Sharp><ArmorRating_Blunt>0.41</ArmorRating_Blunt><ArmorRating_Heat>0.57</ArmorRating_Heat></statOffsets>
+      </li>
+      <li>
+        <minSeverity>6</minSeverity>
+        <statOffsets><ArmorRating_Sharp>1.20</ArmorRating_Sharp><ArmorRating_Blunt>0.50</ArmorRating_Blunt><ArmorRating_Heat>0.60</ArmorRating_Heat></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Oenicle</defName>
+    <label>Oenicle</label>
+    <description>A tiny organ guy that sleeps for you. Differing from the psychic offload of a half-cycler, the Oenicle doesn't cause a penalty to consciousness, only requiring an additional 10% psyfocus upkeep, which only matters with a phantom body or throne. Upkeep is reduced by 1% per psy level. Never sleeping tends to have a negative effect on a pawn's mental state. Maybe cycle this one out every week or two? Who knows what could happen when a Phantom or the Oenicle cracks.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Oenicle</iconPath>
+        <iconColor>(0.62, 0.36, 0.86)</iconColor>
+        <upkeepPerLevel><li>0.09</li><li>0.08</li><li>0.07</li><li>0.06</li><li>0.05</li><li>0.04</li></upkeepPerLevel>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <disablesNeeds><li>Rest</li></disablesNeeds>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_KidneyBean</defName>
+    <label>Kidney Bean</label>
+    <description>A small kidney-bean-shaped organ to replace your old, lame kidney. This Phantom can't get booze-induced blackouts or drug-induced overdoses. While it doesn't make you immune to addiction, it does allow you to consume mountains of drugs for their benefits. Have fun. Be safe.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/KidneyBean</iconPath>
+        <iconColor>(0.55, 0.34, 0.20)</iconColor>
+        <blockedHediffs><li>DrugOverdose</li></blockedHediffs>
+        <severityCaps>
+          <li><hediff>AlcoholHigh</hediff><max>0.89</max></li>
+        </severityCaps>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Shadelites</defName>
+    <label>Shadelites</label>
+    <description>Thinking hard about this sunglass-shaped, reality-altering organ makes you cooler. Pawns get a mood buff when interacting with this Phantom, from 1 to 15, depending on psy level, on a scale from 1 to 6. This organ automatically and completely reconceptualizes anything the pawn does, so their actions will never leave a negative memory of them. It's so easy to just be cool now.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Shadelites</iconPath>
+        <iconColor>(1.00, 0.56, 0.76)</iconColor>
+        <interactionThought>PLPH_ShadelitesThought</interactionThought>
+        <preventsNegativeThoughts>true</preventsNegativeThoughts>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Shabrirach</defName>
+    <label>Shabrirach</label>
+    <description>An organ resembling a cluster of delicious golden grapes. This pawn has a bonus to optic efficiency from 10% to 25% depending on psy level. Hits that would land on your head land on your torso instead. Additionally, if they were to lose an eye, they lose one of their grapes. You somehow only get one grape. This isn't a science. Resets every day.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Shabrirach</iconPath>
+        <iconColor>(1.00, 0.86, 0.26)</iconColor>
+        <savesEye>true</savesEye>
+        <headHitsToTorso>true</headHitsToTorso>      </li>
+    </modExtensions>
+    <stages>
+      <li><minSeverity>0</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.10</offset></li></capMods></li>
+      <li><minSeverity>2</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.13</offset></li></capMods></li>
+      <li><minSeverity>3</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.16</offset></li></capMods></li>
+      <li><minSeverity>4</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.19</offset></li></capMods></li>
+      <li><minSeverity>5</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.22</offset></li></capMods></li>
+      <li><minSeverity>6</minSeverity><capMods><li><capacity>Sight</capacity><offset>0.25</offset></li></capMods></li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Indorilite</defName>
+    <label>Indorilite</label>
+    <description>This blue organ guy makes you immune to infection, poison, age, most diseases, and grants a universal combat bonus against mechanoids. But it hates everyone. Pawns that interact with you get a -15 to their mood, diminishing to -5 depending on psy level.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Indorilite</iconPath>
+        <iconColor>(0.30, 0.50, 1.00)</iconColor>
+        <iconColorB>(1.00, 0.86, 0.26)</iconColorB>
+        <blocksDiseases>true</blocksDiseases>
+        <blockedHediffs>
+          <li>FoodPoisoning</li>
+          <li>ToxicBuildup</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">ToxGasExposure</li>
+        </blockedHediffs>
+        <interactionThought>PLPH_IndoriliteThought</interactionThought>
+        <stopsAging>true</stopsAging>
+        <mechCombatPerLevel><li>0.025</li><li>0.05</li><li>0.075</li><li>0.1</li><li>0.125</li><li>0.15</li></mechCombatPerLevel>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Jungushmore</defName>
+    <label>Jungushmore</label>
+    <description>A sandwich-shaped organ that makes food taste better, and feel more nourishing. Receive positive thoughts and additional fullness up to +12 depending on psy level (from 1-6) when eating nearly anything. You can even eat leather and any plant matter, embracing your inner goat. Cannibalism still causes negative thoughts, but just because it's hard to imagine that kind of thing away. A psychopath, cannibal, or just having any useful ethos could still allow this bonus.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Jungushmore</iconPath>
+        <iconColor>(1.00, 0.60, 0.20)</iconColor>
+        <ingestThought>PLPH_JungushmoreThought</ingestThought>
+        <eatsRoughFood>true</eatsRoughFood>
+        <ingestFullnessPerLevel><li>0.02</li><li>0.04</li><li>0.06</li><li>0.08</li><li>0.10</li><li>0.12</li></ingestFullnessPerLevel>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Yesterfilm</defName>
+    <label>Yesterfilm</label>
+    <description>A replacement for your skin that interacts better with clothing. Since everything fits just right now, all clothing and armor with a quality protect better. Tattered clothing doesn't bother you. Everything feels Legendary in quality depending on your psylink level. Naturally, this makes armor more effective across the board.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Yesterfilm</iconPath>
+        <iconColor>(0.90, 0.83, 0.68)</iconColor>
+        <apparelQualityPerLevel><li>Poor</li><li>Normal</li><li>Good</li><li>Excellent</li><li>Masterwork</li><li>Legendary</li></apparelQualityPerLevel>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_JadeLung</defName>
+    <label>Jade Lung</label>
+    <description>A comically large battery-shaped organ that can store psyfocus. Activate this reserve to refill your psyfocus up to 100%, depending on psy level from 1-6. Usable whenever, but you need to charge it up with psyfocus, represented by a highlighted green line on your psychic upkeep bar. Alternatively, the lung can be used empty as a heat sink, relieving all of your current neural heat. Venting has a 3 hour cooldown.</description>
+    <abilities><li>PLPH_JadeLung</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/JadeLung</iconPath>
+        <iconColor>(0.00, 0.66, 0.42)</iconColor>
+        <psyfocusStoragePerLevel><li>0.5</li><li>0.6</li><li>0.7</li><li>0.8</li><li>0.9</li><li>1.0</li></psyfocusStoragePerLevel>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_GoldHeart</defName>
+    <label>Gold Heart</label>
+    <description>A better, more luxurious heart. Gets larger depending on your mood, granting greater part efficiency up to 150%, and universal stat bonuses. Unlike other organs, this bonus does not depend on your psy level, but how well adjusted you are, up to 100% mood.</description>
+    <initialSeverity>0.5</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/GoldHeart</iconPath>
+        <iconColor>(0.85, 0.65, 0.13)</iconColor>
+        <severityFromMood>true</severityFromMood>
+      </li>
+    </modExtensions>
+    <stages>
+      <li><minSeverity>0</minSeverity></li>
+      <li><minSeverity>0.2</minSeverity><capMods><li><capacity>BloodPumping</capacity><offset>0.10</offset></li><li><capacity>Consciousness</capacity><offset>0.02</offset></li></capMods><statOffsets><WorkSpeedGlobal>0.02</WorkSpeedGlobal></statOffsets><statFactors><MoveSpeed>1.02</MoveSpeed></statFactors></li>
+      <li><minSeverity>0.4</minSeverity><capMods><li><capacity>BloodPumping</capacity><offset>0.20</offset></li><li><capacity>Consciousness</capacity><offset>0.04</offset></li></capMods><statOffsets><WorkSpeedGlobal>0.04</WorkSpeedGlobal></statOffsets><statFactors><MoveSpeed>1.04</MoveSpeed></statFactors></li>
+      <li><minSeverity>0.6</minSeverity><capMods><li><capacity>BloodPumping</capacity><offset>0.30</offset></li><li><capacity>Consciousness</capacity><offset>0.06</offset></li></capMods><statOffsets><WorkSpeedGlobal>0.06</WorkSpeedGlobal></statOffsets><statFactors><MoveSpeed>1.06</MoveSpeed></statFactors></li>
+      <li><minSeverity>0.8</minSeverity><capMods><li><capacity>BloodPumping</capacity><offset>0.40</offset></li><li><capacity>Consciousness</capacity><offset>0.08</offset></li></capMods><statOffsets><WorkSpeedGlobal>0.08</WorkSpeedGlobal></statOffsets><statFactors><MoveSpeed>1.08</MoveSpeed></statFactors></li>
+      <li><minSeverity>0.98</minSeverity><capMods><li><capacity>BloodPumping</capacity><offset>0.50</offset></li><li><capacity>Consciousness</capacity><offset>0.10</offset></li></capMods><statOffsets><WorkSpeedGlobal>0.10</WorkSpeedGlobal></statOffsets><statFactors><MoveSpeed>1.10</MoveSpeed></statFactors></li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Expanden</defName>
+    <label>Expanden</label>
+    <description>Imagining this balloon-shaped organ makes you bigger. This Phantom is 15% larger, their melee attacks hit harder, but they're also 10% easier to hit. -1% likelihood of accepting those hits, up to 6 depending on psy level. Can knock adjacent pawns 1 to 6 tiles away, depending on psy level.</description>
+    <abilities><li>PLPH_Expanden</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Expanden</iconPath>
+        <iconColor>(0.33, 0.36, 0.40)</iconColor>
+        <drawScale>1.15</drawScale>
+        <hitChanceBonusPerLevel><li>0.09</li><li>0.08</li><li>0.07</li><li>0.06</li><li>0.05</li><li>0.04</li></hitChanceBonusPerLevel>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets><MeleeDamageFactor>0.15</MeleeDamageFactor></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Hypestraw</defName>
+    <label>Hypestraw</label>
+    <description>A slippery straw-shaped organ that increases the pawn's movement speed when they are injured, scars included. This Phantom is also immune to disengagement slowdowns, making even the most mediocre brawler a useful controller and flanker in mixed melees.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Hypestraw</iconPath>
+        <iconColor>(0.10, 0.60, 0.60)</iconColor>
+        <moveSpeedWhenInjuredPerLevel><li>0.10</li><li>0.13</li><li>0.16</li><li>0.19</li><li>0.22</li><li>0.25</li></moveSpeedWhenInjuredPerLevel>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statFactors><StaggerDurationFactor>0</StaggerDurationFactor></statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Hellcone</defName>
+    <label>Hellcone</label>
+    <description>A cone-shaped organ that produces stimulating chemicals in times of stress. This Phantom can now fall 20% below their psyfocus upkeep and still live. And when their psyfocus falls below a set threshold (15%, 25%, 35% or 45%), they gain a 10-25% bonus, depending on psy level, to keep them going. A 2nd chance is hard to pass up, so you think you'll want this organ. Refreshes once per day. Requires a phantom body.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Hellcone</iconPath>
+        <iconColor>(0.85, 0.15, 0.15)</iconColor>
+        <deathLineDrop>0.2</deathLineDrop>
+        <stressBoostPerLevel><li>0.10</li><li>0.13</li><li>0.16</li><li>0.19</li><li>0.22</li><li>0.25</li></stressBoostPerLevel>
+        <requiresPhantomBody>true</requiresPhantomBody>
+        <triggerThresholds><li>0.15</li><li>0.25</li><li>0.35</li><li>0.45</li></triggerThresholds>
+        <triggerColors><li>(0.90, 0.20, 0.20)</li><li>(1.00, 0.55, 0.10)</li><li>(1.00, 0.90, 0.20)</li><li>(0.30, 0.85, 0.30)</li></triggerColors>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Voidorb</defName>
+    <label>Voidorb</label>
+    <description>A hollow bubble containing a reserve of oxygen. When caught out in the void of space unprotected, this organ expands around their head, and the pawn gets 2 hours of emergency protection. Resets once per day. This boost to lung capacity also grants a bonus to movement speed, based on psyfocus level, and makes it easier to move in the water. Passively protects from rain and all fallout: no soaking wet or tox water thoughts, no toxic buildup from toxic fallout or tox rain, no noxious haze exposure, volcanic ash or blood rain rage.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Voidorb</iconPath>
+        <iconColor>(0.30, 0.30, 0.30)</iconColor>
+        <moveSpeedPerPsyfocus>0.2</moveSpeedPerPsyfocus>
+        <waterPathCostFactor>0.5</waterPathCostFactor>
+        <vacuumBubble>PLPH_VoidorbBubble</vacuumBubble>
+        <weatherproof>true</weatherproof>
+        <blockedHediffs>
+          <li MayRequire="Ludeon.RimWorld.Odyssey">VolcanicAsh</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">BloodRage</li>
+        </blockedHediffs>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>PLPH_VoidorbBubble</defName>
+    <label>voidorb bubble</label>
+    <description>Vacuum protection from a Voidorb.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>5000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <preventVacuumBurns>true</preventVacuumBurns>
+        <statOffsets><VacuumResistance>1</VacuumResistance></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Stoicline</defName>
+    <label>Stoicline</label>
+    <description>A rigid, monolithic organ that makes you immune to insults. When insulted, the insults bounce off, like rubber, and back onto the insulting pawn, sticking to them as if they were made of glue. This makes them angrier. Works with an Orcear, but be careful, because if everyone at the base hates you, you could cause a tantrum spiraling disaster. Additionally, if you have a bedroom, all mental breaks involve you hiding in that room. The two things aren't related. Pawns who talk with this Phantom have a small chance of becoming inspired, higher with psy level.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Stoicline</iconPath>
+        <iconColor>(1.00, 1.00, 1.00)</iconColor>
+        <reflectedInteractions>
+          <li>Insult</li>
+          <li>Slight</li>
+        </reflectedInteractions>
+        <forcedMentalBreak>Wander_OwnRoom</forcedMentalBreak>
+        <inspirationChancePerLevel><li>0.005</li><li>0.01</li><li>0.015</li><li>0.02</li><li>0.025</li><li>0.03</li></inspirationChancePerLevel>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Orcear</defName>
+    <label>Orcear</label>
+    <description>Cog-shaped ears that make you better at listening. This Phantom can hear every pawn on the map, including undiscovered pawns behind walls. This is great for operations, but terrible for your mental health outside of strictly martial activities, because pawns who dislike you can cause negative thoughts whenever they talk. The included equilibrium device also grants immunity to vomiting. Can be toggled on and off without refocusing, thankfully.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Orcear</iconPath>
+        <iconColor>(0.40, 0.75, 1.00)</iconColor>
+        <hearsPawns>true</hearsPawns>
+        <blocksVomiting>true</blocksVomiting>
+        <overheardThought>PLPH_OrcearOverheard</overheardThought>
+        <overheardChance>0.2</overheardChance>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Nervejolt</defName>
+    <label>Nervejolt</label>
+    <description>Do something with that nervous system limply hanging from your neck, which serves only to make you look like a jellyfish. This outlet-shaped organ allows you to connect to a power conduit and ravage any device attached to that network. Always targets the most powerful device. It doesn't matter if you've claimed the system, or know exactly where it is. If you're close enough to a conduit, you can stretch out those central nervous system tendrils and plug in. Only possible with a phantom body due to the precise control needed. Not limited by the neural heat you can take on, so it can push you into overload. Higher psy levels take on less of it. Devices that can't break down are switched off instead.</description>
+    <abilities><li>PLPH_Nervejolt</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Nervejolt</iconPath>
+        <iconColor>(1.00, 0.92, 0.30)</iconColor>
+        <requiresPhantomBody>true</requiresPhantomBody>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Epijaw</defName>
+    <label>Epijaw</label>
+    <description>A much more dignified jaw than your old one. Using the imaginary machines inside, you can consume part of a pawn to gain one of their traits. You can get a new trait once per day, but it replaces the old one. Does not cause negative thoughts in the target, because, you can just eat some of their hair, or something. It's not a big deal. On psy level 5, gain two traits instead.</description>
+    <abilities><li>PLPH_Epijaw</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Epijaw</iconPath>
+        <iconColor>(0.90, 0.89, 0.87)</iconColor>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>PLPH_Llabra</defName>
+    <label>Llabra</label>
+    <description>A more streamlined throat-stomach combo that allows you to brew your own in-house, jury-rigged liquids. Lets you spit stomach acid, fire, or extinguishing foam once each per day.</description>
+    <abilities>
+      <li>PLPH_LlabraAcid</li>
+      <li>PLPH_LlabraFire</li>
+      <li>PLPH_LlabraWater</li>
+    </abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Llabra</iconPath>
+        <iconColor>(0.93, 0.72, 0.60)</iconColor>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Cementite</defName>
+    <label>Cementite</label>
+    <description>A thick-as-molasses organ that clots blood. When activated, it will purge and ooze cement thoughtform hemogen throughout the vascular system. This stops bleeding from up to 4 sources depending on psy level, from 1-6. Usable even while downed or unconscious. Once per day.</description>
+    <abilities><li>PLPH_Cementite</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Cementite</iconPath>
+        <iconColor>(0.80, 0.80, 0.80)</iconColor>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Sproingy</defName>
+    <label>Sproingy</label>
+    <description>A slinky-shaped organ as large as your torso. Only usable with the potential elasticity of a phantom body. Allows you to perform great leaps for a psyfocus cost which is cheaper depending on your psy level. Grants a flat bonus to armor equivalent to wearing a flak jacket. Due to all of the coils.</description>
+    <abilities><li>PLPH_Sproingy</li></abilities>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Sproingy</iconPath>
+        <iconColor>(0.60, 0.85, 1.00)</iconColor>
+        <requiresPhantomBody>true</requiresPhantomBody>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets><ArmorRating_Sharp>0.55</ArmorRating_Sharp><ArmorRating_Blunt>0.08</ArmorRating_Blunt><ArmorRating_Heat>0.10</ArmorRating_Heat></statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_Memecede</defName>
+    <label>Memecede</label>
+    <description>An ankh-shaped organ where your thoughts now reside. If you were to die, you instead overwrite the consciousness of your attacker. The energy to do so is exploited from the remainder of your former flesh body, destroying it in the process. If you die from something that wasn't another pawn, the last pawn to hurt you is overwritten, if they're still on the map. If not, well, too bad I guess. Doesn't work on mechanoids or entities. Unfortunately, this also works on animals. Sorry, you're a hamster now.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Memecede</iconPath>
+        <iconColor>(1.00, 0.75, 0.00)</iconColor>
+        <overwritesKiller>true</overwritesKiller>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PLPH_NeoOrganBase">
+    <defName>PLPH_MemecedeLocked</defName>
+    <label>Memecede (imprinted)</label>
+    <description>A consciousness imprinted by Memecede. If this pawn is killed by another pawn, it overwrites that pawn too.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.NeoOrganExtension">
+        <iconPath>UI/PLPH/NeoOrgans/Memecede</iconPath>
+        <iconColor>(1.00, 0.75, 0.00)</iconColor>
+        <overwritesKiller>true</overwritesKiller>
+        <locked>true</locked>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_MemecedeHost</defName>
+    <label>overwritten</label>
+    <description>Overwritten by a Phantom's Memecede.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+
+</Defs>

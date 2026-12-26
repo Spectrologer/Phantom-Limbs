@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Désactive l'appareil qui consomme le plus d'électricité sur le réseau électrique le plus proche. Coûte un échauffement neuronal égal à sa consommation.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Copie un trait de la personne touchée. Remplace le trait copié la fois précédente.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Arrête le saignement des pires blessures.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>bond sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Contractez puis dilatez brusquement votre corps pour bondir vers un endroit éloigné.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>sauter</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>jade lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Remplit votre concentration psychique depuis votre Jade Lung, ou y évacue de l'échauffement neuronal s'il est vide.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>cracher de l'acide</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>Crache de l'acide sur une zone.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>cracher du feu</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>Crache de la bile enflammée en ligne droite.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>cracher de l'eau</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>Crache un liquide ignifuge sur une zone.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>éjection corporelle</PLPH_PopBody.label>
+  <PLPH_PopBody.description>Propulsez votre tête et votre moelle épinière hors de votre corps, à n'importe quelle distance dans un rayon de 20 cases. Assez puissant pour traverser les murs, ouvrir les portes et neutraliser n'importe quel nombre de personnes sur le trajet. Peut causer des lésions cérébrales selon la distance, les obstacles et votre niveau de concentration psychique ; toutefois, cela peut être entièrement évité en portant un casque...\n\nAussi absurde et horrible que cela puisse paraître, c'est le moyen le plus simple de débarrasser un Fantôme de sa viande en trop, et ce n'est rien comparé à la promesse de liberté psychique d'un corps fantôme. Vous pouvez toujours choisir d'utiliser la capacité sur place pour quitter votre corps de manière plus digne, sans aucun risque de lésion du cerveau ou du système nerveux central.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>éjection corporelle</PLPH_PopBody.verbProperties.label>
+</LanguageData>

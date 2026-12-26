@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>manifesta arma da mischia</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>Proietta un'arma psichica dal tuo guanto. Costa mantenimento psichico, oltre a concentrazione, calore e sangue per colpire. Sblocca nuove armi con la ricerca a livelli e i livelli di psylink.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>manifesta arma a distanza</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>Proietta con forza psichica minuscoli sassolini di giada dall'indice del tuo guanto. Fare la pistola con le dita viene del tutto naturale. Costa mantenimento psichico, oltre a concentrazione, calore e sangue per sparare. Sblocca nuovi stili di tiro con la ricerca a livelli e i livelli di psylink.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>cannone jeno</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>Concentra il potere psichico nel tuo guanto e sparalo contro un bersaglio. Costa molta concentrazione, calore e sangue. La potenza varia in base al livello di psylink, fino al massimo al livello 5. Il guanto esplode all'impatto. La maggior parte delle persone lo fa per sbaglio la prima volta.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>granata soma</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>Brucia cibo, concentrazione e sangue per sparare una massa di liquido condensato contro un bersaglio. Forte più o meno quanto una granata a frammentazione, ma infligge solo danni contundenti o da schiacciamento. L'area resta bagnata. Richiede due guanti animati e un Proiettore ben nutrito. È un sacco di liquido.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>spara cannone a mano</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>Accendi il bacile e spara una palla contro un bersaglio. Usa polvere e una palla dall'inventario. Il rinculo spinge indietro chi spara. Un'abilità di tiro bassa significa più cilecche, bruciature e ritorni di fiamma.</PLP_FireHandCannon.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>정신 투영</PLP_Projection.label>
+  <PLP_Projection.description>신체 내부를 시각화하는 방법을 연구합니다. 간이 제작 장소에서 정신 투영기를 제작할 수 있게 됩니다.</PLP_Projection.description>
+  <PLP_BallisticProjection.label>탄도 투영</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>투영자가 힘을 구현하도록 설계된 비취옥 손입니다. 비취옥 건틀릿을 제작할 수 있게 되며, 투영자의 새로운 능력이 해금됩니다.</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>신체 외장</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>물체와 정신 에너지가 신체와 만나는 곳에서 힘을 구현하는 새로운 방법을 발견합니다. 환영 투구와 신체 우리를 제작할 수 있게 됩니다.</PLP_BodyCasings.description>
+  <PLP_Masks.label>환영 가면</PLP_Masks.label>
+  <PLP_Masks.description>내부 거울이 달린 가면으로, 투영자가 환영 팔다리에 더 쉽게 집중하게 해 환영 팔다리와 부위의 유지비를 낮춥니다. 가면의 품질이 좋을수록 효과가 큽니다. 환영 가면을 제작할 수 있게 됩니다. 이 설계는 "마임"이라는 고대 컬트에서 비롯되었다는 소문이 있습니다.</PLP_Masks.description>
+</LanguageData>

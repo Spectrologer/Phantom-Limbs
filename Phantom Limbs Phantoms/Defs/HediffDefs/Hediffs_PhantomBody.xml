@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_OrganManifestation</defName>
+    <label>phantom organ</label>
+    <labelNoun>a phantom organ</labelNoun>
+    <description>An organ projected by a Phantom in place of a lost one.</description>
+    <addedPartProps>
+      <partEfficiency>0.8</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.04</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_PhantomBody</defName>
+    <label>phantom body</label>
+    <labelNoun>a phantom body</labelNoun>
+    <description>This Phantom is concentrating on the idea of their body. If they lose concentration, and no longer believe their phantoms are real, they will die.</description>
+    <hediffClass>HediffWithComps</hediffClass>   
+    <descriptionHyperlinks>
+      <HediffDef>PLPH_Phantom</HediffDef>
+    </descriptionHyperlinks>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+    <forceRenderTreeRecache>true</forceRenderTreeRecache>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.30</psyfocusCost>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.HediffCompProperties_PhantomBody">
+        <fadeWarningMargin>0.1</fadeWarningMargin>
+        <fadeWarningRearm>0.05</fadeWarningRearm>
+        <lethalMarkColor>(0.9, 0.15, 0.15)</lethalMarkColor>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <partIgnoreMissingHP>true</partIgnoreMissingHP>
+      </li>
+    </stages>
+    <renderNodeProperties>
+      <li>
+        <nodeClass>PhantomLimbsPhantoms.PawnRenderNode_PhantomBodyNoise</nodeClass>
+        <workerClass>PhantomLimbsPhantoms.PawnRenderNodeWorker_PhantomBodyNoise</workerClass>
+        <parentTagDef>Body</parentTagDef>
+        <baseLayer>-1</baseLayer>
+      </li>
+    </renderNodeProperties>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_PopBodyLanding</defName>
+    <label>reforming</label>
+    <description>Downed while the body reforms after a recent ejection.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>240</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <setMax>0</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

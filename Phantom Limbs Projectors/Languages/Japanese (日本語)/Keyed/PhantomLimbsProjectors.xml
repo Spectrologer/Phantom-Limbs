@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PhantomUpkeep>サイフォーカス維持コスト</PLP_PhantomUpkeep>
+  <PLP_Efficiency>効率</PLP_Efficiency>
+  <PLP_OverlayBonus>効率ボーナス</PLP_OverlayBonus>
+  <PLP_OverlayOver>{0}に重ねがけ</PLP_OverlayOver>
+  <PLP_WeaponOverlayPsylink>サイリンクレベル{0}: 段階ボーナス{1}</PLP_WeaponOverlayPsylink>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_PhantomsCount>ファントム{0}体</PLP_PhantomsCount>
+  <PLP_PhantomCountOne>ファントム1体</PLP_PhantomCountOne>
+
+  <PLP_GizmoLabel>ファントム維持コスト</PLP_GizmoLabel>
+  <PLP_GizmoNoPhantoms>ファントムなし</PLP_GizmoNoPhantoms>
+  <PLP_GizmoRegen>再生</PLP_GizmoRegen>
+  <PLP_GizmoRegenTip>ファントムの負傷を再生します.\n\nオンの間,ファントムの傷は自然に治りますが,治癒1ポイントごとにサイフォーカスを消費します.サイフォーカスが空になると治癒は一時停止します.超能力のために集中を温存するにはオフにしてください.</PLP_GizmoRegenTip>
+  <PLP_GizmoState>{0}({1})</PLP_GizmoState>
+  <PLP_GizmoRecovering>回復中: {0}で起き上がる</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\n回復中: ファントムは褪色し,サイフォーカスが{0}に達するまで消えたままになります.これにより,このポーンは何度も倒れることなく一度で起き上がります.失神したポーンはベッドよりも速く集中を回復します.</PLP_GizmoTipRecovering>
+  <PLP_GizmoTip>このポーンのファントムはサイフォーカスによって保たれています.\n\nサイフォーカス: {0}\n現在のファントムの維持コスト: {1}\n投影: {2}(効率{3})\n最大: {4}\n\n維持コストを下回ると,すべてのファントムは0%に向かって弱まります.上回ると,最大値に向かって強まります.ダメージはサイフォーカスを減らし,瞑想で回復します.ベッドで休むか失神して横たわっていると,わずかに回復します.</PLP_GizmoTip>
+
+  <PLP_Helmet_DivertStat>攻撃転移率</PLP_Helmet_DivertStat>
+  <PLP_Helmet_DivertStatDesc>サイプロジェクターを持つ着用者の頭部や胴体への攻撃が,代わりに四肢に当たる確率です.品質に応じて変化します.</PLP_Helmet_DivertStatDesc>
+
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}の{0}が消滅しました.</PLP_Weapon_Dissipates>
+  <PLP_Weapon_CostTip>1回ごと: サイフォーカス{0},ニューラルヒート{1},血液{2}.</PLP_Weapon_CostTip>
+  <PLP_Ability_BloodCost>1回の使用ごとに血液{0}を消費します.</PLP_Ability_BloodCost>
+  <PLP_Blood_Float>血液 -{0}</PLP_Blood_Float>
+  <PLP_Manifest_PickCurrent>{0}(現在)</PLP_Manifest_PickCurrent>
+  <PLP_Manifest_Tier>具現化: {0}(サイリンクレベル{1}/{2}).</PLP_Manifest_Tier>
+  <PLP_HandCannon_Tip>{1}マスの範囲に{0}ダメージの爆発(サイリンクレベル{2}/{3}).</PLP_HandCannon_Tip>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}のヒスイガントレットが射撃とともに飛んでいきました.</PLP_JenoCannon_Detached>
+  <PLP_Manifest_Already>すでに手にしている</PLP_Manifest_Already>
+  <PLP_Manifest_NoHands>持つための手がない</PLP_Manifest_NoHands>
+  <PLP_Manifest_NoTech>{0}の技術では具現化できるものがない</PLP_Manifest_NoTech>
+  <PLP_Manifest_TechLocked>{0}: 研究「{1}」が必要です.</PLP_Manifest_TechLocked>
+  <PLP_Manifest_LevelLocked>{0}: サイリンクレベル{1}が必要です.</PLP_Manifest_LevelLocked>
+  <PLP_Manifest_PairLocked>{0}: 動かせるガントレットが2つ必要です.</PLP_Manifest_PairLocked>
+
+  <PLP_Settings_UpkeepScale>維持コスト倍率: {0}</PLP_Settings_UpkeepScale>
+  <PLP_Settings_UpkeepScaleDesc>すべてのファントム維持コストを調整します: 四肢,部位,オーバーレイ,ヒスイの義肢,具現化した武器.デフォルトは100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_Settings_Reset>デフォルトに戻す</PLP_Settings_Reset>
+  <PLP_Settings_ShowProjector>ポーンにサイプロジェクターを表示</PLP_Settings_ShowProjector>
+  <PLP_Settings_ClassicHelmet>クラシックなファントムヘルメットの外見</PLP_Settings_ClassicHelmet>
+  <PLP_Settings_BetaArmors>ベータ版の防具</PLP_Settings_BetaArmors>
+  <PLP_Settings_BetaArmorsDesc>最終版に入らなかったベータ版のファントム防具をいくつか追加します.</PLP_Settings_BetaArmorsDesc>
+  <PLP_Settings_SimpleMode>シンプルモード</PLP_Settings_SimpleMode>
+  <PLP_Settings_SimpleModeDesc>サイプロジェクター,ファントムリム,オーバーレイのみになります.ヒスイガントレットとその超能力,具現化した武器,ボディケージ,ヘルメット,マスク,およびそれらの研究を非表示にします.</PLP_Settings_SimpleModeDesc>
+  <PLP_Settings_RestartNeeded>適用するにはゲームを再起動してください.</PLP_Settings_RestartNeeded>
+
+  <PLP_Focus_Label>フォーカス: {0}</PLP_Focus_Label>
+  <PLP_Focus_None>なし</PLP_Focus_None>
+  <PLP_Focus_Desc>サイフォーカス{0}を予備として1つのボーナスに充てます.左クリックで切り替え,右クリックで選択します.ボーナスは,サイフォーカスが引き上げられた維持コストのラインを上回っている間のみ適用されます.</PLP_Focus_Desc>
+  <PLP_Focus_Starved>フォーカス不足</PLP_Focus_Starved>
+  <PLP_Ability_TooHungry>食事が{0}以上必要です.</PLP_Ability_TooHungry>
+  <PLP_Ability_HungerCost>食事バーの{0}を消費します.使用には{1}以上必要です.</PLP_Ability_HungerCost>
+  <PLP_HandCannon_NoAmmo>所持品に{0}が必要です.</PLP_HandCannon_NoAmmo>
+  <PLP_HandCannonImplant_Tip>所持品の{0}を使用します.\n不発: {1}.焦げ: {2}.暴発: {3}.</PLP_HandCannonImplant_Tip>
+  <PLP_HandCannonImplant_TipNoAmmo>不発: {0}.焦げ: {1}.暴発: {2}.</PLP_HandCannonImplant_TipNoAmmo>
+  <PLP_HandCannon_HitChance>命中率: {0}.</PLP_HandCannon_HitChance>
+  <PLP_HandCannon_Dud>不発</PLP_HandCannon_Dud>
+  <PLP_HandCannon_Scorch>焦げた</PLP_HandCannon_Scorch>
+  <PLP_HandCannon_Backfire>暴発!</PLP_HandCannon_Backfire>
+  <PLP_HandCannon_WallSlam>激突</PLP_HandCannon_WallSlam>
+  <PLP_HandCannon_BackfireMsg>{PAWN_nameDef}のハンドキャノンが暴発しました.</PLP_HandCannon_BackfireMsg>
+  <PLP_GizmoTipFocus>\n\nフォーカス: {0},サイフォーカス{1}を確保中.</PLP_GizmoTipFocus>
+
+  <PLP_AlertFadingLabel>ファントム減衰中</PLP_AlertFadingLabel>
+  <PLP_AlertFadingDesc>これらの入植者は,ファントムを最大強度で維持するためのサイフォーカスが不足しています.褪色したファントム臓器は機能不全の臓器です.\n\n瞑想,治療,休息をさせてください.</PLP_AlertFadingDesc>
+
+  <PLP_JadeArm_Limp>弛緩: 誰も動かしていません.</PLP_JadeArm_Limp>
+
+  <PLP_PsychicAmmo_Toggle>サイキック弾を使用?</PLP_PsychicAmmo_Toggle>
+  <PLP_PsychicAmmo_ToggleDesc>オンにすると,弾倉は常にサイキック弾で満たされ,実弾は所持品に戻されます.\n\n1発ごとにサイフォーカス{0},ニューラルヒート{1},失血{2}を消費します.いずれかが尽きると射撃が止まり,失血が{3}を超えることはありません.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_PsychicAmmo_CostFactor>{0}弾: コスト×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_PsychicAmmo_BadWeapon>この武器には弾倉がありません.サイキック弾には,グレネードやランチャー以外の弾倉式武器が必要です.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_CaptorHoldsBuilding>{CAPTOR_labelShort}はまだ生きています.</PLP_CaptorHoldsBuilding>
+
+</LanguageData>

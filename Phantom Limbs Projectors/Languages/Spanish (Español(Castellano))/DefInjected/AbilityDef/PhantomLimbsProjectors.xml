@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>manifestar arma cuerpo a cuerpo</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>Proyecta un arma psíquica desde tu guantelete. Cuesta mantenimiento psíquico, además de concentración, calentamiento y sangre para atacar. Desbloquea nuevas armas con investigación por niveles y niveles de psienlace.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>manifestar arma a distancia</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>Proyecta con fuerza psíquica diminutos guijarros de jade desde el índice de tu guantelete. Hacer una pistola con los dedos resulta de lo más natural. Cuesta mantenimiento psíquico, además de concentración, calentamiento y sangre para disparar. Desbloquea nuevos estilos de disparo con investigación por niveles y niveles de psienlace.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>cañón jeno</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>Concentra poder psíquico en tu guantelete y dispáralo contra un objetivo. Cuesta mucha concentración, calentamiento y sangre. La potencia varía según el nivel de psienlace, con el máximo en el nivel 5. El guantelete explota al impactar. La mayoría de la gente lo hace sin querer la primera vez.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>granada soma</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>Quema comida, concentración y sangre para disparar una masa de líquido condensado contra un objetivo. Más o menos tan fuerte como una granada de fragmentación, pero solo inflige daño contundente o de aplastamiento. La zona queda mojada. Requiere dos guanteletes animados y un Proyector bien alimentado. Es mucho líquido.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>disparar cañón de mano</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>Enciende el cuenco y dispara una bola contra un objetivo. Usa pólvora y una bola del inventario. El retroceso empuja hacia atrás a quien dispara. Una habilidad de disparo baja implica más fallos, quemaduras y retrocesos de llama.</PLP_FireHandCannon.description>
+</LanguageData>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="PLP_HandCannon"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>CE_Gunpowder</researchPrerequisite>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="PLP_HandCannonBall"]</xpath>
+    <value>
+      <recipeMaker>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <workSkill>Crafting</workSkill>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <skillRequirements>
+          <Crafting>3</Crafting>
+        </skillRequirements>
+        <researchPrerequisite>CE_Gunpowder</researchPrerequisite>
+        <recipeUsers>
+          <li>CraftingSpot</li>
+          <li>FueledSmithy</li>
+          <li>ElectricSmithy</li>
+        </recipeUsers>
+        <displayPriority>305</displayPriority>
+      </recipeMaker>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/AbilityDef[defName="PLP_FireHandCannon"]/comps/li[@Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon"]</xpath>
+    <value>
+      <ball>PLP_HandCannonBall</ball>
+      <ballCount>1</ballCount>
+    </value>
+  </Operation>
+
+</Patch>

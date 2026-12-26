@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>PLP_JadeGauntlet</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
+    <label>jade gauntlet</label>
+    <description>A jade hand. Can be installed on anyone, but it is useless on anyone but a Projector, who can animate it and use it to better control psychic energy.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>PLP_InstallJadeGauntlet</RecipeDef>
+      <HediffDef>PLP_JadeGauntlet</HediffDef>
+      <AbilityDef>PLP_ManifestFinger</AbilityDef>
+      <AbilityDef>PLP_ManifestKnife</AbilityDef>
+      <AbilityDef>PLP_JenoCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <techLevel>Neolithic</techLevel>
+    <thingCategories>
+      <li>BodyPartsProsthetic</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/JadeGauntletItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+
+    <costList>
+      <Steel>20</Steel>
+      <Jade>40</Jade>
+    </costList>
+    <tradeTags>
+      <li>Prosthetic</li>
+    </tradeTags>
+    <statBases>
+      <MarketValue>450</MarketValue>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>1</Mass>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>PLP_BallisticProjection</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>303</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

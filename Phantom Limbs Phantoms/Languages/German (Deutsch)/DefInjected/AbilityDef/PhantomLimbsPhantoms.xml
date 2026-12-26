@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>Nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Schaltet das Gerät mit dem höchsten Stromverbrauch im nächstgelegenen Stromnetz aus. Kostet Neuralhitze in Höhe seines Stromverbrauchs.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>Epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Kopiert ein Merkmal der berührten Person. Ersetzt das zuletzt kopierte Merkmal.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>Cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Stoppt die Blutung der schlimmsten Wunden.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>Sproingy-Sprung</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Ziehe deinen Körper zusammen und dehne ihn blitzschnell aus, um an einen entfernten Ort zu springen.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>springen</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>Jade Lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Fülle deinen Psyfokus aus deiner Jade Lung auf oder lass Neuralhitze hinein ab, wenn sie leer ist.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>Säure spucken</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>Spuckt Säure auf ein Gebiet.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>Feuer spucken</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>Spuckt brennende Galle in einer Linie.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>Wasser spucken</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>Spuckt eine feuerhemmende Flüssigkeit auf ein Gebiet.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>Körperauswurf</PLPH_PopBody.label>
+  <PLPH_PopBody.description>Schleudere deinen Kopf samt Rückenmark aus deinem Körper, bis zu jeder Entfernung innerhalb von 20 Feldern. Stark genug, um Wände zu durchschlagen, Türen zu öffnen und beliebig viele Leute im Weg außer Gefecht zu setzen. Kann je nach Entfernung, Hindernissen und deinem Psyfokus Hirnschäden verursachen, was sich jedoch durch das Tragen eines Helms vollständig vermeiden lässt...\n\nAuch wenn das absurd und grauenhaft wirken mag, ist es der einfachste Weg, ein Phantom von überschüssigem Fleisch zu befreien, und es ist nichts im Vergleich zum Versprechen der mentalen Freiheit eines Phantomkörpers. Du kannst die Fähigkeit auch jederzeit an Ort und Stelle einsetzen, um deinen Körper auf würdevollere Weise abzustreifen, ganz ohne Gefahr für Gehirn oder zentrales Nervensystem.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>Körperauswurf</PLPH_PopBody.verbProperties.label>
+</LanguageData>

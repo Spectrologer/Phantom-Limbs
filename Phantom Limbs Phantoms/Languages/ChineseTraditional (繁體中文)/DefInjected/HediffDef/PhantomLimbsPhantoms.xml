@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Rigidline.label>剛線</PLPH_Rigidline.label>
+  <PLPH_Rigidline.description>剛線(Rigidline)是一個形狀完美幾何化的器官，讓你更耐打。這名幻影者獲得取決於心靈連結等級的護甲加成，即使一絲不掛也有效。心靈連結等級1時，相當於一件耐用的皮夾克。等級6時，相當於一套全覆式裝甲。</PLPH_Rigidline.description>
+  <PLPH_Oenicle.label>歐尼寇</PLPH_Oenicle.label>
+  <PLPH_Oenicle.description>歐尼寇(Oenicle)是一個替你睡覺的小器官傢伙。與作息節律器的心靈分流不同，歐尼寇不會降低意識，只需額外10%的精神力維持消耗。心靈連結等級每提升一級，維持消耗降低1%。從不睡覺往往會對人物的精神狀態造成負面影響。也許每一兩週就該把它換掉？誰知道幻影者或歐尼寇崩潰時會發生什麼。</PLPH_Oenicle.description>
+  <PLPH_KidneyBean.label>腰豆</PLPH_KidneyBean.label>
+  <PLPH_KidneyBean.description>腰豆(Kidney Bean)是一個腰豆形狀的小器官，用來取代你那又老又遜的腎。這名幻影者不會因酒精斷片，也不會用藥過量。玩得開心。注意安全。疊滿增益。</PLPH_KidneyBean.description>
+  <PLPH_Shadelites.label>愛慕團</PLPH_Shadelites.label>
+  <PLPH_Shadelites.description>使勁去想這個墨鏡形狀、能改寫現實的器官——愛慕團(Shadelites)，會讓你變得更酷。人物與這名幻影者互動時會獲得心情加成，從1到15，取決於心靈連結等級(1到6)。這個器官會自動且徹底地重新詮釋此人所做的任何事，所以其行為永遠不會引發負面想法。現在要酷簡直太容易了。</PLPH_Shadelites.description>
+  <PLPH_Shabrirach.label>沙布里拉赫</PLPH_Shabrirach.label>
+  <PLPH_Shabrirach.description>沙布里拉赫(Shabrirach)是一個形似一串美味金葡萄的器官。此人獲得10%到25%的視覺效率加成，取決於心靈連結等級。此外，如果其失去一隻眼睛，會改為失去一顆葡萄。不知怎麼的，你只有一顆葡萄。這又不是科學。每天重置。打向頭部的攻擊改為落在軀幹上。</PLPH_Shabrirach.description>
+  <PLPH_Indorilite.label>因多里石</PLPH_Indorilite.label>
+  <PLPH_Indorilite.description>因多里石(Indorilite)這個藍色器官傢伙讓你免疫感染、毒素、衰老與疾病，並獲得對機械族的全面戰鬥加成。但它討厭所有人。與你互動的人物心情-15，視心靈連結等級遞減至-5。</PLPH_Indorilite.description>
+  <PLPH_Jungushmore.label>瓊古什莫</PLPH_Jungushmore.label>
+  <PLPH_Jungushmore.description>瓊古什莫(Jungushmore)是一個三明治形狀的器官，讓食物更美味、更有飽足感。吃幾乎任何東西時都會獲得正面想法與額外飽足度，最多+12，取決於心靈連結等級(1-6)。食人仍會引發負面想法，但只是因為很難那樣去想像它。心理病態、食人族，或者只要有任何派得上用場的信條，仍可能獲得這項加成。</PLPH_Jungushmore.description>
+  <PLPH_Yesterfilm.label>昨日膜</PLPH_Yesterfilm.label>
+  <PLPH_Yesterfilm.description>昨日膜(Yesterfilm)是你皮膚的替代品，與衣物更合得來。既然現在一切都剛好合身，所有衣物與護甲的防護都更好。破爛的衣物不會讓你煩心。視你的心靈連結等級，一切穿起來都像傳奇品質。自然，這會全面提升護甲的效果。</PLPH_Yesterfilm.description>
+  <PLPH_JadeLung.label>翡翠肺</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>翡翠肺(Jade Lung)是一個大得滑稽、電池形狀的器官，可以儲存精神力。啟用這份儲備可將精神力補充至最多100%，取決於心靈連結等級(1-6)。隨時可用，但需要先用精神力充能，充能量顯示為心靈維持條上一條高亮的綠線。或者，肺空著時可當作散熱器，最多為你排出當前神經熱容量的量。排熱有3小時冷卻。</PLPH_JadeLung.description>
+  <PLPH_GoldHeart.label>金心</PLPH_GoldHeart.label>
+  <PLPH_GoldHeart.description>金心(Gold Heart)是一顆更好、更奢華的心臟。它會隨你的心情變大，提供最高150%的部位效率與全面屬性加成。與其他器官不同，這項加成不取決於你的心靈連結等級，而是取決於你的心態有多好，最高到100%心情。</PLPH_GoldHeart.description>
+  <PLPH_Expanden.label>膨展器</PLPH_Expanden.label>
+  <PLPH_Expanden.description>想像這個氣球形狀的器官——膨展器(Expanden)，會讓你變大。這名幻影者體型大15%，近戰攻擊更重，但也更容易被擊中10%。承受這些命中的可能性-1%，最多-6%，取決於心靈連結等級。</PLPH_Expanden.description>
+  <PLPH_Hypestraw.label>亢奮吸管</PLPH_Hypestraw.label>
+  <PLPH_Hypestraw.description>亢奮吸管(Hypestraw)是一個滑溜溜的吸管形狀器官，受傷時提升此人的移動速度。這名幻影者還免疫脫離戰鬥時的減速，讓最平庸的鬥毆者也能在混戰中成為有用的控場者與側翼手。</PLPH_Hypestraw.description>
+  <PLPH_Hellcone.label>地獄錐</PLPH_Hellcone.label>
+  <PLPH_Hellcone.description>地獄錐(Hellcone)是一個錐形器官，在壓力之下分泌刺激性化學物質。這名幻影者現在可以跌到精神力維持消耗以下20%仍然活著。當距離這個極限30%以內時，還會獲得10%的加成讓其撐下去。第二次機會很難拒絕，所以你覺得你會想要這個器官。每天刷新一次。</PLPH_Hellcone.description>
+  <PLPH_Voidorb.label>虛空球</PLPH_Voidorb.label>
+  <PLPH_Voidorb.description>虛空球(Voidorb)是一個儲存著氧氣的中空氣泡。在毫無防護地暴露於太空虛空中時，這個器官會在其頭部周圍膨脹開來，讓此人獲得2小時的緊急防護。每天重置一次。肺活量的提升還會根據精神力水準提供移動速度加成，並讓其在水中更容易移動。</PLPH_Voidorb.description>
+  <PLPH_VoidorbBubble.label>虛空球氣泡</PLPH_VoidorbBubble.label>
+  <PLPH_VoidorbBubble.description>來自虛空球的真空防護。</PLPH_VoidorbBubble.description>
+  <PLPH_Stoicline.label>堅忍線</PLPH_Stoicline.label>
+  <PLPH_Stoicline.description>堅忍線(Stoicline)是一個堅硬、巨石般的器官，讓你免疫羞辱。被羞辱時，羞辱會像橡膠一樣彈開，彈回羞辱者身上，像膠水做的一樣黏住他們。這會讓他們更生氣。可與歐克耳搭配使用，但要小心，因為如果基地裡所有人都討厭你，你可能會引發一場連環發脾氣的災難。此外，如果你擁有一間臥室，所有精神崩潰都會是你躲進自己房間。這兩件事沒有關係。</PLPH_Stoicline.description>
+  <PLPH_Orcear.label>歐克耳</PLPH_Orcear.label>
+  <PLPH_Orcear.description>歐克耳(Orcear)是齒輪形狀的耳朵，讓你更善於傾聽。這名幻影者能聽見地圖上的每一個人物，包括牆後尚未發現的人物。這對突襲很有幫助，但在純軍事活動之外對你的心理健康很糟糕，因為人物說你壞話會引發負面想法。內建的水平儀還讓你免疫噁心。謝天謝地，不用重新專注就能開關。</PLPH_Orcear.description>
+  <PLPH_Nervejolt.label>神經電擊</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>你脖子下面軟塌塌地掛著一套神經系統，唯一的作用就是讓你看起來像隻水母，拿它做點什麼吧。這個插座形狀的器官——神經電擊(Nervejolt)，讓你能接入電線，破壞連在那個電網上的任何設備。總是瞄準功率最大的設備。電網是不是你的、你是否確切知道它在哪裡，都無所謂。只要離電線夠近，你就能伸出那些中樞神經系統的觸鬚插進去。由於需要精確控制，只有擁有幻影軀體時才能做到。上限只取決於你能承受多少神經熱。</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>外顎</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>外顎(Epijaw)是一副比你原來那副體面得多的下顎。利用裡面想像出來的機械，你可以吃掉一個人物的一部分來獲得其一項特性。每天可以獲得一項新特性，但會取代舊的。不會讓目標產生負面想法，因為你可以只吃點他們的頭髮什麼的。沒什麼大不了的。心靈連結等級5時，改為獲得兩項特性。</PLPH_Epijaw.description>
+  <PLPH_Llabra.label>拉布拉</PLPH_Llabra.label>
+  <PLPH_Llabra.description>拉布拉(Llabra)是一套更流線型的喉嚨-胃組合，讓你能在體內自釀臨時拼湊的液體。讓你每天可以各噴吐一次胃酸、火焰或滅火泡沫。</PLPH_Llabra.description>
+  <PLPH_Cementite.label>水泥體</PLPH_Cementite.label>
+  <PLPH_Cementite.description>水泥體(Cementite)是一個像糖漿一樣濃稠、能讓血液凝結的器官。啟動時，它會把水泥般的思想形態血原排出並滲遍整個囊泡系統。這能止住最多4處來源的流血，取決於心靈連結等級(1-6)。每天一次。</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>彈彈簧</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>彈彈簧(Sproingy)是一個和你軀幹一樣大的彈簧玩具形狀器官。只有藉助幻影軀體潛在的彈性才能使用。讓你消耗精神力進行大跳躍，心靈連結等級越高消耗越低。提供相當於穿著防彈夾克的固定護甲加成。都是因為那些線圈。</PLPH_Sproingy.description>
+  <PLPH_Memecede.label>模因蚣</PLPH_Memecede.label>
+  <PLPH_Memecede.description>模因蚣(Memecede)是一個鮮紅色、安卡形狀的器官，你的思想現在就住在裡面。如果你死了，你會改為覆寫攻擊者的意識。這樣做所需的能量榨取自你原本肉身的殘餘部分，並在過程中將其摧毀。如果你不是死於其他人物之手，嗯，我想只能算你倒楣了。不幸的是(還是幸運的是owo？)，這對動物也有效。</PLPH_Memecede.description>
+  <PLPH_MemecedeHost.label>被覆寫</PLPH_MemecedeHost.label>
+  <PLPH_MemecedeHost.description>被幻影者的模因蚣覆寫。</PLPH_MemecedeHost.description>
+  <PLPH_Phantom.label>幻影之血</PLPH_Phantom.label>
+  <PLPH_Phantom.description>這名投射者擁有幻影之血。其翡翠手甲與顯現武器不再起作用；一旦幻影軀體成形，便再也無法接受任何無法裝進頭骨的義體或植入物。但只要頭部尚存，其就能創造幻影器官。這名幻影者能將自己的體內可視化，這項獨特的能力讓其劫持了體內的噬血者異種細胞，轉而將精神力更多地向內牽引。斬下頭顱會讓幻影者基本上變成一隻中樞神經系統水母。\n\n如果精神力降到總維持消耗(30%或更多)以下，幻影軀體就會死亡，幻影者也會隨之死去。幻影者在倒地與休息時獲得雙倍的精神力恢復。</PLPH_Phantom.description>
+  <PLPH_OrganManifestation.label>幻影器官</PLPH_OrganManifestation.label>
+  <PLPH_OrganManifestation.description>由幻影者投射出來、取代失去器官的器官。</PLPH_OrganManifestation.description>
+  <PLPH_OrganManifestation.labelNoun>幻影器官</PLPH_OrganManifestation.labelNoun>
+  <PLPH_PhantomBody.label>幻影軀體</PLPH_PhantomBody.label>
+  <PLPH_PhantomBody.description>這名幻影者正專注於自己身體的概念。如果失去專注，其就會死亡。</PLPH_PhantomBody.description>
+  <PLPH_PhantomBody.labelNoun>幻影軀體</PLPH_PhantomBody.labelNoun>
+  <PLPH_Manifestation.label>幻肢</PLPH_Manifestation.label>
+  <PLPH_Manifestation.description>由幻影者投射出來、取代失去肢體的肢體。</PLPH_Manifestation.description>
+  <PLPH_Manifestation.labelNoun>幻肢</PLPH_Manifestation.labelNoun>
+  <PLPH_EyeManifestation.label>幻眼</PLPH_EyeManifestation.label>
+  <PLPH_EyeManifestation.description>由幻影者投射出來、取代失去眼睛的眼睛。</PLPH_EyeManifestation.description>
+  <PLPH_EyeManifestation.labelNoun>幻眼</PLPH_EyeManifestation.labelNoun>
+  <PLPH_PartManifestation.label>幻影部位</PLPH_PartManifestation.label>
+  <PLPH_PartManifestation.description>由幻影者投射出來、取代失去部位的身體部位。</PLPH_PartManifestation.description>
+  <PLPH_PartManifestation.labelNoun>幻影部位</PLPH_PartManifestation.labelNoun>
+  <PLPH_FeatureManifestation.label>幻影細部</PLPH_FeatureManifestation.label>
+  <PLPH_FeatureManifestation.description>由幻影者投射出來、取代失去細部的小細部。</PLPH_FeatureManifestation.description>
+  <PLPH_FeatureManifestation.labelNoun>幻影細部</PLPH_FeatureManifestation.labelNoun>
+</LanguageData>

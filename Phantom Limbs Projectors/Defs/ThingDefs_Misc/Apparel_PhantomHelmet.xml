@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="ArmorHelmetMakeableBase">
+    <defName>PLP_Helmet</defName>
+    <label>phantom helmet</label>
+    <description>Plates, wires, or other materials assembled in a cage around the skull. Each one is unique. On a wearer with a psy projector, a blow that would land on the head or torso can be pulled into a limb instead, more often the better it is made.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_Projector</ThingDef>
+      <ThingDef>PLP_BodyCage</ThingDef>
+    </descriptionHyperlinks>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/PhantomHelmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(162,157,152)</colorTwo>
+      <drawSize>1.34</drawSize>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <Jade>5</Jade>
+      <Gold>5</Gold>
+    </costList>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <statBases>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>2</Mass>
+      <StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>PLP_BodyCasings</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>168</displayPriority>
+    </recipeMaker>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomHelmet/PhantomHelmet</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PhantomHelmet</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomHelmetInfo" />
+      <li Class="TwoToneTint.CompProperties_SecondaryStuff">
+        <stuffCategories>
+          <li>Fabric</li>
+        </stuffCategories>
+        <costCount>10</costCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+      <li Class="PhantomLimbsProjectors.BetaArmorHidden" />
+      <li Class="PhantomLimbsProjectors.AlternateGraphicExtension">
+        <texPath>Things/Item/PhantomLimbs/PhantomHelmetClassic</texPath>
+        <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PhantomHelmetClassic/PhantomHelmetClassic</wornGraphicPath>
+      </li>
+      <li Class="PhantomLimbsProjectors.PhantomHelmetExtension">
+
+        <divertChanceByQuality>
+          <points>
+            <li>(0, 0.35)</li>
+            <li>(1, 0.45)</li>
+            <li>(2, 0.55)</li>
+            <li>(3, 0.65)</li>
+            <li>(4, 0.75)</li>
+            <li>(5, 0.85)</li>
+            <li>(6, 0.95)</li>
+          </points>
+        </divertChanceByQuality>
+        <divertTo>
+          <li>Shoulder</li>
+          <li>Arm</li>
+          <li>Leg</li>
+        </divertTo>
+        <requiresProjector>true</requiresProjector>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

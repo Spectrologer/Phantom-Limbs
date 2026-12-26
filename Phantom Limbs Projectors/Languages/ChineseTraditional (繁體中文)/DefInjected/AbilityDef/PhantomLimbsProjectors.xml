@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>顯現近戰武器</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>從你的手甲中投射出一把心靈武器。需要心靈維持消耗，使用時還會消耗精神力、神經熱與血液。隨分級研究與心靈連結等級解鎖新武器。</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>顯現遠程武器</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>以心靈之力從手甲的食指射出細小的翡翠石子。比出手槍手勢再自然不過了。需要心靈維持消耗，射擊時還會消耗精神力、神經熱與血液。隨分級研究與心靈連結等級解鎖新的射擊方式。</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>傑諾砲</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>將心靈力量集中到手甲中，向目標發射出去。消耗大量精神力、神經熱與血液。威力隨心靈連結等級變化，5級時達到最大。手甲在命中時爆炸。大多數人第一次都是不小心這麼做的。</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>索瑪手榴彈</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>燃燒食物、精神力與血液，向目標發射一團濃縮液體。威力與手榴彈相當，但只造成鈍擊或碾壓傷害。區域會被弄濕。需要兩隻被驅動的手甲和一名吃飽的投射者。那可是好多液體。</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>發射手砲</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>點燃砲盆，向目標發射一枚彈丸。使用背包中的火藥與彈丸。後座力會把射手向後推。射擊技能低意味著更多啞火、燒傷與走火。</PLP_FireHandCannon.description>
+</LanguageData>

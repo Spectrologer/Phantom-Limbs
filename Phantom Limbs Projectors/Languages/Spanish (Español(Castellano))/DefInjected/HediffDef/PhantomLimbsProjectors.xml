@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_HandCannon.label>cañón de mano</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Un cuenco colocado sobre una mano protésica. Cumple razonablemente para golpear y disparar bolas, pero es malo para todo lo demás.</PLP_HandCannon.description>
+  <PLP_HandCannon.labelNoun>un cañón de mano</PLP_HandCannon.labelNoun>
+  <PLP_FocusAiming.label>puntería concentrada</PLP_FocusAiming.label>
+  <PLP_FocusAiming.description>Una reserva de psifoco dedicada a apuntar. Los disparos se alinean más rápido y los golpes cuerpo a cuerpo se recuperan antes. Solo se aplica mientras el psifoco se mantenga por encima de la línea de mantenimiento elevada.</PLP_FocusAiming.description>
+  <PLP_FocusAiming.stages.0.label>sin reserva</PLP_FocusAiming.stages.0.label>
+  <PLP_FocusReloads.label>recargas concentradas</PLP_FocusReloads.label>
+  <PLP_FocusReloads.description>Una reserva de psifoco dedicada al tiempo entre disparos. Las armas a distancia vuelven a estar listas antes y los golpes cuerpo a cuerpo impactan con más fuerza. Solo se aplica mientras el psifoco se mantenga por encima de la línea de mantenimiento elevada.</PLP_FocusReloads.description>
+  <PLP_FocusReloads.stages.0.label>sin reserva</PLP_FocusReloads.stages.0.label>
+  <PLP_FocusAccuracy.label>precisión concentrada</PLP_FocusAccuracy.label>
+  <PLP_FocusAccuracy.description>Una reserva de psifoco dedicada al propio impacto. Los disparos y los golpes cuerpo a cuerpo aciertan más a menudo. Solo se aplica mientras el psifoco se mantenga por encima de la línea de mantenimiento elevada.</PLP_FocusAccuracy.description>
+  <PLP_FocusAccuracy.stages.0.label>sin reserva</PLP_FocusAccuracy.stages.0.label>
+  <PLP_FocusRange.label>alcance concentrado</PLP_FocusRange.label>
+  <PLP_FocusRange.description>Una reserva de psifoco dedicada a la distancia. Las armas a distancia llegan más lejos y quienes luchan cuerpo a cuerpo corren más rápido. Solo se aplica mientras el psifoco se mantenga por encima de la línea de mantenimiento elevada.</PLP_FocusRange.description>
+  <PLP_FocusRange.stages.0.label>sin reserva</PLP_FocusRange.stages.0.label>
+  <PLP_JadeGauntlet.label>guantelete de jade</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Una mano de jade con dos eslabones entrelazados en cada nudillo. Se puede implantar en cualquiera, pero cuelga inerte en cualquiera que no sea un Proyector, que puede animarla y usarla para dar forma a la energía psíquica.</PLP_JadeGauntlet.description>
+  <PLP_JadeGauntlet.labelNoun>un guantelete de jade</PLP_JadeGauntlet.labelNoun>
+  <PLP_JadeGauntlet.stages.0.label>inerte</PLP_JadeGauntlet.stages.0.label>
+  <PLP_JadeGauntlet.stages.1.label>débil</PLP_JadeGauntlet.stages.1.label>
+  <PLP_JadeGauntlet.stages.2.label>débil</PLP_JadeGauntlet.stages.2.label>
+  <PLP_JadeGauntlet.stages.3.label>débil</PLP_JadeGauntlet.stages.3.label>
+  <PLP_JadeGauntlet.stages.4.label>funcional</PLP_JadeGauntlet.stages.4.label>
+  <PLP_JadeGauntlet.stages.5.label>funcional</PLP_JadeGauntlet.stages.5.label>
+  <PLP_JadeGauntlet.stages.6.label>saludable</PLP_JadeGauntlet.stages.6.label>
+  <PLP_JadeGauntlet.stages.7.label>fuerte</PLP_JadeGauntlet.stages.7.label>
+  <PLP_Projector.label>psiproyector</PLP_Projector.label>
+  <PLP_Projector.description>Gafas de jade con espejos orientados hacia dentro que se llevan sobre los ojos. Tienen agujas que atraviesan justo el cráneo y se apoyan en la materia gris del cerebro. Con su sistema nervioso ahora visualizado, el psycaster puede proyectar fantasmas en lugar de cualquier miembro o parte perdidos. El portador pasa a ser un Proyector, y su proyección solo es tan estable como su psifoco y su sensibilidad psíquica.\n\nNunca se quita. Si alguna vez se arranca, el portador muere con él.</PLP_Projector.description>
+  <PLP_Projector.labelNoun>un psiproyector</PLP_Projector.labelNoun>
+  <PLP_Manifestation.label>miembro fantasma</PLP_Manifestation.label>
+  <PLP_Manifestation.description>Sustituto proyectado de un miembro perdido. Puede sufrir heridas. Su fuerza depende del psifoco y la sensibilidad psíquica.</PLP_Manifestation.description>
+  <PLP_Manifestation.labelNoun>un miembro fantasma</PLP_Manifestation.labelNoun>
+  <PLP_Manifestation.stages.0.label>ausente</PLP_Manifestation.stages.0.label>
+  <PLP_Manifestation.stages.1.label>débil</PLP_Manifestation.stages.1.label>
+  <PLP_Manifestation.stages.2.label>débil</PLP_Manifestation.stages.2.label>
+  <PLP_Manifestation.stages.3.label>débil</PLP_Manifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>funcional</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.5.label>funcional</PLP_Manifestation.stages.5.label>
+  <PLP_Manifestation.stages.6.label>saludable</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.7.label>saludable</PLP_Manifestation.stages.7.label>
+  <PLP_Manifestation.stages.8.label>fuerte</PLP_Manifestation.stages.8.label>
+  <PLP_Manifestation.stages.9.label>fuerte</PLP_Manifestation.stages.9.label>
+  <PLP_Manifestation.stages.10.label>fuerte</PLP_Manifestation.stages.10.label>
+  <PLP_Manifestation.stages.11.label>fuerte</PLP_Manifestation.stages.11.label>
+  <PLP_Manifestation.stages.12.label>hiperreal</PLP_Manifestation.stages.12.label>
+  <PLP_Manifestation.stages.13.label>hiperreal</PLP_Manifestation.stages.13.label>
+  <PLP_EyeManifestation.label>ojo fantasma</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Un ojo proyectado en lugar de uno perdido. Puede sufrir heridas como la carne, y mantenerlo cuesta más concentración que algunos miembros.</PLP_EyeManifestation.description>
+  <PLP_EyeManifestation.labelNoun>un ojo fantasma</PLP_EyeManifestation.labelNoun>
+  <PLP_EyeManifestation.stages.0.label>ausente</PLP_EyeManifestation.stages.0.label>
+  <PLP_EyeManifestation.stages.1.label>débil</PLP_EyeManifestation.stages.1.label>
+  <PLP_EyeManifestation.stages.2.label>débil</PLP_EyeManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.3.label>débil</PLP_EyeManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>funcional</PLP_EyeManifestation.stages.4.label>
+  <PLP_EyeManifestation.stages.5.label>funcional</PLP_EyeManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>saludable</PLP_EyeManifestation.stages.6.label>
+  <PLP_EyeManifestation.stages.7.label>saludable</PLP_EyeManifestation.stages.7.label>
+  <PLP_EyeManifestation.stages.8.label>fuerte</PLP_EyeManifestation.stages.8.label>
+  <PLP_EyeManifestation.stages.9.label>fuerte</PLP_EyeManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.10.label>fuerte</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.11.label>fuerte</PLP_EyeManifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.12.label>hiperreal</PLP_EyeManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.13.label>hiperreal</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.label>parte fantasma</PLP_PartManifestation.label>
+  <PLP_PartManifestation.description>Sustituto proyectado de una parte del cuerpo perdida. Puede sufrir heridas. Su fuerza depende del psifoco y la sensibilidad psíquica.</PLP_PartManifestation.description>
+  <PLP_PartManifestation.labelNoun>una parte fantasma</PLP_PartManifestation.labelNoun>
+  <PLP_PartManifestation.stages.0.label>ausente</PLP_PartManifestation.stages.0.label>
+  <PLP_PartManifestation.stages.1.label>débil</PLP_PartManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.2.label>débil</PLP_PartManifestation.stages.2.label>
+  <PLP_PartManifestation.stages.3.label>débil</PLP_PartManifestation.stages.3.label>
+  <PLP_PartManifestation.stages.4.label>funcional</PLP_PartManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.5.label>funcional</PLP_PartManifestation.stages.5.label>
+  <PLP_PartManifestation.stages.6.label>saludable</PLP_PartManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.7.label>saludable</PLP_PartManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.8.label>fuerte</PLP_PartManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.9.label>fuerte</PLP_PartManifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>fuerte</PLP_PartManifestation.stages.10.label>
+  <PLP_PartManifestation.stages.11.label>fuerte</PLP_PartManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.12.label>hiperreal</PLP_PartManifestation.stages.12.label>
+  <PLP_PartManifestation.stages.13.label>hiperreal</PLP_PartManifestation.stages.13.label>
+  <PLP_FeatureManifestation.label>rasgo fantasma</PLP_FeatureManifestation.label>
+  <PLP_FeatureManifestation.description>Un pequeño rasgo proyectado en lugar de uno perdido. Puede sufrir heridas como la carne y requiere poca concentración.</PLP_FeatureManifestation.description>
+  <PLP_FeatureManifestation.labelNoun>un rasgo fantasma</PLP_FeatureManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.0.label>ausente</PLP_FeatureManifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.1.label>débil</PLP_FeatureManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.2.label>débil</PLP_FeatureManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>débil</PLP_FeatureManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.4.label>funcional</PLP_FeatureManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.5.label>funcional</PLP_FeatureManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.6.label>saludable</PLP_FeatureManifestation.stages.6.label>
+  <PLP_FeatureManifestation.stages.7.label>saludable</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.8.label>fuerte</PLP_FeatureManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.9.label>fuerte</PLP_FeatureManifestation.stages.9.label>
+  <PLP_FeatureManifestation.stages.10.label>fuerte</PLP_FeatureManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.11.label>fuerte</PLP_FeatureManifestation.stages.11.label>
+  <PLP_FeatureManifestation.stages.12.label>hiperreal</PLP_FeatureManifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>hiperreal</PLP_FeatureManifestation.stages.13.label>
+  <PLP_OverlayManifestation.label>capa fantasma</PLP_OverlayManifestation.label>
+  <PLP_OverlayManifestation.description>Una prótesis reforzada con energía psíquica. Ahora puedes sentir dolor físico en la prótesis, pero su eficacia aumenta. Cuesta mantenimiento como cualquier otro fantasma.</PLP_OverlayManifestation.description>
+  <PLP_OverlayManifestation.labelNoun>una capa fantasma</PLP_OverlayManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.0.label>ausente</PLP_OverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.1.label>débil</PLP_OverlayManifestation.stages.1.label>
+  <PLP_OverlayManifestation.stages.2.label>débil</PLP_OverlayManifestation.stages.2.label>
+  <PLP_OverlayManifestation.stages.3.label>débil</PLP_OverlayManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>funcional</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>funcional</PLP_OverlayManifestation.stages.5.label>
+  <PLP_OverlayManifestation.stages.6.label>saludable</PLP_OverlayManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.7.label>saludable</PLP_OverlayManifestation.stages.7.label>
+  <PLP_OverlayManifestation.stages.8.label>fuerte</PLP_OverlayManifestation.stages.8.label>
+  <PLP_OverlayManifestation.stages.9.label>fuerte</PLP_OverlayManifestation.stages.9.label>
+  <PLP_OverlayManifestation.stages.10.label>fuerte</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.stages.11.label>fuerte</PLP_OverlayManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>hiperreal</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.13.label>hiperreal</PLP_OverlayManifestation.stages.13.label>
+  <PLP_WeaponOverlayManifestation.label>capa fantasma de arma</PLP_WeaponOverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.description>Un fantasma superpuesto a un arma en la mano de un Proyector. La asistencia psíquica aumenta con el nivel de psienlace. Cuesta mantenimiento. Desaparece en cuanto se suelta el arma o el portador deja de ser un Proyector.</PLP_WeaponOverlayManifestation.description>
+  <PLP_WeaponOverlayManifestation.labelNoun>una capa fantasma de arma</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.0.label>ausente</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>débil</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>débil</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>débil</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>funcional</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>funcional</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_WeaponOverlayManifestation.stages.6.label>saludable</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>saludable</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>fuerte</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>fuerte</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>fuerte</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>fuerte</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>hiperreal</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>hiperreal</PLP_WeaponOverlayManifestation.stages.13.label>
+</LanguageData>

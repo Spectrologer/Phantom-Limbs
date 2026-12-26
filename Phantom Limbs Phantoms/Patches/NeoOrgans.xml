@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/StatDef[defName="ArmorRating_Sharp" or defName="ArmorRating_Blunt" or defName="ArmorRating_Heat"]/parts</xpath>
+    <value>
+      <li Class="PhantomLimbsPhantoms.StatPart_NeoOrganApparel" />
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThoughtDef[defName="ApparelDamaged"]/nullifyingHediffs</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThoughtDef[defName="ApparelDamaged"]/nullifyingHediffs</xpath>
+      <value><li>PLPH_Yesterfilm</li></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThoughtDef[defName="ApparelDamaged"]</xpath>
+      <value><nullifyingHediffs><li>PLPH_Yesterfilm</li></nullifyingHediffs></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="AteRawFood" or defName="AteKibble" or defName="AteCorpse" or defName="AteRottenFood" or defName="AteInsectMeatDirect" or defName="AteInsectMeatAsIngredient") and nullifyingHediffs]/nullifyingHediffs</xpath>
+    <value><li>PLPH_Jungushmore</li></value>
+    <success>Always</success>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="AteRawFood" or defName="AteKibble" or defName="AteCorpse" or defName="AteRottenFood" or defName="AteInsectMeatDirect" or defName="AteInsectMeatAsIngredient") and not(nullifyingHediffs)]</xpath>
+    <value><nullifyingHediffs><li>PLPH_Jungushmore</li></nullifyingHediffs></value>
+    <success>Always</success>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+    <value>
+      <li Class="PhantomLimbsPhantoms.StatPart_NeoOrganMoveSpeed" />
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+    <value>
+      <li Class="PhantomLimbsPhantoms.StatPart_AnimalBody" />
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/StatDef[defName="ComfyTemperatureMin" or defName="ComfyTemperatureMax"]/parts</xpath>
+    <value>
+      <li Class="PhantomLimbsPhantoms.StatPart_AnimalBodyTemperature" />
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="Insulted" or defName="Slighted" or defName="InsultedMood") and nullifyingHediffs]/nullifyingHediffs</xpath>
+    <value><li>PLPH_Stoicline</li></value>
+    <success>Always</success>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="Insulted" or defName="Slighted" or defName="InsultedMood") and not(nullifyingHediffs)]</xpath>
+    <value><nullifyingHediffs><li>PLPH_Stoicline</li></nullifyingHediffs></value>
+    <success>Always</success>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="SoakingWet" or defName="ToxWater") and nullifyingHediffs]/nullifyingHediffs</xpath>
+    <value><li>PLPH_Voidorb</li></value>
+    <success>Always</success>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThoughtDef[(defName="SoakingWet" or defName="ToxWater") and not(nullifyingHediffs)]</xpath>
+    <value><nullifyingHediffs><li>PLPH_Voidorb</li></nullifyingHediffs></value>
+    <success>Always</success>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThoughtDef[defName="AteWithoutTable"]/nullifyingHediffs</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThoughtDef[defName="AteWithoutTable"]/nullifyingHediffs</xpath>
+      <value><li>PLPH_FloatingThroneInstalled</li></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThoughtDef[defName="AteWithoutTable"]</xpath>
+      <value><nullifyingHediffs><li>PLPH_FloatingThroneInstalled</li></nullifyingHediffs></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationInsert">
+    <xpath>Defs/ThinkTreeDef[defName="Animal"]/thinkRoot/subNodes/li[@Class="ThinkNode_QueuedJob"]</xpath>
+    <order>Append</order>
+    <value>
+      <li Class="PhantomLimbsPhantoms.ThinkNode_ConditionalMemecedeHost">
+        <subNodes>
+          <li Class="ThinkNode_ConditionalDrafted">
+            <subNodes>
+              <li Class="ThinkNode_Tagger">
+                <tagToGive>DraftedOrder</tagToGive>
+                <subNodes>
+                  <li Class="JobGiver_MoveToStandable" />
+                  <li Class="JobGiver_Orders" />
+                </subNodes>
+              </li>
+            </subNodes>
+          </li>
+        </subNodes>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

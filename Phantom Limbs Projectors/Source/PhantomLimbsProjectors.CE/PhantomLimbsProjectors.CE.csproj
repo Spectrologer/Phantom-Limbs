@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net472</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>PhantomLimbsProjectors.CE</RootNamespace>
+    <AssemblyName>PhantomLimbsProjectors.CE</AssemblyName>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ModRoot>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Phantom Limbs Projectors</ModRoot>
+    <RimWorldManaged>C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldManaged>
+    <HarmonyRoot>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2009463077</HarmonyRoot>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <OutputPath>$(ModRoot)\1.7\CE\Assemblies\</OutputPath>
+    <HarmonyDll>$(HarmonyRoot)\1.7\Assemblies\0Harmony.dll</HarmonyDll>
+    <CombatExtendedDll>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2890901044\Assemblies\CombatExtended.dll</CombatExtendedDll>
+    <PhantomLimbsProjectorsDll>$(ModRoot)\1.7\Assemblies\PhantomLimbsProjectors.dll</PhantomLimbsProjectorsDll>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net472'">
+    <OutputPath>$(ModRoot)\1.6\CE\Assemblies\</OutputPath>
+    <HarmonyDll>$(HarmonyRoot)\1.6\Assemblies\0Harmony.dll</HarmonyDll>
+    <CombatExtendedDll>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3792325789\1.6\Source\ApexMechanoids_CombatExtended\RefAssemblies\CombatExtended.dll</CombatExtendedDll>
+    <PhantomLimbsProjectorsDll>$(ModRoot)\1.6\Assemblies\PhantomLimbsProjectors.dll</PhantomLimbsProjectorsDll>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldManaged)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="PhantomLimbsProjectors">
+      <HintPath>$(PhantomLimbsProjectorsDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="CombatExtended">
+      <HintPath>$(CombatExtendedDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

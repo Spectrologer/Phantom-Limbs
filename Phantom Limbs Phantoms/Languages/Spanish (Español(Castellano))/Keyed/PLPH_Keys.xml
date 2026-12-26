@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>Sangre fantasma</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>La capacidad única de este Fantasma para visualizar su interior le ha permitido secuestrar las arquitas del sanguífago. Tu Proyector {PAWN_labelShort} ahora tiene sangre fantasma. Sus guanteletes de jade y sus armas manifestadas ya no funcionan y, una vez que se forme su cuerpo fantasma, ya no podrá recibir ninguna prótesis ni implante que no quepa en su cabeza o en su cráneo; pero mientras su cabeza sobreviva, podrá crear órganos fantasma. Su nueva combinación de control psíquico y explotación de la tecnología arquita le otorga un poder de distorsión de la realidad hiperlocal. Nunca podrá ser un sanguífago.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>Cuerpo físico perdido</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort} ha perdido su cuerpo físico. Asegúrate de mantener su psifoco y de proteger su cabeza, o podría morir.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>Cuerpo fantasma desvaneciéndose.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>Gestiona tu psifoco para mantener con vida a este personaje. Desactiva la psirregeneración o empieza a meditar.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>Generación de neoórganos</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>Gestiona los neoórganos. El Fantasma tiene el potencial de controlar todo lo que hay dentro de los límites de su cuerpo. Empieza este proceso ideando nuevos órganos. Lleva unas horas, mientras el fantasma imagina su forma y su función.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>Órganos: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>Próxima extracción en {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>Ya tiene {0} órganos.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>Requiere un cuerpo fantasma.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>Cultivar</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>Extraer</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>Listo en {0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>Cultiva este órgano. Requiere tres horas de meditación sobre el concepto y después sobre los mecanismos de su funcionamiento.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>Ya está cultivando {0}.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>Cancelar</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>Instalado</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>Cultivando {0}: {1}. Avanza mientras medita.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>(cultivando {0})</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort} ha cultivado: {1}.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>Marca en el mapa a los personajes ocultos.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>Neoórganos</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>Coste de psifoco: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>Requiere {0} de psifoco.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>No hay ninguna red eléctrica al alcance. El conducto más cercano está marcado.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>No hay ninguna red eléctrica en este mapa.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0} ha quedado desactivado.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>No hay rasgos que copiar.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>No está sangrando.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort} ahora es su propio asesino.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>El psifoco ya está al máximo.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>Vacío, y no hay calentamiento neural que liberar.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>Permitir prótesis en cualquier parte de los Fantasmas</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>Si está activado, los Fantasmas pueden recibir prótesis, partes del cuerpo naturales e implantes en cualquier parte del cuerpo, no solo en la cabeza.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>Modo simple</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>Si está activado, los Fantasmas no pueden cultivar neoórganos y no obtienen Descorchar cuerpo. La proyección de órganos y miembros y el cuerpo fantasma no cambian.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>Iconos vanilla para los órganos</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>Si está activado, los neoórganos, sus habilidades y el botón de generación de órganos usan iconos vanilla teñidos en lugar de los dibujados.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>Órganos instalados</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>Órganos</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>Vacío</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>Te hace más resistente.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>Elimina la necesidad de dormir. Hay que rotarlo por seguridad.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>Inmune a las sobredosis.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>Tus acciones nunca molestan a nadie.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>Visión mejorada, protección ocular y protección de la cabeza.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>Inmune a la edad, el veneno y las enfermedades. Hace que estar contigo sea molesto.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>Hace que la comida sepa mejor y alimente más.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>La ropa sienta y protege mejor.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>Almacena psifoco para usarlo más tarde. Libera calentamiento.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>Bonificaciones universales a las estadísticas con buen estado de ánimo.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>Sé más grande, golpea más fuerte.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>Inmune al tambaleo.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>Botón del pánico.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>Protección espacial.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>Inmune a los insultos.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>Oye a cualquiera en el mapa.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>Desactiva el mayor consumidor de energía de una red. Cuesta calentamiento neural igual al consumo del dispositivo desactivado.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>Obtén un rasgo de un personaje objetivo.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>Escupe ácido, espuma ignífuga y fuego, una vez al día.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>Detiene el sangrado, una vez al día.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>Salta a cambio de psifoco.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>Conviértete en tu asesino.</PLPH_Summary_Memecede>
+
+</LanguageData>

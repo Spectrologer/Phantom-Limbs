@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>Phantomblut</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>Die einzigartige Fähigkeit dieses Phantoms, sein Inneres zu visualisieren, hat es ihm ermöglicht, die Architen der Sanguophagen zu kapern. Dein Projektor {PAWN_labelShort} hat nun Phantomblut. Jade-Panzerhandschuhe und manifestierte Waffen funktionieren nicht mehr, und sobald sich der Phantomkörper bildet, können keine Prothesen oder Implantate mehr eingesetzt werden, die nicht auf den Kopf oder in den Schädel passen. Doch solange der Kopf überlebt, können Phantomorgane erschaffen werden. Die neue Kombination aus mentaler Kontrolle und der Ausnutzung von Architen-Technologie verleiht hyperlokale Macht, die Realität zu verbiegen. Es kann niemals ein Sanguophage werden.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>Physischer Körper verloren</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort} hat den physischen Körper verloren. Halte den Psyfokus aufrecht und schütze den Kopf, sonst droht der Tod.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>Phantomkörper verblasst.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>Verwalte den Psyfokus, um diese Person am Leben zu halten. Schalte die Psy-Regeneration aus oder beginne zu meditieren.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>Neo-Organ-Erzeugung</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>Neo-Organe verwalten. Das Phantom hat das Potenzial, alles innerhalb der Grenzen seines Körpers zu kontrollieren. Beginne diesen Prozess, indem du Ideen für neue Organe sammelst. Dauert einige Stunden, während sich das Phantom deren Form und Funktion vorstellt.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>Organe: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>Nächste Entfernung in {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>Hat bereits {0} Organe.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>Benötigt einen Phantomkörper.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>Züchten</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>Entfernen</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>Bereit in {0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>Dieses Organ züchten. Dauert drei Stunden Meditation über das Konzept und anschließend über die Mechanismen seiner Funktion.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>Züchtet bereits: {0}.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>Abbrechen</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>Eingesetzt</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>Züchte {0}: {1}. Fortschritt während der Meditation.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>(züchtet {0})</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort} hat ein Organ gezüchtet: {1}.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>Verborgene Personen auf der Karte markieren.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>Neo-Organe</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>Psyfokuskosten: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>Benötigt {0} Psyfokus.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>Kein Stromnetz in Reichweite. Die nächste Stromleitung ist markiert.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>Kein Stromnetz auf dieser Karte.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0} wurde ausgeschaltet.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>Keine Merkmale zum Kopieren.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>Blutet nicht.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort} ist jetzt der eigene Mörder.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>Der Psyfokus ist bereits voll.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>Leer, und es gibt keine Neuralhitze zum Ablassen.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>Prothesen überall bei Phantomen erlauben</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>Wenn aktiv, können Phantome Prothesen, natürliche Körperteile und Implantate an jedem Körperteil erhalten, nicht nur im Kopf.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>Einfacher Modus</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>Wenn aktiv, können Phantome keine Neo-Organe züchten und erhalten keinen Körperauswurf. Organ- und Gliedmaßenprojektion sowie der Phantomkörper bleiben unverändert.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>Vanilla-Organsymbole</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>Wenn aktiv, verwenden Neo-Organe, ihre Fähigkeiten und die Schaltfläche zur Organerzeugung eingefärbte Vanilla-Symbole statt der gezeichneten.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>Eingesetzte Organe</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>Organe</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>Leer</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>Macht dich zäher.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>Entfernt das Schlafbedürfnis. Sollte zur Sicherheit regelmäßig ausgetauscht werden.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>Immun gegen Überdosen.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>Deine Taten verärgern niemanden.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>Verbesserte Sicht, Augenschutz und Kopfschutz.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>Immun gegen Alterung, Gift und Krankheiten. Macht dich anstrengend im Umgang.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>Lässt Essen besser schmecken und nahrhafter wirken.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>Kleidung fühlt sich besser an und schützt besser.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>Speichert Psyfokus für später. Lässt Hitze ab.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>Universelle Wertboni bei guter Stimmung.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>Sei größer, schlag härter zu.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>Immun gegen Taumeln.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>Panikknopf.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>Weltraumschutz.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>Immun gegen Beleidigungen.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>Höre jeden auf der Karte.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>Schaltet den stärksten Stromverbraucher eines Netzes aus. Kostet Neuralhitze in Höhe des Stromverbrauchs des ausgeschalteten Geräts.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>Erhalte ein Merkmal von einer Zielperson.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>Spucke Säure, Löschschaum und Feuer, einmal pro Tag.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>Stoppt Blutungen, einmal pro Tag.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>Springe gegen Psyfokus.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>Werde zu deinem Mörder.</PLPH_Summary_Memecede>
+
+</LanguageData>

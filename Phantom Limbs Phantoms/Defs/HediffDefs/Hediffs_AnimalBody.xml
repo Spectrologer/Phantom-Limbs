@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef>
+    <defName>PLPH_AnimalBody</defName>
+    <label>host body</label>
+    <description>Inhabiting an animal corpse. Take control of a large animal. Insert your head into an open cavity in the corpse, and puppeteer its nervous system with yours. If the corpse is destroyed while it is being inhabited, the Phantom will enter into a psychic coma.</description>
+    <hediffClass>PhantomLimbsPhantoms.Hediff_AnimalBody</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <forceRenderTreeRecache>true</forceRenderTreeRecache>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <compClass>PhantomLimbsPhantoms.HediffComp_AnimalVerbs</compClass>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <WorkSpeedGlobal>0.6</WorkSpeedGlobal>
+        </statFactors>
+      </li>
+    </stages>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.AnimalBodyExtension">
+        <tint>(0.88, 0.78, 1)</tint>
+        <damageFactorByLevel><li>1.0</li><li>1.2</li><li>1.3</li><li>1.4</li><li>1.5</li><li>1.6</li></damageFactorByLevel>
+        <speedFactorByLevel><li>1.0</li><li>1.10</li><li>1.15</li><li>1.20</li><li>1.25</li><li>1.30</li></speedFactorByLevel>
+        <ejectHeadDamage>8~15</ejectHeadDamage>
+        <ejectBrainDamageChance>0.35</ejectBrainDamageChance>
+        <ejectBrainDamage>2~6</ejectBrainDamage>
+        <ejectBloodLoss>0.35~0.5</ejectBloodLoss>
+        <ejectBloodLossBodySize>1~4</ejectBloodLossBodySize>
+        <destroyedRemainsFraction>0.15~0.3</destroyedRemainsFraction>
+        <attachTicks>5000</attachTicks>
+        <detachTicks>2500</detachTicks>
+        <pullTicks>180</pullTicks>
+        <attachEffecter>MeatExplosion</attachEffecter>
+        <attachBloodFilth>4</attachBloodFilth>
+        <hostTendDelayTicks>300</hostTendDelayTicks>
+        <hostTendQuality>0.5</hostTendQuality>
+        <hostTendPsyfocus>0.01</hostTendPsyfocus>
+        <hostClotTicks>2500</hostClotTicks>
+        <hostBloodLossPerDamage>0.01</hostBloodLossPerDamage>
+        <defaultSouthFraction>(0, 0.22)</defaultSouthFraction>
+        <defaultEastFraction>(0.30, 0.15)</defaultEastFraction>
+        <defaultNorthFraction>(0, 0.22)</defaultNorthFraction>
+        <hostPartEquivalents>
+          <li><part>MechanicalLeg</part><sameAs>Leg</sameAs></li>
+          <li><part>InsectLeg</part><sameAs>Leg</sameAs></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><part>SmallMechanicalLeg</part><sameAs>Leg</sameAs></li>
+          <li><part>MechanicalArm</part><sameAs>Arm</sameAs></li>
+          <li><part>MechanicalHand</part><sameAs>Hand</sameAs></li>
+          <li><part>MechanicalFoot</part><sameAs>Foot</sameAs></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><part>SmallMechanicalFoot</part><sameAs>Foot</sameAs></li>
+          <li><part>Paw</part><sameAs>Foot</sameAs></li>
+          <li><part>Hoof</part><sameAs>Foot</sameAs></li>
+          <li><part>FrontClaw</part><sameAs>Hand</sameAs></li>
+          <li><part>RearClaw</part><sameAs>Foot</sameAs></li>
+          <li><part>InsectHeart</part><sameAs>Heart</sameAs></li>
+          <li><part>SightSensor</part><sameAs>Eye</sameAs></li>
+          <li><part>HearingSensor</part><sameAs>Ear</sameAs></li>
+        </hostPartEquivalents>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_InhabitedBody</defName>
+    <label>inhabited body</label>
+    <description>This body is inhabited by a Phantom.</description>
+    <hediffClass>PhantomLimbsPhantoms.Hediff_InhabitedBody</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_PassiveTending</defName>
+    <label>passive tending</label>
+    <description>Inhabited corpses are tended passively with psyfocus regen and cannot be tended otherwise.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_OverclockedHost</defName>
+    <label>overclocked</label>
+    <description>This body is being pushed beyond its natural limits by the inhabiting Phantom. Higher melee damage, attack speed, hit chance, accuracy and move speed, by psylink level.</description>
+    <hediffClass>PhantomLimbsPhantoms.Hediff_OverclockedHost</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_OverclockedCorpse</defName>
+    <label>overclocked corpse</label>
+    <description>Host body overclocked. Higher melee damage, attack speed, hit chance, accuracy and move speed, by psylink level. Ends after an hour or on leaving the body.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <maxSeverity>6</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.5</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.85</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.85</RangedCooldownFactor>
+          <AimingDelayFactor>0.85</AimingDelayFactor>
+          <MoveSpeed>1.25</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>2</MeleeHitChance>
+          <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>2</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.6</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.8</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.8</RangedCooldownFactor>
+          <AimingDelayFactor>0.8</AimingDelayFactor>
+          <MoveSpeed>1.3</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>3</MeleeHitChance>
+          <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>3</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.7</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.75</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.75</RangedCooldownFactor>
+          <AimingDelayFactor>0.75</AimingDelayFactor>
+          <MoveSpeed>1.35</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>4</MeleeHitChance>
+          <ShootingAccuracyPawn>4</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>4</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.8</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.7</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.7</RangedCooldownFactor>
+          <AimingDelayFactor>0.7</AimingDelayFactor>
+          <MoveSpeed>1.4</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>5</MeleeHitChance>
+          <ShootingAccuracyPawn>5</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>5</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>1.9</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.65</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.65</RangedCooldownFactor>
+          <AimingDelayFactor>0.65</AimingDelayFactor>
+          <MoveSpeed>1.45</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>6</MeleeHitChance>
+          <ShootingAccuracyPawn>6</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>6</minSeverity>
+        <statFactors>
+          <MeleeDamageFactor>2</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.6</MeleeCooldownFactor>
+          <RangedCooldownFactor>0.6</RangedCooldownFactor>
+          <AimingDelayFactor>0.6</AimingDelayFactor>
+          <MoveSpeed>1.5</MoveSpeed>
+        </statFactors>
+        <statOffsets>
+          <MeleeHitChance>7</MeleeHitChance>
+          <ShootingAccuracyPawn>7</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_PsychicComa</defName>
+    <label>psychic coma</label>
+    <description>Ripped out of a destroyed animal body. Unconscious until the nervous system recovers.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(150,70,220)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>30000~60000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

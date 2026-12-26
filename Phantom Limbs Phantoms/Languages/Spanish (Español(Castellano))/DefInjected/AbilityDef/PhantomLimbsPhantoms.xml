@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Desactiva el dispositivo que más energía consume en la red eléctrica más cercana. Cuesta calentamiento neural igual a su consumo.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Copia un rasgo del personaje tocado. Sustituye al rasgo copiado la última vez.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Detiene el sangrado de las peores heridas.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>salto sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Contrae y expande rápidamente tu cuerpo para saltar a un lugar lejano.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>saltar</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>jade lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Recarga el psifoco desde tu jade lung o, si está vacío, libera en él calentamiento neural.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>escupir ácido</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>Escupe ácido sobre una zona.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>escupir fuego</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>Escupe bilis ardiente en línea recta.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>escupir agua</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>Escupe un líquido ignífugo sobre una zona.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>descorchar cuerpo</PLPH_PopBody.label>
+  <PLPH_PopBody.description>Lanza tu cabeza y tu médula espinal fuera de tu cuerpo, a cualquier distancia dentro de 20 casillas. Con fuerza suficiente para atravesar muros, abrir puertas e incapacitar a cuantas personas se interpongan. Puede causar daño cerebral según la distancia, los obstáculos y tu nivel de psifoco; sin embargo, esto se puede evitar por completo llevando casco...\n\nAunque pueda parecer absurdo y horrible, es la forma más fácil de quitarle a un Fantasma la carne sobrante, y no es nada comparado con la promesa de libertad psíquica de un cuerpo fantasma. Siempre puedes usar la habilidad en el sitio para desprenderte de tu cuerpo de una forma más digna, sin riesgo de daño cerebral ni del sistema nervioso central.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>descorchar cuerpo</PLPH_PopBody.verbProperties.label>
+</LanguageData>

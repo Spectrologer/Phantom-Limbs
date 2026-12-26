@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>manifester une arme de mêlée</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>Projette une arme psychique depuis votre gantelet. Coûte de l&apos;entretien psychique, ainsi que de la concentration, de l&apos;échauffement et du sang pour l&apos;utiliser. Débloquez de nouvelles armes avec les paliers de recherche et les niveaux de lien psychique.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>manifester une arme à distance</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>Projette de minuscules cailloux de jade depuis l&apos;index de votre gantelet par la force psychique. Faire un pistolet avec ses doigts, c&apos;est tout naturel. Coûte de l&apos;entretien psychique, ainsi que de la concentration, de l&apos;échauffement et du sang pour tirer. Débloquez de nouveaux styles de tir avec les paliers de recherche et les niveaux de lien psychique.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>canon jeno</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>Concentrez la puissance psychique dans votre gantelet et tirez-le sur une cible. Coûte beaucoup de concentration, d&apos;échauffement et de sang. Puissance variable selon le niveau de lien psychique, avec un maximum au niveau 5. Le gantelet explose à l&apos;impact. La plupart des gens le font par accident la première fois.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>grenade soma</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>Brûlez de la nourriture, de la concentration et du sang pour tirer une masse de liquide condensé sur une cible. À peu près aussi puissante qu&apos;une grenade à fragmentation, mais n&apos;inflige que des dégâts contondants ou d&apos;écrasement. La zone reste mouillée. Nécessite deux gantelets animés et un Projecteur bien nourri. Ça fait beaucoup de liquide.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>tirer au canon à main</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>Allumez le bassin et tirez un boulet sur une cible. Utilise de la poudre et un boulet de l&apos;inventaire. Le recul projette le tireur en arrière. Une faible compétence de tir signifie plus de ratés, de brûlures et de retours de flamme.</PLP_FireHandCannon.description>
+</LanguageData>

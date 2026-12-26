@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>近接武器を具現化</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>ガントレットからサイキック武器を投影します.サイキックな維持コストに加え,使用ごとにフォーカス,ヒート,血液を消費します.段階的な研究とサイリンクレベルで新しい武器が解放されます.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>遠距離武器を具現化</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>ガントレットの人差し指から,サイキックの力で小さなヒスイの礫を撃ち出します.指鉄砲を作るのはごく自然なことに感じられます.サイキックな維持コストに加え,射撃ごとにフォーカス,ヒート,血液を消費します.段階的な研究とサイリンクレベルで新しい射撃スタイルが解放されます.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>ジェノ砲</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>ガントレットにサイキックの力を集中させ,標的に向けて発射します.大量のフォーカス,ヒート,血液を消費します.威力はサイリンクレベルによって変わり,レベル5で最大になります.ガントレットは着弾時に爆発します.ほとんどの人は初めてのとき,うっかりこれをやってしまいます.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>ソーマグレネード</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>食事,フォーカス,血液を燃やし,凝縮した液体の塊を標的に向けて放ちます.手榴弾と同程度の威力ですが,鈍器または粉砕ダメージしか与えません.範囲は濡れたままになります.動かせるガントレット2つと,満腹のプロジェクターが必要です.かなりの量の液体です.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>ハンドキャノン発射</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>鉢に点火し,標的に向けて弾を発射します.所持品の火薬と弾を使用します.反動で射手は後ろに吹き飛ばされます.射撃技能が低いほど,不発,焦げ,暴発が増えます.</PLP_FireHandCannon.description>
+</LanguageData>

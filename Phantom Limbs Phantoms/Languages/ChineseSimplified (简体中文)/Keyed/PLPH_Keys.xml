@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>幻影之血</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>这名幻影者能将自己的体内可视化，这项独特的能力让其劫持了赫血种的超凡微械。你的投射者{PAWN_labelShort}现在拥有幻影之血。其翡翠护手和显化武器不再起作用；一旦幻影躯体成形，便再也无法接受任何无法装在头上或装进头骨里的假体或植入物。但只要头部尚存，其就能创造幻影器官。心灵控制与对超凡科技的利用相结合，赋予了其超局部的现实扭曲之力。其永远无法成为赫血种。</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>失去肉身</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort}失去了肉身。务必维持其精神力并保护其头部，否则其可能会死亡。</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>幻影躯体正在消褪。</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>管理好精神力以保住此人的性命。关闭心灵再生，或开始冥想。</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>新器官生成</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>管理新器官。幻影者有潜力掌控自己身体边界内的一切。从构思新器官开始这个过程。幻影者想象器官的形态与功能需要几个小时。</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>器官：{0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>下次移除：{0}后</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>已拥有{0}个器官。</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>需要幻影躯体。</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>生长</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>移除</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>{0}后就绪</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>生长此器官。需要冥想三个小时，先构思其概念，再构思其运作机制。</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>已在生长{0}。</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>取消</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>已安装</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>正在生长{0}：{1}。冥想时推进。</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>（生长中：{0}）</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort}长出了{1}。</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>在地图上标出隐藏的人物。</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>新器官</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>精神力消耗：{0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>需要{0}精神力。</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>可及范围内没有电网。已标出最近的导线。</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>此地图上没有电网。</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0}已被瘫痪。</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>没有可复制的特性。</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>没有在流血。</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort}现在成了杀死自己的那个人。</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>精神力已满。</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>已空，且没有可排出的心灵熵。</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>允许幻影者在任何部位安装假体</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>启用时，幻影者可以在任何身体部位接受假体、天然身体部件和植入物，而不只限于头部。</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>简易模式</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>启用时，幻影者无法生长新器官，也不会获得弹出躯体。器官和肢体投射以及幻影躯体不受影响。</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>原版器官图标</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>启用时，新器官、其能力和器官生成按钮使用着色的原版图标，而非手绘图标。</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>已安装的器官</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>器官</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>空</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>让你更耐打。</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>不再需要睡眠。为安全起见需要定期换掉。</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>免疫过量服用。</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>你的所作所为永远不会惹人不快。</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>增强视力，保护眼睛和头部。</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>免疫衰老、毒素和疾病。让你很招人烦。</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>让食物更美味、更管饱。</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>衣物穿着更舒适、防护更好。</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>储存精神力以备后用。倾泻心灵熵。</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>心情好时获得全面属性加成。</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>体型更大，打得更狠。</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>免疫踉跄。</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>紧急按钮。</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>太空防护。</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>免疫侮辱。</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>听见地图上的任何人。</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>瘫痪电网上耗电最多的设备。消耗与被瘫痪设备耗电量相等的心灵熵。</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>从目标人物身上获得一个特性。</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>喷吐酸液、灭火泡沫和火焰，每天各一次。</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>止血，每天一次。</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>消耗精神力跳跃。</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>变成杀死你的人。</PLPH_Summary_Memecede>
+
+</LanguageData>

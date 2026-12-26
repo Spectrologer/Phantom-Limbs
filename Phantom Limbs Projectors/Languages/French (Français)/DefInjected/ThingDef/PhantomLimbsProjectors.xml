@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>grenade soma</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>canon à main</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Un bassin posé sur une griffe de bois qui remplace une main. Bourrez-le de poudre et d&apos;un boulet, allumez, et visez.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>boulet de canon à main</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>Une bille d&apos;acier avec sa propre charge de poudre. Munitions pour le canon à main.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>boulet de canon</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>gantelet de jade</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Une main de jade. Peut être installée sur n&apos;importe qui, mais elle est inutile chez tous sauf un Projecteur, qui peut l&apos;animer et s&apos;en servir pour mieux contrôler l&apos;énergie psychique.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>projecteur psy</PLP_Projector.label>
+  <PLP_Projector.description>Des lunettes de jade. Leur face interne est sertie de miroirs internes et d&apos;aiguilles qui trépanent tout juste l&apos;os. Une fois en place, elles projettent un fantôme à la place de tout membre ou partie perdu.\n\nElles ne peuvent plus être retirées. Les retirer tue le porteur.</PLP_Projector.description>
+  <PLP_BodyCage.label>cage corporelle</PLP_BodyCage.label>
+  <PLP_BodyCage.description>Plaques, fils ou autres matériaux assemblés en cage autour du corps. Chacune est unique. Permet au porteur de répartir l&apos;échauffement psychique dans tout son corps pour le dissiper, et d&apos;en contenir davantage. Difficile à enfiler, et n&apos;offre pas autant de protection que d&apos;autres armures de plates. Sa nature exposée la rend plus vulnérable aux attaques perforantes, mais associée à un casque psychique, cette menace est quelque peu atténuée.</PLP_BodyCage.description>
+  <PLP_Helmet.label>casque fantôme</PLP_Helmet.label>
+  <PLP_Helmet.description>Plaques, fils ou autres matériaux assemblés en cage autour du crâne. Chacun est unique. Pour un porteur doté d&apos;un projecteur psy, un coup qui toucherait la tête ou le torse peut être dévié vers un membre, d&apos;autant plus souvent que le casque est bien fait.</PLP_Helmet.description>
+  <PLP_Mask.label>masque fantôme</PLP_Mask.label>
+  <PLP_Mask.description>Un masque rigide de métal et de jade aux miroirs internes, qui stabilise un projecteur psy et réduit l&apos;entretien des fantômes. Meilleure qualité, effet plus fort.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>ikwa psychique</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>Ikwa manifesté. Perforant. Ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe quand il quitte la main ou quand le porteur ne peut plus payer.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>tête</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>marteau psychique</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>Marteau manifesté. Écrasant. Ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe quand il quitte la main ou quand le porteur ne peut plus payer.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>tête</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>labrys psychique</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>Labrys manifesté. Tranchant. Ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe quand il quitte la main ou quand le porteur ne peut plus payer.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>tranchant</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>épée mono-moléculaire psychique</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>Épée mono-moléculaire manifestée. Tranchante et perforante. Ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe quand elle quitte la main ou quand le porteur ne peut plus payer.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>poignée</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>pointe</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>tranchant</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>grand chakram</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>Chakram manifesté. Tranchant. Lourd et lent. Ignore l&apos;armure. Chaque coup coûte un peu de concentration psychique. Se dissipe quand il quitte la main ou quand le porteur ne peut plus payer.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>poignée</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>tête</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>pistolet-doigt</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>Un pistolet-doigt : un doigt pointé vers une cible, qui tire des traits de force manifestée ignorant l&apos;armure, à la moitié de la portée d&apos;un pistolet. Chaque tir coûte de la concentration psychique, beaucoup d&apos;échauffement neuronal et une goutte de sang. Il se dissipe quand son porteur ne peut plus payer, ou quand il quitte sa main. Il évolue avec le lien psychique du porteur : un piètre pistolet au niveau 1, une rafale de trois coups au niveau 3, les traits d&apos;un fusil à charge au niveau 5. Faire un pistolet avec ses doigts, c&apos;est tout naturel.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>main</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>pistolet-doigt (rafale)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>Un pistolet-doigt avec un lien psychique de niveau 3 : trois traits de force manifestée en rafale, ignorant l&apos;armure, à la moitié de la portée d&apos;un pistolet. Chaque tir coûte de la concentration psychique, beaucoup d&apos;échauffement neuronal et une goutte de sang. Il se dissipe quand son porteur ne peut plus payer, ou quand il quitte sa main. Le recul est imaginaire, mais bien réel.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>main</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>pistolet-doigt (chevrotine)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>Un pistolet-doigt avec un lien psychique de niveau 3 : une seule gerbe lourde de force manifestée, ignorant l&apos;armure, à bout portant uniquement. Chaque tir coûte de la concentration psychique, beaucoup d&apos;échauffement neuronal et une goutte de sang. Il se dissipe quand son porteur ne peut plus payer, ou quand il quitte sa main. Le Projecteur doit mimer la forme d&apos;un fusil à pompe, il faut donc deux gantelets pour l&apos;utiliser.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>main</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>pistolet-doigt (chargé)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>Un pistolet-doigt avec un lien psychique de niveau 4 : un seul trait lourd de force manifestée à longue portée, ignorant l&apos;armure, après une longue visée. Chaque tir coûte de la concentration psychique, beaucoup d&apos;échauffement neuronal et une goutte de sang. Il se dissipe quand son porteur ne peut plus payer, ou quand il quitte sa main. Le Projecteur doit mimer la forme d&apos;un fusil, il faut donc deux gantelets pour l&apos;utiliser.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>main</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>pistolet-doigt (tempête)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>Un pistolet-doigt avec un lien psychique de niveau 5 : vingt traits faibles de force manifestée en une longue rafale, ignorant l&apos;armure. Chaque tir coûte de la concentration psychique, de l&apos;échauffement neuronal et du sang, un peu de chaque. Se dissipe quand son porteur ne peut plus payer, ou quand il quitte sa main. Le Projecteur doit mimer la forme d&apos;une minigun, il faut donc deux gantelets pour l&apos;utiliser.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>main</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>trait de pistolet-doigt</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>trait de doigt chargé</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>gerbe de pistolet-doigt</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>étincelle de pistolet-doigt</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>tir de canon jeno</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>tir de canon jeno</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>tir de canon jeno</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

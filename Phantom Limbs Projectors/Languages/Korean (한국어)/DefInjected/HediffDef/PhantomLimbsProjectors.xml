@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_HandCannon.label>손 대포</PLP_HandCannon.label>
+  <PLP_HandCannon.description>의수 위에 씌운 대야입니다. 때리고 탄을 쏘는 데는 그럭저럭 쓸 만하지만, 다른 일에는 영 형편없습니다.</PLP_HandCannon.description>
+  <PLP_HandCannon.labelNoun>손 대포</PLP_HandCannon.labelNoun>
+  <PLP_FocusAiming.label>조준 집중</PLP_FocusAiming.label>
+  <PLP_FocusAiming.description>조준을 위해 비축한 초집중입니다. 사격 조준이 빨라지고 근접 공격 후 더 빨리 회복합니다. 초집중이 높아진 유지비 선보다 위에 있는 동안에만 적용됩니다.</PLP_FocusAiming.description>
+  <PLP_FocusAiming.stages.0.label>결핍</PLP_FocusAiming.stages.0.label>
+  <PLP_FocusReloads.label>재장전 집중</PLP_FocusReloads.label>
+  <PLP_FocusReloads.description>사격 사이를 위해 비축한 초집중입니다. 원거리 무기가 더 빨리 다시 준비되고, 근접 공격은 더 강하게 들어갑니다. 초집중이 높아진 유지비 선보다 위에 있는 동안에만 적용됩니다.</PLP_FocusReloads.description>
+  <PLP_FocusReloads.stages.0.label>결핍</PLP_FocusReloads.stages.0.label>
+  <PLP_FocusAccuracy.label>명중 집중</PLP_FocusAccuracy.label>
+  <PLP_FocusAccuracy.description>명중 자체를 위해 비축한 초집중입니다. 사격과 근접 공격이 더 자주 명중합니다. 초집중이 높아진 유지비 선보다 위에 있는 동안에만 적용됩니다.</PLP_FocusAccuracy.description>
+  <PLP_FocusAccuracy.stages.0.label>결핍</PLP_FocusAccuracy.stages.0.label>
+  <PLP_FocusRange.label>사거리 집중</PLP_FocusRange.label>
+  <PLP_FocusRange.description>거리를 위해 비축한 초집중입니다. 원거리 무기의 사거리가 늘어나고, 근접 무기 사용자는 더 빨리 달립니다. 초집중이 높아진 유지비 선보다 위에 있는 동안에만 적용됩니다.</PLP_FocusRange.description>
+  <PLP_FocusRange.stages.0.label>결핍</PLP_FocusRange.stages.0.label>
+  <PLP_JadeGauntlet.label>비취옥 건틀릿</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>손가락 마디마다 맞물린 고리 두 개가 달린 비취옥 손입니다. 누구에게나 이식할 수 있지만 투영자가 아니면 축 늘어져 있습니다. 투영자는 이것을 움직여 정신 에너지를 빚어내는 데 쓸 수 있습니다.</PLP_JadeGauntlet.description>
+  <PLP_JadeGauntlet.labelNoun>비취옥 건틀릿</PLP_JadeGauntlet.labelNoun>
+  <PLP_JadeGauntlet.stages.0.label>늘어짐</PLP_JadeGauntlet.stages.0.label>
+  <PLP_JadeGauntlet.stages.1.label>약함</PLP_JadeGauntlet.stages.1.label>
+  <PLP_JadeGauntlet.stages.2.label>약함</PLP_JadeGauntlet.stages.2.label>
+  <PLP_JadeGauntlet.stages.3.label>약함</PLP_JadeGauntlet.stages.3.label>
+  <PLP_JadeGauntlet.stages.4.label>작동</PLP_JadeGauntlet.stages.4.label>
+  <PLP_JadeGauntlet.stages.5.label>작동</PLP_JadeGauntlet.stages.5.label>
+  <PLP_JadeGauntlet.stages.6.label>건강함</PLP_JadeGauntlet.stages.6.label>
+  <PLP_JadeGauntlet.stages.7.label>강함</PLP_JadeGauntlet.stages.7.label>
+  <PLP_Projector.label>정신 투영기</PLP_Projector.label>
+  <PLP_Projector.description>눈 위에 쓰는, 안쪽을 향한 거울이 달린 비취옥 고글입니다. 두개골을 살짝 뚫고 들어가 뇌의 회백질에 닿는 바늘이 달려 있습니다. 새로 시각화된 신경계 덕분에 초능력자는 잃은 팔다리나 부위 대신 환영을 투영할 수 있습니다. 착용자는 투영자가 되며, 그 투영은 초집중과 정신 감응력만큼만 안정적입니다.\n\n절대 벗겨지지 않습니다. 뜯겨 나가면 착용자도 함께 죽습니다.</PLP_Projector.description>
+  <PLP_Projector.labelNoun>정신 투영기</PLP_Projector.labelNoun>
+  <PLP_Manifestation.label>환영 팔다리</PLP_Manifestation.label>
+  <PLP_Manifestation.description>잃은 팔다리를 대신하는 투영체입니다. 부상을 입을 수 있습니다. 강도는 초집중과 정신 감응력에 따릅니다.</PLP_Manifestation.description>
+  <PLP_Manifestation.labelNoun>환영 팔다리</PLP_Manifestation.labelNoun>
+  <PLP_Manifestation.stages.0.label>사라짐</PLP_Manifestation.stages.0.label>
+  <PLP_Manifestation.stages.1.label>약함</PLP_Manifestation.stages.1.label>
+  <PLP_Manifestation.stages.2.label>약함</PLP_Manifestation.stages.2.label>
+  <PLP_Manifestation.stages.3.label>약함</PLP_Manifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>작동</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.5.label>작동</PLP_Manifestation.stages.5.label>
+  <PLP_Manifestation.stages.6.label>건강함</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.7.label>건강함</PLP_Manifestation.stages.7.label>
+  <PLP_Manifestation.stages.8.label>강함</PLP_Manifestation.stages.8.label>
+  <PLP_Manifestation.stages.9.label>강함</PLP_Manifestation.stages.9.label>
+  <PLP_Manifestation.stages.10.label>강함</PLP_Manifestation.stages.10.label>
+  <PLP_Manifestation.stages.11.label>강함</PLP_Manifestation.stages.11.label>
+  <PLP_Manifestation.stages.12.label>초현실</PLP_Manifestation.stages.12.label>
+  <PLP_Manifestation.stages.13.label>초현실</PLP_Manifestation.stages.13.label>
+  <PLP_EyeManifestation.label>환영 눈</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>잃은 눈을 대신하는 투영체입니다. 육체처럼 부상을 입을 수 있으며, 일부 팔다리보다 유지에 더 많은 집중이 듭니다.</PLP_EyeManifestation.description>
+  <PLP_EyeManifestation.labelNoun>환영 눈</PLP_EyeManifestation.labelNoun>
+  <PLP_EyeManifestation.stages.0.label>사라짐</PLP_EyeManifestation.stages.0.label>
+  <PLP_EyeManifestation.stages.1.label>약함</PLP_EyeManifestation.stages.1.label>
+  <PLP_EyeManifestation.stages.2.label>약함</PLP_EyeManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.3.label>약함</PLP_EyeManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>작동</PLP_EyeManifestation.stages.4.label>
+  <PLP_EyeManifestation.stages.5.label>작동</PLP_EyeManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>건강함</PLP_EyeManifestation.stages.6.label>
+  <PLP_EyeManifestation.stages.7.label>건강함</PLP_EyeManifestation.stages.7.label>
+  <PLP_EyeManifestation.stages.8.label>강함</PLP_EyeManifestation.stages.8.label>
+  <PLP_EyeManifestation.stages.9.label>강함</PLP_EyeManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.10.label>강함</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.11.label>강함</PLP_EyeManifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.12.label>초현실</PLP_EyeManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.13.label>초현실</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.label>환영 부위</PLP_PartManifestation.label>
+  <PLP_PartManifestation.description>잃은 신체 부위를 대신하는 투영체입니다. 부상을 입을 수 있습니다. 강도는 초집중과 정신 감응력에 따릅니다.</PLP_PartManifestation.description>
+  <PLP_PartManifestation.labelNoun>환영 부위</PLP_PartManifestation.labelNoun>
+  <PLP_PartManifestation.stages.0.label>사라짐</PLP_PartManifestation.stages.0.label>
+  <PLP_PartManifestation.stages.1.label>약함</PLP_PartManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.2.label>약함</PLP_PartManifestation.stages.2.label>
+  <PLP_PartManifestation.stages.3.label>약함</PLP_PartManifestation.stages.3.label>
+  <PLP_PartManifestation.stages.4.label>작동</PLP_PartManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.5.label>작동</PLP_PartManifestation.stages.5.label>
+  <PLP_PartManifestation.stages.6.label>건강함</PLP_PartManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.7.label>건강함</PLP_PartManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.8.label>강함</PLP_PartManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.9.label>강함</PLP_PartManifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>강함</PLP_PartManifestation.stages.10.label>
+  <PLP_PartManifestation.stages.11.label>강함</PLP_PartManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.12.label>초현실</PLP_PartManifestation.stages.12.label>
+  <PLP_PartManifestation.stages.13.label>초현실</PLP_PartManifestation.stages.13.label>
+  <PLP_FeatureManifestation.label>환영 소부위</PLP_FeatureManifestation.label>
+  <PLP_FeatureManifestation.description>잃은 작은 부위를 대신하는 투영체입니다. 육체처럼 부상을 입을 수 있으며 집중이 거의 들지 않습니다.</PLP_FeatureManifestation.description>
+  <PLP_FeatureManifestation.labelNoun>환영 소부위</PLP_FeatureManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.0.label>사라짐</PLP_FeatureManifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.1.label>약함</PLP_FeatureManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.2.label>약함</PLP_FeatureManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>약함</PLP_FeatureManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.4.label>작동</PLP_FeatureManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.5.label>작동</PLP_FeatureManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.6.label>건강함</PLP_FeatureManifestation.stages.6.label>
+  <PLP_FeatureManifestation.stages.7.label>건강함</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.8.label>강함</PLP_FeatureManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.9.label>강함</PLP_FeatureManifestation.stages.9.label>
+  <PLP_FeatureManifestation.stages.10.label>강함</PLP_FeatureManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.11.label>강함</PLP_FeatureManifestation.stages.11.label>
+  <PLP_FeatureManifestation.stages.12.label>초현실</PLP_FeatureManifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>초현실</PLP_FeatureManifestation.stages.13.label>
+  <PLP_OverlayManifestation.label>환영 덧씌움</PLP_OverlayManifestation.label>
+  <PLP_OverlayManifestation.description>정신 에너지로 강화된 보철물입니다. 이제 보철물에서 육체적 고통을 느끼지만 능률이 높아집니다. 다른 환영과 마찬가지로 유지비가 듭니다.</PLP_OverlayManifestation.description>
+  <PLP_OverlayManifestation.labelNoun>환영 덧씌움</PLP_OverlayManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.0.label>사라짐</PLP_OverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.1.label>약함</PLP_OverlayManifestation.stages.1.label>
+  <PLP_OverlayManifestation.stages.2.label>약함</PLP_OverlayManifestation.stages.2.label>
+  <PLP_OverlayManifestation.stages.3.label>약함</PLP_OverlayManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>작동</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>작동</PLP_OverlayManifestation.stages.5.label>
+  <PLP_OverlayManifestation.stages.6.label>건강함</PLP_OverlayManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.7.label>건강함</PLP_OverlayManifestation.stages.7.label>
+  <PLP_OverlayManifestation.stages.8.label>강함</PLP_OverlayManifestation.stages.8.label>
+  <PLP_OverlayManifestation.stages.9.label>강함</PLP_OverlayManifestation.stages.9.label>
+  <PLP_OverlayManifestation.stages.10.label>강함</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.stages.11.label>강함</PLP_OverlayManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>초현실</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.13.label>초현실</PLP_OverlayManifestation.stages.13.label>
+  <PLP_WeaponOverlayManifestation.label>환영 무기 덧씌움</PLP_WeaponOverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.description>투영자가 손에 든 무기에 덧씌운 환영입니다. 정신적 보조는 정신력 증폭 단계에 따라 커집니다. 유지비가 듭니다. 무기를 내려놓거나 소지자가 더 이상 투영자가 아니게 되는 순간 사라집니다.</PLP_WeaponOverlayManifestation.description>
+  <PLP_WeaponOverlayManifestation.labelNoun>환영 무기 덧씌움</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.0.label>사라짐</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>약함</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>약함</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>약함</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>작동</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>작동</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_WeaponOverlayManifestation.stages.6.label>건강함</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>건강함</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>강함</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>강함</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>강함</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>강함</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>초현실</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>초현실</PLP_WeaponOverlayManifestation.stages.13.label>
+</LanguageData>

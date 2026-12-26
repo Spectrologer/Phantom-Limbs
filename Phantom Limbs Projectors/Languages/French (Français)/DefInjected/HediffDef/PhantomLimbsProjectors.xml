@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_HandCannon.label>canon à main</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Un bassin placé sur une main prothétique. Se débrouille plutôt bien pour cogner et tirer des boulets, mais ne vaut rien pour le reste.</PLP_HandCannon.description>
+  <PLP_HandCannon.labelNoun>un canon à main</PLP_HandCannon.labelNoun>
+  <PLP_FocusAiming.label>visée focalisée</PLP_FocusAiming.label>
+  <PLP_FocusAiming.description>Une réserve de concentration psychique gardée pour viser. Les tirs sont alignés plus vite et les coups de mêlée récupèrent plus tôt. Ne s&apos;applique que tant que la concentration psychique reste au-dessus de la ligne d&apos;entretien relevée.</PLP_FocusAiming.description>
+  <PLP_FocusAiming.stages.0.label>affamé</PLP_FocusAiming.stages.0.label>
+  <PLP_FocusReloads.label>rechargements focalisés</PLP_FocusReloads.label>
+  <PLP_FocusReloads.description>Une réserve de concentration psychique gardée entre les tirs. Les armes à distance sont prêtes plus tôt, les coups de mêlée frappent plus fort. Ne s&apos;applique que tant que la concentration psychique reste au-dessus de la ligne d&apos;entretien relevée.</PLP_FocusReloads.description>
+  <PLP_FocusReloads.stages.0.label>affamé</PLP_FocusReloads.stages.0.label>
+  <PLP_FocusAccuracy.label>précision focalisée</PLP_FocusAccuracy.label>
+  <PLP_FocusAccuracy.description>Une réserve de concentration psychique gardée pour l&apos;impact lui-même. Les tirs et les coups de mêlée touchent plus souvent. Ne s&apos;applique que tant que la concentration psychique reste au-dessus de la ligne d&apos;entretien relevée.</PLP_FocusAccuracy.description>
+  <PLP_FocusAccuracy.stages.0.label>affamé</PLP_FocusAccuracy.stages.0.label>
+  <PLP_FocusRange.label>portée focalisée</PLP_FocusRange.label>
+  <PLP_FocusRange.description>Une réserve de concentration psychique gardée pour la distance. Les armes à distance portent plus loin, les combattants de mêlée courent plus vite. Ne s&apos;applique que tant que la concentration psychique reste au-dessus de la ligne d&apos;entretien relevée.</PLP_FocusRange.description>
+  <PLP_FocusRange.stages.0.label>affamé</PLP_FocusRange.stages.0.label>
+  <PLP_JadeGauntlet.label>gantelet de jade</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Une main de jade avec deux maillons imbriqués à chaque articulation. Peut être installée sur n&apos;importe qui, mais reste inerte chez tous sauf un Projecteur, qui peut l&apos;animer et s&apos;en servir pour façonner l&apos;énergie psychique.</PLP_JadeGauntlet.description>
+  <PLP_JadeGauntlet.labelNoun>un gantelet de jade</PLP_JadeGauntlet.labelNoun>
+  <PLP_JadeGauntlet.stages.0.label>inerte</PLP_JadeGauntlet.stages.0.label>
+  <PLP_JadeGauntlet.stages.1.label>faible</PLP_JadeGauntlet.stages.1.label>
+  <PLP_JadeGauntlet.stages.2.label>faible</PLP_JadeGauntlet.stages.2.label>
+  <PLP_JadeGauntlet.stages.3.label>faible</PLP_JadeGauntlet.stages.3.label>
+  <PLP_JadeGauntlet.stages.4.label>fonctionnel</PLP_JadeGauntlet.stages.4.label>
+  <PLP_JadeGauntlet.stages.5.label>fonctionnel</PLP_JadeGauntlet.stages.5.label>
+  <PLP_JadeGauntlet.stages.6.label>sain</PLP_JadeGauntlet.stages.6.label>
+  <PLP_JadeGauntlet.stages.7.label>fort</PLP_JadeGauntlet.stages.7.label>
+  <PLP_Projector.label>projecteur psy</PLP_Projector.label>
+  <PLP_Projector.description>Des lunettes de jade aux miroirs tournés vers l&apos;intérieur, portées sur les yeux. Elles sont munies d&apos;aiguilles qui traversent tout juste le crâne et reposent sur la matière grise du cerveau. Grâce à son système nerveux désormais visualisé, le lanceur psychique peut projeter des fantômes à la place de n&apos;importe quel membre ou partie perdu. Le porteur devient alors un Projecteur, et sa projection n&apos;est stable qu&apos;à la mesure de sa concentration psychique et de sa sensibilité psychique.\n\nElles ne s&apos;enlèvent jamais. Si elles sont arrachées, le porteur meurt avec elles.</PLP_Projector.description>
+  <PLP_Projector.labelNoun>un projecteur psy</PLP_Projector.labelNoun>
+  <PLP_Manifestation.label>membre fantôme</PLP_Manifestation.label>
+  <PLP_Manifestation.description>Remplacement projeté d&apos;un membre perdu. Peut être blessé. Sa force dépend de la concentration psychique et de la sensibilité psychique.</PLP_Manifestation.description>
+  <PLP_Manifestation.labelNoun>un membre fantôme</PLP_Manifestation.labelNoun>
+  <PLP_Manifestation.stages.0.label>disparu</PLP_Manifestation.stages.0.label>
+  <PLP_Manifestation.stages.1.label>faible</PLP_Manifestation.stages.1.label>
+  <PLP_Manifestation.stages.2.label>faible</PLP_Manifestation.stages.2.label>
+  <PLP_Manifestation.stages.3.label>faible</PLP_Manifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>fonctionnel</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.5.label>fonctionnel</PLP_Manifestation.stages.5.label>
+  <PLP_Manifestation.stages.6.label>sain</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.7.label>sain</PLP_Manifestation.stages.7.label>
+  <PLP_Manifestation.stages.8.label>fort</PLP_Manifestation.stages.8.label>
+  <PLP_Manifestation.stages.9.label>fort</PLP_Manifestation.stages.9.label>
+  <PLP_Manifestation.stages.10.label>fort</PLP_Manifestation.stages.10.label>
+  <PLP_Manifestation.stages.11.label>fort</PLP_Manifestation.stages.11.label>
+  <PLP_Manifestation.stages.12.label>hyperréel</PLP_Manifestation.stages.12.label>
+  <PLP_Manifestation.stages.13.label>hyperréel</PLP_Manifestation.stages.13.label>
+  <PLP_EyeManifestation.label>œil fantôme</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Un œil projeté à la place d&apos;un œil perdu. Il peut être blessé comme de la chair, et coûte plus de concentration à maintenir que certains membres.</PLP_EyeManifestation.description>
+  <PLP_EyeManifestation.labelNoun>un œil fantôme</PLP_EyeManifestation.labelNoun>
+  <PLP_EyeManifestation.stages.0.label>disparu</PLP_EyeManifestation.stages.0.label>
+  <PLP_EyeManifestation.stages.1.label>faible</PLP_EyeManifestation.stages.1.label>
+  <PLP_EyeManifestation.stages.2.label>faible</PLP_EyeManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.3.label>faible</PLP_EyeManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>fonctionnel</PLP_EyeManifestation.stages.4.label>
+  <PLP_EyeManifestation.stages.5.label>fonctionnel</PLP_EyeManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>sain</PLP_EyeManifestation.stages.6.label>
+  <PLP_EyeManifestation.stages.7.label>sain</PLP_EyeManifestation.stages.7.label>
+  <PLP_EyeManifestation.stages.8.label>fort</PLP_EyeManifestation.stages.8.label>
+  <PLP_EyeManifestation.stages.9.label>fort</PLP_EyeManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.10.label>fort</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.11.label>fort</PLP_EyeManifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.12.label>hyperréel</PLP_EyeManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.13.label>hyperréel</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.label>partie fantôme</PLP_PartManifestation.label>
+  <PLP_PartManifestation.description>Remplacement projeté d&apos;une partie du corps perdue. Peut être blessé. Sa force dépend de la concentration psychique et de la sensibilité psychique.</PLP_PartManifestation.description>
+  <PLP_PartManifestation.labelNoun>une partie fantôme</PLP_PartManifestation.labelNoun>
+  <PLP_PartManifestation.stages.0.label>disparu</PLP_PartManifestation.stages.0.label>
+  <PLP_PartManifestation.stages.1.label>faible</PLP_PartManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.2.label>faible</PLP_PartManifestation.stages.2.label>
+  <PLP_PartManifestation.stages.3.label>faible</PLP_PartManifestation.stages.3.label>
+  <PLP_PartManifestation.stages.4.label>fonctionnel</PLP_PartManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.5.label>fonctionnel</PLP_PartManifestation.stages.5.label>
+  <PLP_PartManifestation.stages.6.label>sain</PLP_PartManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.7.label>sain</PLP_PartManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.8.label>fort</PLP_PartManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.9.label>fort</PLP_PartManifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>fort</PLP_PartManifestation.stages.10.label>
+  <PLP_PartManifestation.stages.11.label>fort</PLP_PartManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.12.label>hyperréel</PLP_PartManifestation.stages.12.label>
+  <PLP_PartManifestation.stages.13.label>hyperréel</PLP_PartManifestation.stages.13.label>
+  <PLP_FeatureManifestation.label>appendice fantôme</PLP_FeatureManifestation.label>
+  <PLP_FeatureManifestation.description>Un petit appendice projeté à la place d&apos;un appendice perdu. Il peut être blessé comme de la chair et coûte peu de concentration.</PLP_FeatureManifestation.description>
+  <PLP_FeatureManifestation.labelNoun>un appendice fantôme</PLP_FeatureManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.0.label>disparu</PLP_FeatureManifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.1.label>faible</PLP_FeatureManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.2.label>faible</PLP_FeatureManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>faible</PLP_FeatureManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.4.label>fonctionnel</PLP_FeatureManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.5.label>fonctionnel</PLP_FeatureManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.6.label>sain</PLP_FeatureManifestation.stages.6.label>
+  <PLP_FeatureManifestation.stages.7.label>sain</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.8.label>fort</PLP_FeatureManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.9.label>fort</PLP_FeatureManifestation.stages.9.label>
+  <PLP_FeatureManifestation.stages.10.label>fort</PLP_FeatureManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.11.label>fort</PLP_FeatureManifestation.stages.11.label>
+  <PLP_FeatureManifestation.stages.12.label>hyperréel</PLP_FeatureManifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>hyperréel</PLP_FeatureManifestation.stages.13.label>
+  <PLP_OverlayManifestation.label>surcouche fantôme</PLP_OverlayManifestation.label>
+  <PLP_OverlayManifestation.description>Une prothèse renforcée d&apos;énergie psychique. Vous pouvez désormais ressentir une douleur physique venant de la prothèse, mais son efficacité est accrue. Coûte de l&apos;entretien comme n&apos;importe quel autre fantôme.</PLP_OverlayManifestation.description>
+  <PLP_OverlayManifestation.labelNoun>une surcouche fantôme</PLP_OverlayManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.0.label>disparu</PLP_OverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.1.label>faible</PLP_OverlayManifestation.stages.1.label>
+  <PLP_OverlayManifestation.stages.2.label>faible</PLP_OverlayManifestation.stages.2.label>
+  <PLP_OverlayManifestation.stages.3.label>faible</PLP_OverlayManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>fonctionnel</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>fonctionnel</PLP_OverlayManifestation.stages.5.label>
+  <PLP_OverlayManifestation.stages.6.label>sain</PLP_OverlayManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.7.label>sain</PLP_OverlayManifestation.stages.7.label>
+  <PLP_OverlayManifestation.stages.8.label>fort</PLP_OverlayManifestation.stages.8.label>
+  <PLP_OverlayManifestation.stages.9.label>fort</PLP_OverlayManifestation.stages.9.label>
+  <PLP_OverlayManifestation.stages.10.label>fort</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.stages.11.label>fort</PLP_OverlayManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>hyperréel</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.13.label>hyperréel</PLP_OverlayManifestation.stages.13.label>
+  <PLP_WeaponOverlayManifestation.label>surcouche fantôme d&apos;arme</PLP_WeaponOverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.description>Un fantôme superposé à une arme dans la main d&apos;un Projecteur. L&apos;assistance psychique augmente avec le niveau de lien psychique. Coûte de l&apos;entretien. Disparaît dès que l&apos;arme est posée ou que le porteur n&apos;est plus un Projecteur.</PLP_WeaponOverlayManifestation.description>
+  <PLP_WeaponOverlayManifestation.labelNoun>une surcouche fantôme d&apos;arme</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.0.label>disparu</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>faible</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>faible</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>faible</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>fonctionnel</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>fonctionnel</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_WeaponOverlayManifestation.stages.6.label>sain</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>sain</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>fort</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>fort</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>fort</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>fort</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>hyperréel</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>hyperréel</PLP_WeaponOverlayManifestation.stages.13.label>
+</LanguageData>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Rigidline.label>Rigidline</PLPH_Rigidline.label>
+  <PLPH_Rigidline.description>Ein perfekt geometrisches Organ, das dich zäher macht. Dieses Phantom erhält je nach Psylinkstufe einen Rüstungsbonus, selbst völlig nackt. Auf Stufe eins entspricht das einer robusten Lederjacke. Auf Stufe 6 entspricht es einer Kataphraktrüstung.</PLPH_Rigidline.description>
+  <PLPH_Oenicle.label>Oenicle</PLPH_Oenicle.label>
+  <PLPH_Oenicle.description>Ein winziger Organ-Kerl, der für dich schläft. Anders als die mentale Auslagerung eines Biorhythmus-Halbierers verursacht das Oenicle keinen Malus auf das Bewusstsein und erfordert nur 10% zusätzlichen Psyfokus-Unterhalt. Der Unterhalt sinkt um 1% pro Psylinkstufe. Niemals zu schlafen wirkt sich meist negativ auf den Geisteszustand einer Person aus. Vielleicht sollte man es alle ein bis zwei Wochen austauschen? Wer weiß, was passieren könnte, wenn ein Phantom oder das Oenicle durchdreht.</PLPH_Oenicle.description>
+  <PLPH_KidneyBean.label>Kidney Bean</PLPH_KidneyBean.label>
+  <PLPH_KidneyBean.description>Ein kleines Organ in Form einer Kidneybohne, das deine alte, lahme Niere ersetzt. Dieses Phantom kann keine alkoholbedingten Filmrisse oder drogenbedingten Überdosen bekommen. Viel Spaß. Bleib sicher. Stapel Buffs.</PLPH_KidneyBean.description>
+  <PLPH_Shadelites.label>Shadelites</PLPH_Shadelites.label>
+  <PLPH_Shadelites.description>Intensiv über dieses sonnenbrillenförmige, realitätsverändernde Organ nachzudenken, macht dich cooler. Personen erhalten beim Interagieren mit diesem Phantom einen Stimmungsbonus von 1 bis 15, je nach Psylinkstufe auf einer Skala von 1 bis 6. Dieses Organ deutet automatisch und vollständig alles um, was die Person tut, sodass ihre Taten nie einen negativen Gedanken auslösen. Es ist jetzt so einfach, einfach cool zu sein.</PLPH_Shadelites.description>
+  <PLPH_Shabrirach.label>Shabrirach</PLPH_Shabrirach.label>
+  <PLPH_Shabrirach.description>Ein Organ, das einer Traube köstlicher goldener Weinbeeren ähnelt. Diese Person erhält je nach Psylinkstufe einen Bonus von 10% bis 25% auf die Sehleistung. Verliert sie außerdem ein Auge, verliert sie stattdessen eine ihrer Beeren. Irgendwie bekommt man nur eine Beere. Das ist keine Wissenschaft. Wird jeden Tag zurückgesetzt. Treffer am Kopf landen stattdessen am Torso.</PLPH_Shabrirach.description>
+  <PLPH_Indorilite.label>Indorilite</PLPH_Indorilite.label>
+  <PLPH_Indorilite.description>Dieser blaue Organ-Kerl macht dich immun gegen Infektionen, Gift, Alterung und Krankheiten und gewährt einen universellen Kampfbonus gegen Mechanoiden. Aber er hasst alle. Personen, die mit dir interagieren, erhalten -15 Stimmung, je nach Psylinkstufe abnehmend bis -5.</PLPH_Indorilite.description>
+  <PLPH_Jungushmore.label>Jungushmore</PLPH_Jungushmore.label>
+  <PLPH_Jungushmore.description>Ein sandwichförmiges Organ, das Essen besser schmecken und nahrhafter wirken lässt. Erhalte positive Gedanken und zusätzliche Sättigung bis +12 je nach Psylinkstufe (1–6), wenn du so gut wie irgendetwas isst. Kannibalismus verursacht weiterhin negative Gedanken, aber nur, weil man es sich so schwer vorstellen kann. Ein Psychopath, ein Kannibale oder einfach irgendein nützliches Ethos könnte den Bonus trotzdem ermöglichen.</PLPH_Jungushmore.description>
+  <PLPH_Yesterfilm.label>Yesterfilm</PLPH_Yesterfilm.label>
+  <PLPH_Yesterfilm.description>Ein Ersatz für deine Haut, der besser mit Kleidung zusammenspielt. Da jetzt alles genau passt, schützen alle Kleidungsstücke und Rüstungen besser. Zerschlissene Kleidung stört dich nicht. Je nach Psylinkstufe fühlt sich alles legendär an. Natürlich macht das Rüstung auf ganzer Linie wirksamer.</PLPH_Yesterfilm.description>
+  <PLPH_JadeLung.label>Jade Lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Ein lächerlich großes, batterieförmiges Organ, das Psyfokus speichern kann. Aktiviere diese Reserve, um deinen Psyfokus je nach Psylinkstufe (1–6) auf bis zu 100% aufzufüllen. Jederzeit nutzbar, aber du musst sie mit Psyfokus aufladen, dargestellt durch eine hervorgehobene grüne Linie auf deinem Psyfokus-Unterhaltsbalken. Alternativ kann die Lunge leer als Kühlkörper genutzt werden und entlastet dich bis zu deiner aktuellen Hitzekapazität. Das Ablassen hat eine Abklingzeit von 3 Stunden.</PLPH_JadeLung.description>
+  <PLPH_GoldHeart.label>Gold Heart</PLPH_GoldHeart.label>
+  <PLPH_GoldHeart.description>Ein besseres, luxuriöseres Herz. Wird je nach Stimmung größer und gewährt höhere Teileffizienz bis 150% sowie universelle Wertboni. Anders als bei anderen Organen hängt dieser Bonus nicht von deiner Psylinkstufe ab, sondern davon, wie ausgeglichen du bist, bis zu 100% Stimmung.</PLPH_GoldHeart.description>
+  <PLPH_Expanden.label>Expanden</PLPH_Expanden.label>
+  <PLPH_Expanden.description>Sich dieses ballonförmige Organ vorzustellen, macht dich größer. Dieses Phantom ist 15% größer, seine Nahkampfangriffe treffen härter, aber es ist auch 10% leichter zu treffen. -1% Wahrscheinlichkeit, diese Treffer hinzunehmen, bis zu 6 je nach Psylinkstufe.</PLPH_Expanden.description>
+  <PLPH_Hypestraw.label>Hypestraw</PLPH_Hypestraw.label>
+  <PLPH_Hypestraw.description>Ein glitschiges, strohhalmförmiges Organ, das die Bewegungsgeschwindigkeit der Person erhöht, wenn sie verletzt ist. Dieses Phantom ist außerdem immun gegen Verlangsamung beim Lösen aus dem Nahkampf, was selbst den mittelmäßigsten Raufbold zu einem nützlichen Kontrolleur und Flankierer in gemischten Nahkämpfen macht.</PLPH_Hypestraw.description>
+  <PLPH_Hellcone.label>Hellcone</PLPH_Hellcone.label>
+  <PLPH_Hellcone.description>Ein kegelförmiges Organ, das in Stresssituationen stimulierende Substanzen produziert. Dieses Phantom kann nun 20% unter seinen Psyfokus-Unterhalt fallen und trotzdem überleben. Und wenn es dieser Grenze bis auf 30% nahekommt, erhält es einen Bonus von 10%, um durchzuhalten. Eine zweite Chance schlägt man nicht so leicht aus, also wirst du dieses Organ wohl wollen. Lädt sich einmal pro Tag auf.</PLPH_Hellcone.description>
+  <PLPH_Voidorb.label>Voidorb</PLPH_Voidorb.label>
+  <PLPH_Voidorb.description>Eine hohle Blase mit einem Sauerstoffvorrat. Wird die Person ungeschützt in der Leere des Weltraums erwischt, dehnt sich dieses Organ um ihren Kopf aus und gewährt 2 Stunden Notfallschutz. Wird einmal pro Tag zurückgesetzt. Die gesteigerte Lungenkapazität gewährt außerdem einen Bonus auf die Bewegungsgeschwindigkeit, abhängig vom Psyfokus, und erleichtert die Fortbewegung im Wasser.</PLPH_Voidorb.description>
+  <PLPH_VoidorbBubble.label>Voidorb-Blase</PLPH_VoidorbBubble.label>
+  <PLPH_VoidorbBubble.description>Vakuumschutz durch ein Voidorb.</PLPH_VoidorbBubble.description>
+  <PLPH_Stoicline.label>Stoicline</PLPH_Stoicline.label>
+  <PLPH_Stoicline.description>Ein starres, monolithisches Organ, das dich immun gegen Beleidigungen macht. Beleidigungen prallen wie an Gummi ab und landen wieder bei der beleidigenden Person, wo sie kleben bleiben, als wären sie aus Leim. Das macht sie wütender. Funktioniert mit einem Orcear, aber Vorsicht: Wenn dich in der Basis alle hassen, könntest du eine katastrophale Spirale von Wutanfällen auslösen. Außerdem bestehen alle deine Nervenzusammenbrüche darin, dich in deinem Zimmer zu verstecken, wenn du ein Schlafzimmer besitzt. Die beiden Dinge haben nichts miteinander zu tun.</PLPH_Stoicline.description>
+  <PLPH_Orcear.label>Orcear</PLPH_Orcear.label>
+  <PLPH_Orcear.description>Zahnradförmige Ohren, die dich zu einem besseren Zuhörer machen. Dieses Phantom kann jede Person auf der Karte hören, auch unentdeckte hinter Wänden. Das ist großartig bei Überfällen, aber schrecklich für deine geistige Gesundheit außerhalb streng kriegerischer Tätigkeiten, denn Personen, die schlecht über dich reden, können negative Gedanken auslösen. Die eingebaute Wasserwaage verleiht außerdem Immunität gegen Übelkeit. Lässt sich zum Glück ohne Neufokussierung ein- und ausschalten.</PLPH_Orcear.description>
+  <PLPH_Nervejolt.label>Nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Mach etwas aus dem Nervensystem, das schlaff von deinem Hals baumelt und dich nur wie eine Qualle aussehen lässt. Dieses steckdosenförmige Organ ermöglicht es dir, dich an eine Stromleitung anzuschließen und jedes Gerät in diesem Netz zu verwüsten. Zielt immer auf das stärkste Gerät. Es spielt keine Rolle, ob du das Netz beansprucht hast oder genau weißt, wo es ist. Bist du nah genug an einer Leitung, kannst du diese Ranken des zentralen Nervensystems ausstrecken und dich einstöpseln. Wegen der nötigen präzisen Kontrolle nur mit einem Phantomkörper möglich. Nur begrenzt durch die Menge an Neuralhitze, die du aufnehmen kannst.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>Epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Ein viel würdevollerer Kiefer als dein alter. Mithilfe der imaginären Maschinen darin kannst du einen Teil einer Person verzehren, um eines ihrer Merkmale zu erhalten. Du kannst einmal pro Tag ein neues Merkmal bekommen, aber es ersetzt das alte. Verursacht beim Ziel keine negativen Gedanken, weil du einfach etwas von seinen Haaren essen kannst oder so. Keine große Sache. Auf Psylinkstufe 5 erhältst du stattdessen zwei Merkmale.</PLPH_Epijaw.description>
+  <PLPH_Llabra.label>Llabra</PLPH_Llabra.label>
+  <PLPH_Llabra.description>Eine stromlinienförmigere Kehle-Magen-Kombination, mit der du deine eigenen, improvisierten Flüssigkeiten hausintern brauen kannst. Ermöglicht es dir, Magensäure, Feuer oder Löschschaum je einmal pro Tag zu spucken.</PLPH_Llabra.description>
+  <PLPH_Cementite.label>Cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Ein Organ, zäh wie Melasse, das Blut gerinnen lässt. Bei Aktivierung schüttet es zementartiges Gedankenform-Hämogen im gesamten Vesikelsystem aus und lässt es sickern. Das stoppt Blutungen aus bis zu 4 Quellen je nach Psylinkstufe (1–6). Einmal pro Tag.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>Sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Ein slinkyförmiges Organ, so groß wie dein Torso. Nur mit der potenziellen Elastizität eines Phantomkörpers nutzbar. Ermöglicht große Sprünge gegen Psyfokuskosten, die mit deiner Psylinkstufe günstiger werden. Gewährt einen pauschalen Rüstungsbonus, der dem Tragen einer Schutzjacke entspricht. Wegen all der Windungen.</PLPH_Sproingy.description>
+  <PLPH_Memecede.label>Memecede</PLPH_Memecede.label>
+  <PLPH_Memecede.description>Ein leuchtend rotes, ankhförmiges Organ, in dem jetzt deine Gedanken wohnen. Würdest du sterben, überschreibst du stattdessen das Bewusstsein deines Angreifers. Die Energie dafür wird aus den Überresten deines früheren Fleischkörpers gewonnen, der dabei zerstört wird. Stirbst du an etwas, das keine andere Person war, tja, Pech gehabt, schätze ich. Leider (oder zum Glück owo?) funktioniert das auch bei Tieren.</PLPH_Memecede.description>
+  <PLPH_MemecedeHost.label>überschrieben</PLPH_MemecedeHost.label>
+  <PLPH_MemecedeHost.description>Vom Memecede eines Phantoms überschrieben.</PLPH_MemecedeHost.description>
+  <PLPH_Phantom.label>Phantomblut</PLPH_Phantom.label>
+  <PLPH_Phantom.description>Dieser Projektor hat Phantomblut. Jade-Panzerhandschuhe und manifestierte Waffen funktionieren nicht mehr, und sobald sich der Phantomkörper bildet, können keine Prothesen oder Implantate mehr eingesetzt werden, die nicht in den Schädel passen. Doch solange der Kopf überlebt, können Phantomorgane erschaffen werden. Die einzigartige Fähigkeit dieses Phantoms, sein Inneres zu visualisieren, hat es ihm ermöglicht, den Sanguophagen-Xenokeim in seinem Körper zu kapern und seinen Psyfokus stattdessen stärker nach innen zu richten. Wird der Kopf abgetrennt, wird das Phantom zu etwas, das im Wesentlichen eine Qualle aus zentralem Nervensystem ist.
+
+Fällt der Psyfokus unter den Gesamtunterhalt (30% oder mehr), stirbt der Phantomkörper und mit ihm das Phantom. Phantome erhalten doppelte Psyfokus-Regeneration, wenn sie kampfunfähig sind oder sich ausruhen.</PLPH_Phantom.description>
+  <PLPH_OrganManifestation.label>Phantomorgan</PLPH_OrganManifestation.label>
+  <PLPH_OrganManifestation.description>Ein Organ, das ein Phantom anstelle eines verlorenen projiziert.</PLPH_OrganManifestation.description>
+  <PLPH_OrganManifestation.labelNoun>ein Phantomorgan</PLPH_OrganManifestation.labelNoun>
+  <PLPH_PhantomBody.label>Phantomkörper</PLPH_PhantomBody.label>
+  <PLPH_PhantomBody.description>Dieses Phantom konzentriert sich auf die Vorstellung seines Körpers. Verliert es die Konzentration, stirbt es.</PLPH_PhantomBody.description>
+  <PLPH_PhantomBody.labelNoun>ein Phantomkörper</PLPH_PhantomBody.labelNoun>
+  <PLPH_Manifestation.label>Phantomglied</PLPH_Manifestation.label>
+  <PLPH_Manifestation.description>Eine Gliedmaße, die ein Phantom anstelle einer verlorenen projiziert.</PLPH_Manifestation.description>
+  <PLPH_Manifestation.labelNoun>ein Phantomglied</PLPH_Manifestation.labelNoun>
+  <PLPH_EyeManifestation.label>Phantomauge</PLPH_EyeManifestation.label>
+  <PLPH_EyeManifestation.description>Ein Auge, das ein Phantom anstelle eines verlorenen projiziert.</PLPH_EyeManifestation.description>
+  <PLPH_EyeManifestation.labelNoun>ein Phantomauge</PLPH_EyeManifestation.labelNoun>
+  <PLPH_PartManifestation.label>Phantomteil</PLPH_PartManifestation.label>
+  <PLPH_PartManifestation.description>Ein Körperteil, den ein Phantom anstelle eines verlorenen projiziert.</PLPH_PartManifestation.description>
+  <PLPH_PartManifestation.labelNoun>ein Phantomteil</PLPH_PartManifestation.labelNoun>
+  <PLPH_FeatureManifestation.label>Phantom-Kleinteil</PLPH_FeatureManifestation.label>
+  <PLPH_FeatureManifestation.description>Ein kleiner Körperteil, den ein Phantom anstelle eines verlorenen projiziert.</PLPH_FeatureManifestation.description>
+  <PLPH_FeatureManifestation.labelNoun>ein Phantom-Kleinteil</PLPH_FeatureManifestation.labelNoun>
+</LanguageData>

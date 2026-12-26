@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>ソーマグレネード</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>ハンドキャノン</PLP_HandCannon.label>
+  <PLP_HandCannon.description>手の代わりとなる木製の爪の上に据えた鉢です.火薬と弾を詰め,火をつけて,狙いを向けるだけ.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>ハンドキャノン弾</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>自前の装薬を備えた鋼鉄の弾です.ハンドキャノンの弾薬です.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>砲弾</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>ヒスイガントレット</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>ヒスイの手です.誰にでも移植できますが,プロジェクター以外の者には役に立ちません.プロジェクターはこれを動かし,サイキックエネルギーをよりうまく制御するのに使えます.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>サイプロジェクター</PLP_Projector.label>
+  <PLP_Projector.description>ヒスイのゴーグルです.内側には鏡と,骨をわずかに穿つだけの針が取り付けられています.装着すると,失った四肢や部位の代わりにファントムを投影します.\n\n二度と外すことはできません.外すと装着者は死亡します.</PLP_Projector.description>
+  <PLP_BodyCage.label>ボディケージ</PLP_BodyCage.label>
+  <PLP_BodyCage.description>板や針金などの素材を身体の周りに檻状に組み上げたものです.一つとして同じものはありません.着用者はサイキックヒートを全身に分散させ,より多く溜めておけるようになります.着るのが難しく,他のプレートアーマーほどの防護性能はありません.むき出しの構造のため刺突攻撃に弱いですが,サイキックヘルメットと組み合わせれば,この脅威はいくらか緩和されます.</PLP_BodyCage.description>
+  <PLP_Helmet.label>ファントムヘルメット</PLP_Helmet.label>
+  <PLP_Helmet.description>板や針金などの素材を頭蓋の周りに檻状に組み上げたものです.一つとして同じものはありません.サイプロジェクターを持つ着用者の場合,頭部や胴体に当たるはずの攻撃を四肢へ引き込むことがあり,出来が良いほど頻度が上がります.</PLP_Helmet.description>
+  <PLP_Mask.label>ファントムマスク</PLP_Mask.label>
+  <PLP_Mask.description>金属とヒスイでできた,内部に鏡を備えた硬い仮面です.サイプロジェクターを安定させ,ファントムの維持コストを下げます.品質が高いほど効果が大きくなります.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>サイキックイクワ</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>具現化したイクワです.刺突攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>頭</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>サイキックハンマー</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>具現化したハンマーです.打撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>頭</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>サイキックラブリュス</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>具現化したラブリュスです.斬撃攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>刃</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>サイキックモノソード</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>具現化したモノソードです.斬撃と刺突攻撃で,防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>柄</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>先端</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>刃</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>グレートチャクラム</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>具現化したチャクラムです.斬撃攻撃で,重く遅い武器です.防具を無視します.一振りごとにサイフォーカスを少し消費します.手放すか,使用者がコストを払えなくなると消滅します.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>柄</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>頭</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>指鉄砲</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>指鉄砲: 標的に向けた指から,防具を無視する具現化した力の弾を,拳銃の半分の射程で撃ちます.射撃ごとにサイフォーカス,かなりのニューラルヒート,そして血液を一滴消費します.使用者がコストを払えなくなるか,手から離れると消滅します.使用者のサイリンクとともに成長し,レベル1ではお粗末な拳銃,レベル3では3点バースト,レベル5ではチャージライフルの弾になります.指鉄砲を作るのはごく自然なことに感じられます.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>手</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>指鉄砲(連射)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>サイリンクレベル3の指鉄砲: 防具を無視する具現化した力の弾3発をバーストで,拳銃の半分の射程で撃ちます.射撃ごとにサイフォーカス,かなりのニューラルヒート,そして血液を一滴消費します.使用者がコストを払えなくなるか,手から離れると消滅します.反動は想像上のものですが,とても現実的です.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>手</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>指鉄砲(散弾)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>サイリンクレベル3の指鉄砲: 防具を無視する具現化した力の重い散弾を1発,至近距離でのみ撃ちます.射撃ごとにサイフォーカス,かなりのニューラルヒート,そして血液を一滴消費します.使用者がコストを払えなくなるか,手から離れると消滅します.プロジェクターは散弾銃の形を真似る必要があるため,使用にはガントレットが2つ必要です.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>手</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>指鉄砲(チャージ)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>サイリンクレベル4の指鉄砲: 長い照準の後,防具を無視する具現化した力の重い弾を1発,長射程で撃ちます.射撃ごとにサイフォーカス,かなりのニューラルヒート,そして血液を一滴消費します.使用者がコストを払えなくなるか,手から離れると消滅します.プロジェクターはライフルの形を真似る必要があるため,使用にはガントレットが2つ必要です.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>手</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>指鉄砲(嵐)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>サイリンクレベル5の指鉄砲: 防具を無視する具現化した力の弱い弾20発を,1回の長い連射で撃ちます.射撃ごとにサイフォーカス,ニューラルヒート,血液をそれぞれ少しずつ消費します.使用者がコストを払えなくなるか,手から離れると消滅します.プロジェクターはミニガンの形を真似る必要があるため,使用にはガントレットが2つ必要です.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>手</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>指鉄砲の弾</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>チャージ指弾</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>指鉄砲の散弾</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>指鉄砲の火花</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>ジェノ砲弾</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>ジェノ砲弾</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>ジェノ砲弾</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BaseMeleeWeapon" Name="PLP_PsychicMeleeBase" Abstract="True">
+    <techLevel>Neolithic</techLevel>
+    <destroyOnDrop>true</destroyOnDrop>
+    <tradeability>None</tradeability>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>false</burnableByRecipe>
+    <relicChance>0</relicChance>
+    <recipeMaker IsNull="True" />
+    <statBases>
+      <WorkToMake>1</WorkToMake>
+      <Mass>0.1</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>0</MarketValue>
+      <Flammability>0</Flammability>
+    </statBases>
+    <weaponClasses>
+      <li>Neolithic</li>
+    </weaponClasses>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.01</psyfocusPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicIkwa</defName>
+    <label>psychic ikwa</label>
+    <description>A manifested ikwa. Piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicIkwa</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <uiIconScale>1.25</uiIconScale>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>14</power>
+        <cooldownTime>1.5</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicMace</defName>
+    <techLevel>Medieval</techLevel>
+    <label>psychic hammer</label>
+    <description>A manifested hammer. Crushing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicHammer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>24</power>
+        <cooldownTime>2.6</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicGladius</defName>
+    <techLevel>Medieval</techLevel>
+    <label>psychic labrys</label>
+    <description>A manifested labrys. Slashing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicAxe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicMonosword</defName>
+    <techLevel>Ultra</techLevel>
+    <label>psychic monosword</label>
+    <description>A manifested monosword. Slashing and piercing. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicMonosword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <soundInteract>Interact_MonoSword</soundInteract>
+    <meleeHitSound>MeleeHit_MonoSword</meleeHitSound>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>1.6</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>22</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_PsychicMeleeBase">
+    <defName>PLP_PsychicZeushammer</defName>
+    <techLevel>Ultra</techLevel>
+    <label>great-chakram</label>
+    <description>A manifested chakram. Slashing. Heavy and slow. Ignores armor. Each swing costs a little psyfocus. Dissipates when it leaves the hand or when the bearer can no longer pay.</description>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/PsychicDoghammer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0.1)</heldOffset>
+      </li>
+    </modExtensions>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
+    <equippedAngleOffset>-20</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+      <li>
+        <label>head</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>40</power>
+        <cooldownTime>3</cooldownTime>
+        <armorPenetration>10</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseGun" Name="PLP_FingerBase" Abstract="True">
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.125</drawSize>
+    </graphicData>
+    <destroyOnDrop>true</destroyOnDrop>
+    <tradeability>None</tradeability>
+    <smeltable>false</smeltable>
+    <relicChance>0</relicChance>
+    <statBases>
+      <WorkToMake>1</WorkToMake>
+      <Mass>0</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>0</MarketValue>
+      <Flammability>0</Flammability>
+    </statBases>
+    <weaponClasses>
+      <li>Ranged</li>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>hand</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_FingerBase">
+    <defName>PLP_FingerPistol</defName>
+    <label>finger gun</label>
+    <description>A finger gun: a finger levelled at a target, shooting bolts of manifested force that ignore armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand. It grows with the bearer's psylink: a poor handgun at level 1, a three-round burst at 3, a charge rifle's bolts at 5. Making a finger gun only feels natural.</description>
+    <statBases>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>PLP_Bullet_Finger</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>12.9</range>
+        <soundCast>Shot_Autopistol</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.01</psyfocusPerUse>
+        <heatPerUse>8</heatPerUse>
+        <bloodLossPerUse>0.02</bloodLossPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_FingerBase">
+    <defName>PLP_FingerSmg</defName>
+    <techLevel>Industrial</techLevel>
+    <label>finger gun (burst)</label>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerSmg</texPath>
+    </graphicData>
+    <description>A finger gun at a level 3 psylink: three bolts of manifested force in a burst, ignoring armor, at half a pistol's reach. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand. The recoil is imaginary, but very real.</description>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.5</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>PLP_Bullet_Finger</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>12.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>Shot_HeavySMG</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>6</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.006</psyfocusPerUse>
+        <heatPerUse>4</heatPerUse>
+        <bloodLossPerUse>0.01</bloodLossPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_FingerBase">
+    <defName>PLP_FingerShotgun</defName>
+    <techLevel>Industrial</techLevel>
+    <label>finger gun (shot)</label>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerShotgun</texPath>
+    </graphicData>
+    <description>A finger gun at a level 3 psylink: one heavy spread of manifested force, ignoring armor, at close range only. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand. The projector must mime the shape of a shotgun, so it requires two gauntlets to use.</description>
+    <statBases>
+      <AccuracyTouch>0.9</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>PLP_Bullet_Shot</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>10.9</range>
+        <soundCast>Shot_Shotgun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.015</psyfocusPerUse>
+        <heatPerUse>10</heatPerUse>
+        <bloodLossPerUse>0.025</bloodLossPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_FingerBase">
+    <defName>PLP_FingerSniper</defName>
+    <techLevel>Spacer</techLevel>
+    <label>finger gun (charged)</label>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerSniper</texPath>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <description>A finger gun at a level 4 psylink: one heavy bolt of manifested force at long range, ignoring armor, after a long aim. Every shot costs psyfocus, a good deal of neural heat and a drop of blood. It dissipates when its bearer can no longer pay, or when it leaves their hand. The projector must mime the shape of a rifle, so it requires two gauntlets to use.</description>
+    <statBases>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.95</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0)</heldOffset>
+        <fireKickAngle>-45</fireKickAngle>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>PLP_Bullet_Sniper</defaultProjectile>
+        <warmupTime>2.0</warmupTime>
+        <range>29.9</range>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>7</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.02</psyfocusPerUse>
+        <heatPerUse>14</heatPerUse>
+        <bloodLossPerUse>0.03</bloodLossPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_FingerBase">
+    <defName>PLP_FingerMinigun</defName>
+    <techLevel>Industrial</techLevel>
+    <label>finger gun (storm)</label>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/Weapons/FingerMinigun</texPath>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <description>A finger gun at a level 5 psylink: twenty weak bolts of manifested force in one long burst, ignoring armor. Every shot costs psyfocus, neural heat and blood, a little each. Dissipates when its bearer can no longer pay, or when it leaves their hand. The projector must mime the shape of a minigun, so it requires two gauntlets to use.</description>
+    <statBases>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
+    </statBases>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HeldDrawExtension">
+        <heldOffset>(0.1, 0)</heldOffset>
+        <restOffset>(0, -0.2)</restOffset>
+        <restAngleOffset>-15</restAngleOffset>
+        <fireKickAngle>-15</fireKickAngle>
+        <fireKickTicks>5</fireKickTicks>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>PLP_Bullet_Spray</defaultProjectile>
+        <warmupTime>2.0</warmupTime>
+        <range>22.9</range>
+        <burstShotCount>20</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_PhantomWeapon">
+        <upkeep>0.3</upkeep>
+        <psyfocusPerUse>0.002</psyfocusPerUse>
+        <heatPerUse>1.2</heatPerUse>
+        <bloodLossPerUse>0.003</bloodLossPerUse>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PLP_Bullet_Finger</defName>
+    <label>finger gun bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(170,120,255)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>10</armorPenetrationBase>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PLP_Bullet_Sniper</defName>
+    <label>charged finger bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(170,120,255)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>12</armorPenetrationBase>
+      <speed>90</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PLP_Bullet_Shot</defName>
+    <label>finger gun spread</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(170,120,255)</color>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>22</damageAmountBase>
+      <armorPenetrationBase>10</armorPenetrationBase>
+      <stoppingPower>2</stoppingPower>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PLP_Bullet_Spray</defName>
+    <label>finger gun spark</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(170,120,255)</color>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>8</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet" Name="PLP_Proj_JenoCannonBase" Abstract="True">
+    <thingClass>PhantomLimbsProjectors.Projectile_JenoCannon</thingClass>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.JenoCannonExtension">
+        <recoverChance>0.8</recoverChance>
+      </li>
+    </modExtensions>
+
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/JadeGauntlet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_Proj_JenoCannonBase">
+    <defName>PLP_Proj_JenoCannon</defName>
+    <label>jeno cannon shot</label>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>2</armorPenetrationBase>
+      <speed>40</speed>
+      <explosionRadius>1.9</explosionRadius>
+      <soundExplode>Explosion_Bomb</soundExplode>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_Proj_JenoCannonBase">
+    <defName>PLP_Proj_JenoCannonThree</defName>
+    <label>jeno cannon shot</label>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>45</damageAmountBase>
+      <armorPenetrationBase>2</armorPenetrationBase>
+      <speed>40</speed>
+      <explosionRadius>2.3</explosionRadius>
+      <soundExplode>Explosion_Bomb</soundExplode>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="PLP_Proj_JenoCannonBase">
+    <defName>PLP_Proj_JenoCannonFive</defName>
+    <label>jeno cannon shot</label>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>65</damageAmountBase>
+      <armorPenetrationBase>2</armorPenetrationBase>
+      <speed>40</speed>
+      <explosionRadius>2.9</explosionRadius>
+      <soundExplode>Explosion_Bomb</soundExplode>
+    </projectile>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>PLPH_FloatingThrones</defName>
+    <label>floating thrones</label>
+    <description>Further distance yourself from the need for a body of any kind. Floating thrones allow the Phantom to install their CNS and spinal column within. Throne Phantoms will not die at low psyfocus, are always seated, and can meditate anywhere. Additionally, you can build a throne pedestal for them to recharge on while fulfilling sleep needs. A Throne Phantom can still manipulate objects using empowered nerve tendrils. Hits below the head damage the throne; if it breaks, the Phantom dies. Thrones can also be unbundled safely, returning the use of the phantom body.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.90</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

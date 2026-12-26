@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>projection psy</PLP_Projection.label>
+  <PLP_Projection.description>Recherchez des méthodes pour visualiser l&apos;intérieur du corps. Permet de fabriquer le projecteur psy sur un lieu d&apos;assemblage.</PLP_Projection.description>
+  <PLP_BallisticProjection.label>projection balistique</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>Une main de jade conçue pour qu&apos;un Projecteur y canalise sa force. Permet de fabriquer le gantelet de jade, ce qui débloque de nouvelles capacités pour un Projecteur.</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>enveloppes corporelles</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>Découvrez de nouvelles méthodes pour manifester la force là où les objets et l&apos;énergie psychique rencontrent le corps. Permet de fabriquer le casque fantôme et la cage corporelle.</PLP_BodyCasings.description>
+  <PLP_Masks.label>masques fantômes</PLP_Masks.label>
+  <PLP_Masks.description>Un masque aux miroirs internes qui permet à un Projecteur de se concentrer plus facilement sur ses membres fantômes, réduisant l&apos;entretien des membres et parties fantômes. Meilleure qualité de masque, effet plus fort. Permet de fabriquer le masque fantôme. On raconte que le modèle viendrait d&apos;un ancien culte appelé les « Mimes ».</PLP_Masks.description>
+</LanguageData>

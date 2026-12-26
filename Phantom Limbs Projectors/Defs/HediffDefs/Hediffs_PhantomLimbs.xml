@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>PLP_Projector</defName>
+    <label>psy projector</label>
+    <labelNoun>a psy projector</labelNoun>
+    <description>Jade goggles with internal facing mirrors worn over the eyes. They are fitted with needles that push just through the skull and rest on the grey matter of the brain. With their new visualized nervous system the psycaster can project phantoms in place of any lost limb or part. The bearer is then a Projector, and their projection is only as steady as their psyfocus and psychic sensitivity.\n\nIt never comes off. In most cases, if it is ever torn loose, the bearer dies with it.</description>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>PLP_Projector</spawnThingOnRemoved>
+
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.Unremovable" />
+      <li Class="PhantomLimbsProjectors.ProjectorFitExtension">
+        <headFits>
+          <li><headType>Male_AverageWide</headType><side>0.012</side></li>
+          <li><headType>Male_AveragePointy</headType><side>-0.012</side></li>
+          <li><headType>Male_NarrowNormal</headType><side>-0.070</side></li>
+          <li><headType>Male_NarrowPointy</headType><side>-0.070</side></li>
+          <li><headType>Male_NarrowWide</headType><side>-0.059</side></li>
+          <li><headType>Female_AverageNormal</headType><side>-0.012</side></li>
+          <li><headType>Female_AveragePointy</headType><side>-0.012</side></li>
+          <li><headType>Female_AverageWide</headType><side>-0.012</side></li>
+          <li><headType>Female_NarrowNormal</headType><side>-0.059</side></li>
+          <li><headType>Female_NarrowPointy</headType><side>-0.059</side></li>
+          <li><headType>Female_NarrowWide</headType><side>-0.059</side></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><headType>Gaunt</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><headType>Furskin_Narrow1</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><headType>Furskin_Narrow2</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Biotech"><headType>Furskin_Narrow3</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly"><headType>Ghoul_Normal</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly"><headType>Ghoul_Narrow</headType><side>-0.012</side></li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly"><headType>Ghoul_Wide</headType><side>0.023</side></li>
+        </headFits>
+        <bodyFits>
+          <li><bodyType>Hulk</bodyType><scale>1.08</scale></li>
+          <li><bodyType>Fat</bodyType><scaleSouth>1.1</scaleSouth></li>
+        </bodyFits>
+      </li>
+    </modExtensions>
+    <renderNodeProperties>
+      <li>
+        <workerClass>PhantomLimbsProjectors.PawnRenderNodeWorker_Projector</workerClass>
+        <texPath>Things/Pawn/Humanlike/Apparel/PsyProjector/PsyProjector_Male</texPath>
+        <parentTagDef>Head</parentTagDef>
+        <color>(255,255,255)</color>
+        <drawData>
+          <defaultData>
+            <layer>56</layer>
+            <offset>(0, 0, -0.34)</offset>
+          </defaultData>
+          <dataEast>
+            <offset>(-0.06, 0, -0.34)</offset>
+          </dataEast>
+          <dataWest>
+            <offset>(0.06, 0, -0.34)</offset>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomProjector">
+        <tickInterval>250</tickInterval>
+
+        <projectableParts>
+          <li>Shoulder</li>
+          <li>Arm</li>
+          <li>Leg</li>
+        </projectableParts>
+
+        <minorParts>
+          <li><part>Hand</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Foot</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Humerus</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Radius</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Femur</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Tibia</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Clavicle</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Eye</part><hediff>PLP_EyeManifestation</hediff></li>
+          <li><part>Ear</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Jaw</part><hediff>PLP_PartManifestation</hediff></li>
+          <li><part>Finger</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Toe</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Nose</part><hediff>PLP_FeatureManifestation</hediff></li>
+          <li><part>Tongue</part><hediff>PLP_FeatureManifestation</hediff></li>
+        </minorParts>
+
+        <overlayHediff>PLP_OverlayManifestation</overlayHediff>
+
+        <weaponOverlayHediff>PLP_WeaponOverlayManifestation</weaponOverlayHediff>
+
+        <lethalOnRemoval>true</lethalOnRemoval>
+
+        <focusReserve>0.15</focusReserve>
+        <focusOptions>
+          <li><hediff>PLP_FocusAiming</hediff><iconPath>UI/Commands/FireAtWill</iconPath></li>
+          <li><hediff>PLP_FocusReloads</hediff><iconPath>UI/Commands/AttackMelee</iconPath></li>
+          <li><hediff>PLP_FocusAccuracy</hediff><iconPath>UI/Commands/Attack</iconPath></li>
+          <li><hediff>PLP_FocusRange</hediff><iconPath>UI/Commands/Draft</iconPath></li>
+        </focusOptions>
+        <focusNoneIconPath>UI/Commands/Halt</focusNoneIconPath>
+
+        <gizmoBarColor>(0.45, 0.3, 0.7)</gizmoBarColor>
+        <gizmoEmptyColor>(0.03, 0.035, 0.05)</gizmoEmptyColor>
+        <gizmoUpkeepMarkColor>(0.95, 0.95, 0.95)</gizmoUpkeepMarkColor>
+        <gizmoReserveMarkColor>(0.5, 0.85, 0.6)</gizmoReserveMarkColor>
+
+        <regenPerInterval>0.06</regenPerInterval>
+        <psyfocusPerSeverityHealed>0.005</psyfocusPerSeverityHealed>
+        <psyfocusPerDamage>0.004</psyfocusPerDamage>
+        <restingPsyfocusPerDay>0.1</restingPsyfocusPerDay>
+        <downedPsyfocusPerDay>0.3</downedPsyfocusPerDay>
+        <recoveryLatchSeverity>0.25</recoveryLatchSeverity>
+        <recoveryReleaseSeverity>0.75</recoveryReleaseSeverity>
+        <minSeverity>0.0</minSeverity>
+        <maxSeverity>3.0</maxSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef Name="PhantomManifestationBase" ParentName="AddedBodyPartBase" Abstract="True">
+    <hediffClass>PhantomLimbsProjectors.Hediff_PhantomLimb</hediffClass>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
+    </comps>
+    <organicAddedBodypart>true</organicAddedBodypart>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <addedPartProps>
+      <solid>false</solid>
+      <partEfficiency>1.0</partEfficiency>
+      <betterThanNatural>false</betterThanNatural>
+    </addedPartProps>
+    <stages>
+
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>gone</label>
+        <partEfficiencyOffset>-1.0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.25</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>-0.8</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>-0.6</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>-0.4</partEfficiencyOffset>
+      </li>
+
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>functional</label>
+        <partEfficiencyOffset>-0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.125</minSeverity>
+        <label>functional</label>
+        <partEfficiencyOffset>-0.1</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.25</minSeverity>
+        <label>healthy</label>
+        <partEfficiencyOffset>-0.05</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>healthy</label>
+        <partEfficiencyOffset>0.1</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.75</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.0</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.3</partEfficiencyOffset>
+      </li>
+
+      <li>
+        <minSeverity>2.25</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.4</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.5</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.75</minSeverity>
+        <label>hyperreal</label>
+        <partEfficiencyOffset>0.55</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>3.0</minSeverity>
+        <label>hyperreal</label>
+        <partEfficiencyOffset>0.6</partEfficiencyOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_Manifestation</defName>
+    <label>phantom limb</label>
+    <labelNoun>a phantom limb</labelNoun>
+    <description>A limb projected in place of a lost one. It can be hurt like flesh. It's as strong as the bearer's psyfocus and psychic sensitivity.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.13</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_EyeManifestation</defName>
+    <label>phantom eye</label>
+    <labelNoun>a phantom eye</labelNoun>
+    <description>An eye projected in place of a lost one. It can be hurt like flesh, and costs more focus to maintain than some limbs.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.08</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_PartManifestation</defName>
+    <label>phantom part</label>
+    <labelNoun>a phantom part</labelNoun>
+    <description>A body part projected in place of a lost one. It can be hurt like flesh. Its strength follows the bearer's psyfocus and psychic sensitivity.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.04</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLP_FeatureManifestation</defName>
+    <label>phantom feature</label>
+    <labelNoun>a phantom feature</labelNoun>
+    <description>A small feature projected in place of a lost one. It can be hurt like flesh and costs little concentration.</description>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.02</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLP_OverlayManifestation</defName>
+    <label>phantom overlay</label>
+    <labelNoun>a phantom overlay</labelNoun>
+    <description>A prosthetic reinforced with psychic energy. You can now feel physical pain from the prosthetic, but its efficiency is increased. Costs upkeep like any other phantom.</description>
+    <hediffClass>PhantomLimbsProjectors.Hediff_PhantomOverlay</hediffClass>
+    <descriptionHyperlinks><ThingDef>PLP_Projector</ThingDef></descriptionHyperlinks>
+    <comps>
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_PhantomFx" />
+      <li Class="PhantomLimbsProjectors.HediffCompProperties_OverLabel">
+        <source>ProstheticUnder</source>
+      </li>
+    </comps>
+    <defaultLabelColor>(0.7, 0.5, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.0</minSeverity>
+    <maxSeverity>3.0</maxSeverity>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.10</psyfocusCost>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <minSeverity>0.0</minSeverity>
+        <label>gone</label>
+        <partEfficiencyOffset>0</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.25</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>0.04</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>0.08</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>weak</label>
+        <partEfficiencyOffset>0.12</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>functional</label>
+        <partEfficiencyOffset>0.15</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.125</minSeverity>
+        <label>functional</label>
+        <partEfficiencyOffset>0.2</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.25</minSeverity>
+        <label>healthy</label>
+        <partEfficiencyOffset>0.25</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.5</minSeverity>
+        <label>healthy</label>
+        <partEfficiencyOffset>0.3</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>1.75</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.35</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.0</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.4</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.25</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.44</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.5</minSeverity>
+        <label>strong</label>
+        <partEfficiencyOffset>0.47</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>2.75</minSeverity>
+        <label>hyperreal</label>
+        <partEfficiencyOffset>0.49</partEfficiencyOffset>
+      </li>
+      <li>
+        <minSeverity>3.0</minSeverity>
+        <label>hyperreal</label>
+        <partEfficiencyOffset>0.5</partEfficiencyOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

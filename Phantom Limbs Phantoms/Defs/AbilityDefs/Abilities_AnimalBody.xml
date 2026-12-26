@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <AbilityDef>
+    <defName>PLPH_OverclockCorpse</defName>
+    <label>Overclock Corpse</label>
+    <description>Push the inhabited body to its limit, increasing physical capabilities across the board. This causes a great deal of stress and injury to the body, so use with caution.</description>
+    <iconPath>UI/PLPH/Abilities/OverclockCorpse</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>false</targetRequired>
+    <jobDef>CastAbilityOnThing</jobDef>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>1</warmupTime>
+      <range>0</range>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityOverclockCorpse">
+        <injuredParts>4</injuredParts>
+        <injurySeverity>1~3</injurySeverity>
+        <bloodFilth>6</bloodFilth>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_EjectBody</defName>
+    <label>Eject</label>
+    <description>Forcefully launch yourself out of the inhabited body. Destroys the inhabited body in the process and causes blood loss in the Phantom.</description>
+    <iconPath>UI/PLPH/Abilities/EjectBody</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <jobDef>CastJump</jobDef>
+    <verbProperties>
+      <verbClass>PhantomLimbsPhantoms.Verb_PopBody</verbClass>
+      <label>eject</label>
+      <violent>false</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>1</warmupTime>
+      <range>12</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityEjectBody" />
+    </comps>
+  </AbilityDef>
+
+</Defs>

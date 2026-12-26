@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Disattiva il dispositivo che assorbe più energia sulla rete elettrica più vicina. Costa calore neurale pari al suo consumo.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Copia un tratto dalla persona toccata. Sostituisce il tratto copiato l'ultima volta.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Ferma il sanguinamento delle ferite peggiori.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>balzo sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Contrai ed espandi rapidamente il tuo corpo, balzando verso un punto lontano.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>salto</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>jade lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Ricarica lo psyfocus dal tuo jade lung o, se è vuoto, sfoga al suo interno il calore neurale.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>sputa acido</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>Sputa acido su un'area.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>sputa fuoco</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>Sputa bile infuocata in linea retta.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>sputa acqua</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>Sputa liquido ignifugo su un'area.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>stappa corpo</PLPH_PopBody.label>
+  <PLPH_PopBody.description>Lancia testa e midollo spinale fuori dal tuo corpo, fino a qualsiasi distanza entro 20 caselle. Abbastanza potente da sfondare muri, aprire porte e mettere fuori combattimento chiunque si trovi sulla traiettoria. Può causare danni cerebrali a seconda della distanza, degli ostacoli e del tuo livello di psyfocus; tuttavia questo si può evitare del tutto indossando un elmo...\n\nPer quanto possa sembrare assurdo e orribile, è il modo più semplice per liberare un Fantasma dalla carne in eccesso, ed è niente in confronto alla promessa di libertà psichica di un corpo fantasma. Puoi sempre scegliere di usare la capacità sul posto per abbandonare il tuo corpo in modo più dignitoso, senza alcun rischio di danni al cervello o al sistema nervoso centrale.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>stappa corpo</PLPH_PopBody.verbProperties.label>
+</LanguageData>

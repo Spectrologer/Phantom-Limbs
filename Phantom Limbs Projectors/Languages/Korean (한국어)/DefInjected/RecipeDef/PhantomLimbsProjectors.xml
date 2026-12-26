@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_InstallHandCannon.label>손 대포 이식</PLP_InstallHandCannon.label>
+  <PLP_InstallHandCannon.description>손 대신 손 대포를 이식합니다.</PLP_InstallHandCannon.description>
+  <PLP_InstallHandCannon.jobString>손 대포 이식 중</PLP_InstallHandCannon.jobString>
+  <PLP_AmputateLimb.label>팔다리 절단</PLP_AmputateLimb.label>
+  <PLP_AmputateLimb.description>건강한 팔이나 다리를 절단합니다.</PLP_AmputateLimb.description>
+  <PLP_AmputateLimb.jobString>팔다리 절단 중</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>비취옥 건틀릿 이식</PLP_InstallJadeGauntlet.label>
+  <PLP_InstallJadeGauntlet.description>손 대신 비취옥 건틀릿을 이식합니다. 투영자가 필요합니다. 수술로 제거할 수는 없지만, 다른 방법으로 회수할 수도 있습니다.</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallJadeGauntlet.jobString>비취옥 건틀릿 이식 중</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.label>정신 투영기 이식</PLP_InstallProjector.label>
+  <PLP_InstallProjector.description>뇌에 정신 투영기를 이식합니다.</PLP_InstallProjector.description>
+  <PLP_InstallProjector.jobString>정신 투영기 이식 중</PLP_InstallProjector.jobString>
+</LanguageData>

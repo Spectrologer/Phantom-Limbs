@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PhantomUpkeep>Psyfokus-Unterhalt</PLP_PhantomUpkeep>
+  <PLP_Efficiency>Effizienz</PLP_Efficiency>
+  <PLP_OverlayBonus>Effizienzbonus</PLP_OverlayBonus>
+  <PLP_OverlayOver>über {0}</PLP_OverlayOver>
+  <PLP_WeaponOverlayPsylink>Psylinkstufe {0}: {1} Stufenbonus</PLP_WeaponOverlayPsylink>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_PhantomsCount>{0} Phantome</PLP_PhantomsCount>
+  <PLP_PhantomCountOne>1 Phantom</PLP_PhantomCountOne>
+
+  <PLP_GizmoLabel>Phantomunterhalt</PLP_GizmoLabel>
+  <PLP_GizmoNoPhantoms>Keine Phantome</PLP_GizmoNoPhantoms>
+  <PLP_GizmoRegen>Regenerieren</PLP_GizmoRegen>
+  <PLP_GizmoRegenTip>Phantomverletzungen regenerieren.\n\nWenn aktiv, heilen Wunden an Phantomen von selbst, aber jeder geheilte Punkt kostet Psyfokus. Die Heilung pausiert bei leerem Psyfokus. Schalte sie aus, um Fokus für mentale Kräfte aufzusparen.</PLP_GizmoRegenTip>
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_GizmoRecovering>Wiederherstellung – steht bei {0} auf</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\nWiederherstellung: Die Phantome sind verblasst und bleiben dunkel, bis der Psyfokus {0} erreicht, damit diese Person einmal aufsteht, statt immer wieder zusammenzubrechen. Kampfunfähige Personen gewinnen Fokus schneller zurück als im Bett.</PLP_GizmoTipRecovering>
+  <PLP_GizmoTip>Psyfokus hält die Phantome dieser Person zusammen.\n\nPsyfokus: {0}\nUnterhalt der aktuellen Phantome: {1}\nProjektion: {2} ({3} Effizienz)\nMax.: {4}\n\nUnter dem Unterhalt wird jedes Phantom schwächer, bis hin zu 0%. Darüber werden sie stärker, bis zum Maximum. Schaden zehrt am Psyfokus; Meditation stellt ihn wieder her, und Ruhen im Bett oder kampfunfähig am Boden liegen bringt ein wenig zurück.</PLP_GizmoTip>
+
+  <PLP_Helmet_DivertStat>Umgelenkte Treffer</PLP_Helmet_DivertStat>
+  <PLP_Helmet_DivertStatDesc>Chance, dass ein Treffer an Kopf oder Torso eines Trägers mit Psyprojektor stattdessen eine Gliedmaße trifft. Steigt mit der Qualität.</PLP_Helmet_DivertStatDesc>
+
+  <PLP_Weapon_Dissipates>{0} von {PAWN_nameDef} löst sich auf.</PLP_Weapon_Dissipates>
+  <PLP_Weapon_CostTip>Pro Einsatz: {0} Psyfokus, {1} Neuralhitze, {2} Blut.</PLP_Weapon_CostTip>
+  <PLP_Ability_BloodCost>Kostet {0} Blut pro Einsatz.</PLP_Ability_BloodCost>
+  <PLP_Blood_Float>-{0} Blut</PLP_Blood_Float>
+  <PLP_Manifest_PickCurrent>{0} (aktuell)</PLP_Manifest_PickCurrent>
+  <PLP_Manifest_Tier>Manifestiert: {0} (Psylinkstufe {1} von {2}).</PLP_Manifest_Tier>
+  <PLP_HandCannon_Tip>Explodiert mit {0} Schaden über {1} Zellen (Psylinkstufe {2} von {3}).</PLP_HandCannon_Tip>
+  <PLP_JenoCannon_Detached>Der Jade-Panzerhandschuh von {PAWN_nameDef} fliegt mit dem Schuss davon.</PLP_JenoCannon_Detached>
+  <PLP_Manifest_Already>bereits in der Hand</PLP_Manifest_Already>
+  <PLP_Manifest_NoHands>keine Hände zum Halten</PLP_Manifest_NoHands>
+  <PLP_Manifest_NoTech>auf Techstufe {0} nichts zu manifestieren</PLP_Manifest_NoTech>
+  <PLP_Manifest_TechLocked>{0}: benötigt Forschung {1}.</PLP_Manifest_TechLocked>
+  <PLP_Manifest_LevelLocked>{0}: benötigt Psylinkstufe {1}.</PLP_Manifest_LevelLocked>
+  <PLP_Manifest_PairLocked>{0}: benötigt zwei belebte Panzerhandschuhe.</PLP_Manifest_PairLocked>
+
+  <PLP_Settings_UpkeepScale>Unterhaltsmultiplikator: {0}</PLP_Settings_UpkeepScale>
+  <PLP_Settings_UpkeepScaleDesc>Skaliert jeglichen Phantomunterhalt: Gliedmaßen, Teile, Überlagerungen, Jadegliedmaßen und manifestierte Waffen. Standard 100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_Settings_Reset>Auf Standard zurücksetzen</PLP_Settings_Reset>
+  <PLP_Settings_ShowProjector>Psyprojektor an Personen anzeigen</PLP_Settings_ShowProjector>
+  <PLP_Settings_ClassicHelmet>Klassisches Aussehen des Phantomhelms</PLP_Settings_ClassicHelmet>
+  <PLP_Settings_BetaArmors>Beta-Rüstungen</PLP_Settings_BetaArmors>
+  <PLP_Settings_BetaArmorsDesc>Fügt einige Beta-Phantomrüstungen hinzu, die es nicht in die finale Version geschafft haben.</PLP_Settings_BetaArmorsDesc>
+  <PLP_Settings_SimpleMode>Einfacher Modus</PLP_Settings_SimpleMode>
+  <PLP_Settings_SimpleModeDesc>Nur der Psyprojektor, Phantomglieder und Überlagerungen. Blendet den Jade-Panzerhandschuh und seine mentalen Kräfte, manifestierte Waffen, Körperkäfig, Helm und Maske samt ihrer Forschung aus.</PLP_Settings_SimpleModeDesc>
+  <PLP_Settings_RestartNeeded>Starte das Spiel neu, um dies anzuwenden.</PLP_Settings_RestartNeeded>
+
+  <PLP_Focus_Label>Fokus: {0}</PLP_Focus_Label>
+  <PLP_Focus_None>keiner</PLP_Focus_None>
+  <PLP_Focus_Desc>Widmet eine Psyfokusreserve von {0} einem Bonus. Linksklick wechselt durch, Rechtsklick wählt aus. Der Bonus gilt nur, solange der Psyfokus über der angehobenen Unterhaltslinie bleibt.</PLP_Focus_Desc>
+  <PLP_Focus_Starved>Fokus ausgehungert</PLP_Focus_Starved>
+  <PLP_Ability_TooHungry>Benötigt mindestens {0} Nahrung.</PLP_Ability_TooHungry>
+  <PLP_Ability_HungerCost>Kostet {0} der Nahrungsleiste. Benötigt mindestens {1} zum Wirken.</PLP_Ability_HungerCost>
+  <PLP_HandCannon_NoAmmo>Benötigt {0} im Inventar.</PLP_HandCannon_NoAmmo>
+  <PLP_HandCannonImplant_Tip>Verwendet {0} aus dem Inventar.\nVersager: {1}. Verbrennung: {2}. Rückschlag: {3}.</PLP_HandCannonImplant_Tip>
+  <PLP_HandCannonImplant_TipNoAmmo>Versager: {0}. Verbrennung: {1}. Rückschlag: {2}.</PLP_HandCannonImplant_TipNoAmmo>
+  <PLP_HandCannon_HitChance>Trefferchance: {0}.</PLP_HandCannon_HitChance>
+  <PLP_HandCannon_Dud>Versager</PLP_HandCannon_Dud>
+  <PLP_HandCannon_Scorch>verbrannt</PLP_HandCannon_Scorch>
+  <PLP_HandCannon_Backfire>Rückschlag!</PLP_HandCannon_Backfire>
+  <PLP_HandCannon_WallSlam>Aufprall</PLP_HandCannon_WallSlam>
+  <PLP_HandCannon_BackfireMsg>Die Handkanone von {PAWN_nameDef} ist nach hinten losgegangen.</PLP_HandCannon_BackfireMsg>
+  <PLP_GizmoTipFocus>\n\nFokus: {0}, reserviert {1} Psyfokus.</PLP_GizmoTipFocus>
+
+  <PLP_AlertFadingLabel>Phantome verblassen</PLP_AlertFadingLabel>
+  <PLP_AlertFadingDesc>Diese Kolonisten haben nicht mehr genug Psyfokus, um ihre Phantome in voller Stärke zu halten. Ein verblasstes Phantomorgan ist ein versagendes Organ.\n\nLass sie meditieren, sich behandeln lassen und sich erholen.</PLP_AlertFadingDesc>
+
+  <PLP_JadeArm_Limp>Schlaff: wird von niemandem belebt.</PLP_JadeArm_Limp>
+
+  <PLP_PsychicAmmo_Toggle>Psycho-Kugeln an?</PLP_PsychicAmmo_Toggle>
+  <PLP_PsychicAmmo_ToggleDesc>Wenn aktiv, bleibt das Magazin voller Psycho-Patronen; echte Patronen kommen zurück ins Inventar.\n\nJede abgefeuerte Patrone kostet {0} Psyfokus, {1} Neuralhitze und {2} Blutverlust. Die Waffe stoppt, sobald eines davon ausgeht, und treibt den Blutverlust nie über {3}.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_PsychicAmmo_CostFactor>Munitionsart {0}: Kosten ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_PsychicAmmo_BadWeapon>Diese Waffe hat kein Magazin. Psycho-Patronen benötigen eine Magazinwaffe, die keine Granate und kein Werfer ist.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_CaptorHoldsBuilding>{CAPTOR_labelShort} lebt noch.</PLP_CaptorHoldsBuilding>
+
+</LanguageData>

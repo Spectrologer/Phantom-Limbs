@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLP_PhantomUpkeep>초집중 유지비</PLP_PhantomUpkeep>
+  <PLP_Efficiency>능률</PLP_Efficiency>
+  <PLP_OverlayBonus>능률 보너스</PLP_OverlayBonus>
+  <PLP_OverlayOver>{0} 위</PLP_OverlayOver>
+  <PLP_WeaponOverlayPsylink>정신력 증폭 {0}단계: 단계 보너스 {1}</PLP_WeaponOverlayPsylink>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_PhantomsCount>환영 {0}개</PLP_PhantomsCount>
+  <PLP_PhantomCountOne>환영 1개</PLP_PhantomCountOne>
+
+  <PLP_GizmoLabel>환영 유지비</PLP_GizmoLabel>
+  <PLP_GizmoNoPhantoms>환영 없음</PLP_GizmoNoPhantoms>
+  <PLP_GizmoRegen>재생</PLP_GizmoRegen>
+  <PLP_GizmoRegenTip>환영의 부상을 재생합니다.\n\n켜져 있는 동안 환영의 상처가 저절로 낫지만, 치유되는 1포인트마다 초집중이 소모됩니다. 초집중이 바닥나면 치유가 일시 중지됩니다. 초능력에 쓸 집중을 아끼려면 끄십시오.</PLP_GizmoRegenTip>
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_GizmoRecovering>회복 중: {0}에서 복귀</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\n회복 중: 환영이 흐려졌으며 초집중이 {0}에 도달할 때까지 꺼진 상태로 유지됩니다. 그래서 이 인물은 반복해서 쓰러지지 않고 한 번에 일어납니다. 쓰러진 인물은 침대에서보다 더 빨리 집중을 회복합니다.</PLP_GizmoTipRecovering>
+  <PLP_GizmoTip>초집중이 이 인물의 환영을 유지합니다.\n\n초집중: {0}\n현재 환영 유지비: {1}\n투영: {2} (능률 {3})\n최대: {4}\n\n유지비 미만이면 모든 환영이 0%를 향해 약해집니다. 초과하면 최대치를 향해 강해집니다. 피해는 초집중을 소모시키고, 명상은 회복시키며, 침대에서 쉬거나 쓰러져 누워 있으면 조금씩 회복됩니다.</PLP_GizmoTip>
+
+  <PLP_Helmet_DivertStat>타격 전환</PLP_Helmet_DivertStat>
+  <PLP_Helmet_DivertStatDesc>정신 투영기를 지닌 착용자의 머리나 몸통에 대한 타격이 대신 팔다리로 향할 확률입니다. 품질에 따라 증가합니다.</PLP_Helmet_DivertStatDesc>
+
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}의 {0}(이)가 소멸했습니다.</PLP_Weapon_Dissipates>
+  <PLP_Weapon_CostTip>사용할 때마다: 초집중 {0}, 신경열 {1}, 혈액 {2}.</PLP_Weapon_CostTip>
+  <PLP_Ability_BloodCost>시전할 때마다 혈액 {0} 소모.</PLP_Ability_BloodCost>
+  <PLP_Blood_Float>혈액 -{0}</PLP_Blood_Float>
+  <PLP_Manifest_PickCurrent>{0} (현재)</PLP_Manifest_PickCurrent>
+  <PLP_Manifest_Tier>구현: {0} (정신력 증폭 {1}/{2}단계).</PLP_Manifest_Tier>
+  <PLP_HandCannon_Tip>{1}칸 범위에 {0} 폭발 피해 (정신력 증폭 {2}/{3}단계).</PLP_HandCannon_Tip>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}의 비취옥 건틀릿이 발사와 함께 날아갔습니다.</PLP_JenoCannon_Detached>
+  <PLP_Manifest_Already>이미 손에 들고 있음</PLP_Manifest_Already>
+  <PLP_Manifest_NoHands>들 손이 없음</PLP_Manifest_NoHands>
+  <PLP_Manifest_NoTech>{0} 기술 수준에서는 구현할 것이 없음</PLP_Manifest_NoTech>
+  <PLP_Manifest_TechLocked>{0}: {1} 연구 필요.</PLP_Manifest_TechLocked>
+  <PLP_Manifest_LevelLocked>{0}: 정신력 증폭 {1}단계 필요.</PLP_Manifest_LevelLocked>
+  <PLP_Manifest_PairLocked>{0}: 움직이는 건틀릿 두 개 필요.</PLP_Manifest_PairLocked>
+
+  <PLP_Settings_UpkeepScale>유지비 배율: {0}</PLP_Settings_UpkeepScale>
+  <PLP_Settings_UpkeepScaleDesc>팔다리, 부위, 덧씌움, 비취옥 팔다리, 구현된 무기 등 모든 환영 유지비를 조정합니다. 기본값 100%.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_Settings_Reset>기본값으로 초기화</PLP_Settings_Reset>
+  <PLP_Settings_ShowProjector>인물에게 정신 투영기 표시</PLP_Settings_ShowProjector>
+  <PLP_Settings_ClassicHelmet>고전 환영 투구 외형</PLP_Settings_ClassicHelmet>
+  <PLP_Settings_BetaArmors>베타 방어구</PLP_Settings_BetaArmors>
+  <PLP_Settings_BetaArmorsDesc>최종판에 들어가지 못한 베타 환영 방어구를 몇 가지 추가합니다.</PLP_Settings_BetaArmorsDesc>
+  <PLP_Settings_SimpleMode>간단 모드</PLP_Settings_SimpleMode>
+  <PLP_Settings_SimpleModeDesc>정신 투영기, 환영 팔다리, 덧씌움만 사용합니다. 비취옥 건틀릿과 그 초능력, 구현된 무기, 신체 우리, 투구, 가면 및 관련 연구를 숨깁니다.</PLP_Settings_SimpleModeDesc>
+  <PLP_Settings_RestartNeeded>적용하려면 게임을 다시 시작하십시오.</PLP_Settings_RestartNeeded>
+
+  <PLP_Focus_Label>집중: {0}</PLP_Focus_Label>
+  <PLP_Focus_None>없음</PLP_Focus_None>
+  <PLP_Focus_Desc>초집중 {0}을 비축해 하나의 보너스에 할당합니다. 왼쪽 클릭으로 순환하고, 오른쪽 클릭으로 선택합니다. 보너스는 초집중이 높아진 유지비 선보다 위에 있는 동안에만 적용됩니다.</PLP_Focus_Desc>
+  <PLP_Focus_Starved>집중 결핍</PLP_Focus_Starved>
+  <PLP_Ability_TooHungry>허기 수치가 최소 {0} 필요합니다.</PLP_Ability_TooHungry>
+  <PLP_Ability_HungerCost>허기 막대의 {0}을 소모합니다. 시전하려면 최소 {1}이 필요합니다.</PLP_Ability_HungerCost>
+  <PLP_HandCannon_NoAmmo>소지품에 {0}(이)가 필요합니다.</PLP_HandCannon_NoAmmo>
+  <PLP_HandCannonImplant_Tip>소지품의 {0}(을)를 사용합니다.\n불발: {1}. 그을림: {2}. 역화: {3}.</PLP_HandCannonImplant_Tip>
+  <PLP_HandCannonImplant_TipNoAmmo>불발: {0}. 그을림: {1}. 역화: {2}.</PLP_HandCannonImplant_TipNoAmmo>
+  <PLP_HandCannon_HitChance>명중률: {0}.</PLP_HandCannon_HitChance>
+  <PLP_HandCannon_Dud>불발</PLP_HandCannon_Dud>
+  <PLP_HandCannon_Scorch>그을림</PLP_HandCannon_Scorch>
+  <PLP_HandCannon_Backfire>역화!</PLP_HandCannon_Backfire>
+  <PLP_HandCannon_WallSlam>충돌</PLP_HandCannon_WallSlam>
+  <PLP_HandCannon_BackfireMsg>{PAWN_nameDef}의 손 대포가 역화했습니다.</PLP_HandCannon_BackfireMsg>
+  <PLP_GizmoTipFocus>\n\n집중: {0}, 초집중 {1} 비축 중.</PLP_GizmoTipFocus>
+
+  <PLP_AlertFadingLabel>환영 흐려짐</PLP_AlertFadingLabel>
+  <PLP_AlertFadingDesc>이 정착민들은 환영을 최대 강도로 유지할 초집중이 부족합니다. 흐려진 환영 장기는 기능을 잃은 장기입니다.\n\n명상, 치료, 휴식을 하게 하십시오.</PLP_AlertFadingDesc>
+
+  <PLP_JadeArm_Limp>늘어짐: 움직이는 사람이 없습니다.</PLP_JadeArm_Limp>
+
+  <PLP_PsychicAmmo_Toggle>정신 탄환 사용?</PLP_PsychicAmmo_Toggle>
+  <PLP_PsychicAmmo_ToggleDesc>켜면 탄창이 정신 탄환으로 가득 찬 상태로 유지되며, 실제 탄환은 소지품으로 돌아갑니다.\n\n한 발 쏠 때마다 초집중 {0}, 신경열 {1}, 혈액 손실 {2}이 발생합니다. 어느 하나라도 바닥나면 사격이 멈추며, 혈액 손실은 {3}을 넘지 않습니다.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_PsychicAmmo_CostFactor>{0} 탄약: 비용 ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_PsychicAmmo_BadWeapon>이 무기는 탄창을 쓰지 않습니다. 정신 탄환에는 수류탄이나 발사기가 아닌 탄창식 무기가 필요합니다.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_CaptorHoldsBuilding>{CAPTOR_labelShort}(이)가 아직 살아 있습니다.</PLP_CaptorHoldsBuilding>
+
+</LanguageData>

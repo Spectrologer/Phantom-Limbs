@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <AbilityDef>
+    <defName>PLPH_PopBody</defName>
+    <label>pop body</label>
+    <description>Launch your head and spinal cord from your body, up to any distance within 20 tiles. Powerful enough to punch through walls, open doors, and hit any number of people in the way. May cause brain damage depending on the distance, obstacles, and your level of psyfocus, however this can be completely mitigated if wearing a helmet...\n\nWhile this may seem absurd and horrific, it's the easiest way to remove excess meat from a Phantom, and it's nothing compared to the promise of the psychic freedom of a phantom body. You can always choose to use the ability in place to shed your body in a more dignified manner, with no threat of brain or central nervous system damage.</description>
+    <iconPath>UI/PLPH/Abilities/PopBody</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <jobDef>CastJump</jobDef>
+    <verbProperties>
+      <verbClass>PhantomLimbsPhantoms.Verb_PopBody</verbClass>
+      <label>pop body</label>
+      <violent>false</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>1</warmupTime>
+      <range>20</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityPopBody">
+        <brainDamagePerTile>0.2</brainDamagePerTile>
+        <brainDamagePerWall>2</brainDamagePerWall>
+        <brainDamagePerHit>2</brainDamagePerHit>
+        <brainDamageChancePerPoint>0.1</brainDamageChancePerPoint>
+        <psyfocusProtection>0.75</psyfocusProtection>
+        <wallDamageFraction>0.05</wallDamageFraction>
+        <impactDamagePerLevel>
+          <li>32</li>
+          <li>32</li>
+          <li>45</li>
+          <li>45</li>
+          <li>65</li>
+          <li>65</li>
+        </impactDamagePerLevel>
+        <impactArmorPenetration>2</impactArmorPenetration>
+        <bloodFilth>40</bloodFilth>
+        <bloodRadius>2.9</bloodRadius>
+        <launchEffecter>MeatExplosion</launchEffecter>
+        <leatherPiles>2~3</leatherPiles>
+        <leatherPerPile>2~4</leatherPerPile>
+        <meatPiles>2~3</meatPiles>
+        <meatPerPile>3~6</meatPerPile>
+        <remainsRadius>2.9</remainsRadius>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_PopThrone</defName>
+    <label>pop throne</label>
+    <description>Forcefully eject yourself from the throne. This destroys the throne in the process, and the effect is similar to ejecting from an organic body.</description>
+    <iconPath>UI/PLPH/Abilities/PopBody</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <jobDef>CastJump</jobDef>
+    <verbProperties>
+      <verbClass>PhantomLimbsPhantoms.Verb_PopBody</verbClass>
+      <label>pop throne</label>
+      <violent>false</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>1</warmupTime>
+      <range>20</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityPopBody">
+        <fromThrone>true</fromThrone>
+        <brainDamagePerTile>0.2</brainDamagePerTile>
+        <brainDamagePerWall>2</brainDamagePerWall>
+        <brainDamagePerHit>2</brainDamagePerHit>
+        <brainDamageChancePerPoint>0.1</brainDamageChancePerPoint>
+        <psyfocusProtection>0.75</psyfocusProtection>
+        <wallDamageFraction>0.05</wallDamageFraction>
+        <impactDamagePerLevel>
+          <li>32</li>
+          <li>32</li>
+          <li>45</li>
+          <li>45</li>
+          <li>65</li>
+          <li>65</li>
+        </impactDamagePerLevel>
+        <impactArmorPenetration>2</impactArmorPenetration>
+        <bloodFilth>40</bloodFilth>
+        <bloodRadius>2.9</bloodRadius>
+        <launchEffecter>MeatExplosion</launchEffecter>
+      </li>
+    </comps>
+  </AbilityDef>
+
+</Defs>

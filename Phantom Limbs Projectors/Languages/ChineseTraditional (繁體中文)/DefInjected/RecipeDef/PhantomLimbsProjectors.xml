@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_InstallHandCannon.label>安裝手砲</PLP_InstallHandCannon.label>
+  <PLP_InstallHandCannon.description>安裝手砲以取代一隻手掌。</PLP_InstallHandCannon.description>
+  <PLP_InstallHandCannon.jobString>安裝手砲</PLP_InstallHandCannon.jobString>
+  <PLP_AmputateLimb.label>截除肢體</PLP_AmputateLimb.label>
+  <PLP_AmputateLimb.description>切除一條健康的手臂或腿。</PLP_AmputateLimb.description>
+  <PLP_AmputateLimb.jobString>截除肢體</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>安裝翡翠手甲</PLP_InstallJadeGauntlet.label>
+  <PLP_InstallJadeGauntlet.description>安裝翡翠手甲以取代一隻手掌。需要投射者。無法透過手術移除，但或許能透過其他途徑取回。</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallJadeGauntlet.jobString>安裝翡翠手甲</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.label>安裝心靈投射器</PLP_InstallProjector.label>
+  <PLP_InstallProjector.description>在大腦中安裝心靈投射器。</PLP_InstallProjector.description>
+  <PLP_InstallProjector.jobString>安裝心靈投射器</PLP_InstallProjector.jobString>
+</LanguageData>

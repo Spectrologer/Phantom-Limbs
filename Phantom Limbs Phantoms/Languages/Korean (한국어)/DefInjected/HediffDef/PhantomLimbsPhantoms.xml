@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Rigidline.label>리지드라인</PLPH_Rigidline.label>
+  <PLPH_Rigidline.description>완벽하게 기하학적인 형태로 몸을 더 튼튼하게 만드는 장기입니다. 이 환영은 완전히 알몸이어도 정신력 증폭 단계에 따라 방어구 보너스를 받습니다. 정신력 증폭 1단계에서는 튼튼한 가죽 재킷에 해당하고, 6단계에서는 근위대 갑옷에 해당합니다.</PLPH_Rigidline.description>
+  <PLPH_Oenicle.label>오에니클</PLPH_Oenicle.label>
+  <PLPH_Oenicle.description>당신 대신 잠을 자 주는 작은 장기 녀석입니다. 생체리듬 반감기의 정신적 부담 전가와 달리, 오에니클은 의식에 불이익을 주지 않고 초집중 유지비 10%만 추가로 요구합니다. 유지비는 정신력 증폭 단계마다 1%씩 줄어듭니다. 전혀 잠을 자지 않으면 인물의 정신 상태에 나쁜 영향을 미치기 쉽습니다. 1~2주마다 교체하는 게 어떨까요? 환영이나 오에니클이 망가지면 무슨 일이 일어날지 아무도 모릅니다.</PLPH_Oenicle.description>
+  <PLPH_KidneyBean.label>키드니 빈</PLPH_KidneyBean.label>
+  <PLPH_KidneyBean.description>낡고 시시한 신장을 대신하는 작은 강낭콩 모양의 장기입니다. 이 환영은 술로 인한 필름 끊김이나 약물 과용을 겪지 않습니다. 즐기세요. 안전하게. 버프를 쌓으세요.</PLPH_KidneyBean.description>
+  <PLPH_Shadelites.label>러버글롭</PLPH_Shadelites.label>
+  <PLPH_Shadelites.description>선글라스 모양의 현실 왜곡 장기를 골똘히 생각하면 더 멋져집니다. 이 환영과 상호작용한 인물은 정신력 증폭 단계(1~6)에 따라 1에서 15의 기분 버프를 받습니다. 이 장기는 인물이 하는 모든 일을 자동으로 완전히 재개념화하므로, 그 행동이 부정적인 생각을 일으키는 일은 절대 없습니다. 이제 멋져지는 건 정말 쉽습니다.</PLPH_Shadelites.description>
+  <PLPH_Shabrirach.label>샤브리라크</PLPH_Shabrirach.label>
+  <PLPH_Shabrirach.description>맛있어 보이는 황금빛 포도송이를 닮은 장기입니다. 이 인물은 정신력 증폭 단계에 따라 시각 능률에 10%에서 25%의 보너스를 받습니다. 또한 눈을 잃게 되면 대신 포도 한 알을 잃습니다. 어째서인지 포도는 한 알뿐입니다. 이건 과학이 아닙니다. 매일 초기화됩니다. 머리에 대한 타격은 대신 몸통에 맞습니다.</PLPH_Shabrirach.description>
+  <PLPH_Indorilite.label>인도릴라이트</PLPH_Indorilite.label>
+  <PLPH_Indorilite.description>이 파란 장기 녀석은 감염, 독, 노화, 질병에 면역이 되게 하고 메카노이드에 대한 전반적인 전투 보너스를 줍니다. 하지만 모든 사람을 싫어합니다. 당신과 상호작용한 인물은 기분이 -15 되며, 정신력 증폭 단계에 따라 -5까지 줄어듭니다.</PLPH_Indorilite.description>
+  <PLPH_Jungushmore.label>정구시모어</PLPH_Jungushmore.label>
+  <PLPH_Jungushmore.description>음식을 더 맛있고 더 든든하게 만드는 샌드위치 모양의 장기입니다. 거의 무엇을 먹든 정신력 증폭 단계(1~6)에 따라 긍정적인 생각과 최대 +12의 추가 포만감을 얻습니다. 식인은 여전히 부정적인 생각을 일으키지만, 그렇게 상상하기가 어렵기 때문일 뿐입니다. 사이코패스나 식인종이거나, 그냥 쓸모 있는 신념만 있어도 이 보너스를 받을 수 있습니다.</PLPH_Jungushmore.description>
+  <PLPH_Yesterfilm.label>예스터필름</PLPH_Yesterfilm.label>
+  <PLPH_Yesterfilm.description>옷과 더 잘 어울리는, 피부를 대체하는 장기입니다. 이제 모든 것이 딱 맞기 때문에 모든 옷과 방어구의 보호력이 좋아집니다. 해진 옷도 신경 쓰이지 않습니다. 정신력 증폭 단계에 따라 모든 것이 전설적 품질처럼 느껴집니다. 당연히 이로 인해 방어구가 전반적으로 더 효과적이 됩니다.</PLPH_Yesterfilm.description>
+  <PLPH_JadeLung.label>비취옥 폐</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>초집중을 저장할 수 있는, 우스꽝스러울 정도로 큰 배터리 모양의 장기입니다. 이 비축분을 사용하면 정신력 증폭 단계(1~6)에 따라 초집중을 최대 100%까지 다시 채웁니다. 언제든 사용할 수 있지만 초집중으로 충전해야 하며, 충전량은 정신 유지비 막대에 강조된 초록색 선으로 표시됩니다. 또는 빈 폐를 방열판으로 사용해 현재 열 용량만큼 부담을 덜 수 있습니다. 배출에는 3시간의 재사용 대기시간이 있습니다.</PLPH_JadeLung.description>
+  <PLPH_GoldHeart.label>황금 심장</PLPH_GoldHeart.label>
+  <PLPH_GoldHeart.description>더 좋고 더 호화로운 심장입니다. 기분에 따라 커지며, 최대 150%의 부위 능률과 전반적인 능력치 보너스를 줍니다. 다른 장기와 달리 이 보너스는 정신력 증폭 단계가 아니라 얼마나 잘 적응했는지, 즉 기분(최대 100%)에 따라 달라집니다.</PLPH_GoldHeart.description>
+  <PLPH_Expanden.label>익스팬든</PLPH_Expanden.label>
+  <PLPH_Expanden.description>이 풍선 모양의 장기를 상상하면 몸이 커집니다. 이 환영은 15% 더 크고 근접 공격이 더 세지만, 10% 더 맞기 쉬워집니다. 정신력 증폭 단계에 따라 그 피격 확률이 1%씩, 최대 6까지 줄어듭니다.</PLPH_Expanden.description>
+  <PLPH_Hypestraw.label>하이프스트로</PLPH_Hypestraw.label>
+  <PLPH_Hypestraw.description>피해를 입으면 인물의 이동 속도를 높이는 미끄러운 빨대 모양의 장기입니다. 이 환영은 교전 이탈 시 감속에도 면역이므로, 아무리 평범한 싸움꾼이라도 혼전에서 쓸모 있는 견제 및 측면 공격 요원이 됩니다.</PLPH_Hypestraw.description>
+  <PLPH_Hellcone.label>헬콘</PLPH_Hellcone.label>
+  <PLPH_Hellcone.description>스트레스를 받을 때 자극성 화학 물질을 만들어내는 원뿔 모양의 장기입니다. 이 환영은 이제 초집중이 유지비보다 20% 아래로 떨어져도 살 수 있습니다. 그리고 그 한계의 30% 이내로 다가가면 버틸 수 있도록 10% 보너스를 얻습니다. 두 번째 기회는 놓치기 어렵죠. 그러니 이 장기가 갖고 싶어질 겁니다. 하루에 한 번 회복됩니다.</PLPH_Hellcone.description>
+  <PLPH_Voidorb.label>보이드오브</PLPH_Voidorb.label>
+  <PLPH_Voidorb.description>산소 비축분이 든 속이 빈 거품입니다. 보호 장비 없이 우주 공간에 노출되면 이 장기가 머리 주위로 부풀어 올라 인물이 2시간 동안 비상 보호를 받습니다. 하루에 한 번 초기화됩니다. 늘어난 폐활량 덕분에 초집중 수준에 따라 이동 속도 보너스도 얻고, 물속에서 더 쉽게 움직일 수 있습니다.</PLPH_Voidorb.description>
+  <PLPH_VoidorbBubble.label>보이드오브 거품</PLPH_VoidorbBubble.label>
+  <PLPH_VoidorbBubble.description>보이드오브에 의한 진공 보호입니다.</PLPH_VoidorbBubble.description>
+  <PLPH_Stoicline.label>스토익라인</PLPH_Stoicline.label>
+  <PLPH_Stoicline.description>모욕에 면역이 되게 하는 단단하고 돌기둥 같은 장기입니다. 모욕을 받으면 그 모욕이 고무처럼 튕겨 나가 모욕한 인물에게 돌아가고, 마치 풀로 만든 것처럼 그에게 들러붙습니다. 그러면 상대는 더 화가 납니다. 오크이어와도 함께 작동하지만 조심하세요. 기지의 모두가 당신을 싫어한다면 울화통이 연쇄적으로 번지는 대참사를 일으킬 수 있습니다. 또한 침실을 소유하고 있다면 모든 정신이상은 당신이 방에 숨는 것이 됩니다. 이 두 가지는 서로 관련이 없습니다.</PLPH_Stoicline.description>
+  <PLPH_Orcear.label>오크이어</PLPH_Orcear.label>
+  <PLPH_Orcear.description>듣는 능력을 높여 주는 톱니바퀴 모양의 귀입니다. 이 환영은 벽 뒤에 있는 미발견 인물을 포함해 지도 위 모든 인물의 소리를 들을 수 있습니다. 습격에는 아주 좋지만, 엄격한 군사 활동 외에는 정신 건강에 최악입니다. 당신에 대해 나쁘게 말하는 인물들이 부정적인 생각을 일으킬 수 있기 때문입니다. 내장된 수평계 덕분에 메스꺼움에도 면역입니다. 다행히 다시 집중하지 않고도 켜고 끌 수 있습니다.</PLPH_Orcear.description>
+  <PLPH_Nervejolt.label>너브졸트</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>목에서 축 늘어져 당신을 해파리처럼 보이게만 하는 그 신경계로 뭐라도 해 보세요. 이 콘센트 모양의 장기로 전선에 접속해 그 전력망에 연결된 모든 장치를 망가뜨릴 수 있습니다. 항상 가장 강력한 장치를 노립니다. 그 전력망을 당신이 소유했는지, 정확한 위치를 아는지는 상관없습니다. 전선에 충분히 가까이 있다면 중추신경계 촉수를 뻗어 접속할 수 있습니다. 정밀한 제어가 필요하기 때문에 환영 신체로만 가능합니다. 감당할 수 있는 신경열의 양 외에는 제한이 없습니다.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>에피조</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>예전 것보다 훨씬 품위 있는 턱입니다. 내부의 상상 속 기계를 사용해 인물의 일부를 먹고 그 특성 중 하나를 얻을 수 있습니다. 하루에 한 번 새 특성을 얻을 수 있지만, 이전 특성을 대체합니다. 머리카락 조금 같은 걸 먹으면 되니까 대상에게 부정적인 생각을 일으키지 않습니다. 별일 아닙니다. 정신력 증폭 5단계에서는 대신 특성을 두 개 얻습니다.</PLPH_Epijaw.description>
+  <PLPH_Llabra.label>라브라</PLPH_Llabra.label>
+  <PLPH_Llabra.description>직접 만든 임시변통 액체를 몸속에서 양조할 수 있게 해 주는, 더 간소화된 목구멍-위 조합입니다. 위산, 불, 소화 거품을 각각 하루에 한 번씩 뱉을 수 있습니다.</PLPH_Llabra.description>
+  <PLPH_Cementite.label>시멘타이트</PLPH_Cementite.label>
+  <PLPH_Cementite.description>당밀처럼 걸쭉한, 피를 굳히는 장기입니다. 활성화하면 시멘트 같은 사념체 혈액정수를 소포계 전체에 쏟아내고 스며 나오게 합니다. 이로써 정신력 증폭 단계(1~6)에 따라 최대 4곳의 출혈을 멈춥니다. 하루에 한 번.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>스프로잉기</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>몸통만큼 큰 슬링키 모양의 장기입니다. 환영 신체의 잠재적인 탄성으로만 사용할 수 있습니다. 초집중을 소모해 크게 도약할 수 있으며, 그 비용은 정신력 증폭 단계에 따라 저렴해집니다. 방탄재킷을 입은 것과 같은 고정 방어구 보너스를 줍니다. 코일이 많기 때문입니다.</PLPH_Sproingy.description>
+  <PLPH_Memecede.label>밈시드</PLPH_Memecede.label>
+  <PLPH_Memecede.description>이제 당신의 생각이 깃든 선홍색 앙크 모양의 장기입니다. 죽게 되면 대신 공격자의 의식을 덮어씁니다. 그 에너지는 예전 육체의 남은 부분에서 착취하며, 그 과정에서 육체는 파괴됩니다. 다른 인물이 아닌 무언가 때문에 죽었다면, 뭐, 운이 없었네요. 안타깝게도 (아니면 다행히도 owo?) 이건 동물에게도 통합니다.</PLPH_Memecede.description>
+  <PLPH_MemecedeHost.label>덮어씌워짐</PLPH_MemecedeHost.label>
+  <PLPH_MemecedeHost.description>환영의 밈시드에 의해 덮어씌워졌습니다.</PLPH_MemecedeHost.description>
+  <PLPH_Phantom.label>환영의 피</PLPH_Phantom.label>
+  <PLPH_Phantom.description>이 투영자에게는 환영의 피가 흐릅니다. 비취옥 건틀릿과 구현된 무기는 더 이상 작동하지 않으며, 환영 신체가 형성되면 두개골 안에 들어가지 않는 보철물이나 이식물은 더 이상 받을 수 없지만, 머리가 살아 있는 한 환영 장기를 만들어낼 수 있습니다. 이 환영은 자신의 내부를 시각화하는 고유한 능력으로 몸속의 생귀오파지 변형이식체를 장악하고, 대신 초집중을 더 안쪽으로 끌어들였습니다. 머리를 잘라내면 환영은 사실상 중추신경계 해파리 같은 존재가 됩니다.\n\n초집중이 총 유지비(30% 이상) 아래로 떨어지면 환영 신체가 죽고, 환영도 함께 죽습니다. 환영은 쓰러졌을 때와 휴식할 때 초집중 회복량이 두 배입니다.</PLPH_Phantom.description>
+  <PLPH_OrganManifestation.label>환영 장기</PLPH_OrganManifestation.label>
+  <PLPH_OrganManifestation.description>환영이 잃은 장기를 대신해 투영한 장기입니다.</PLPH_OrganManifestation.description>
+  <PLPH_OrganManifestation.labelNoun>환영 장기</PLPH_OrganManifestation.labelNoun>
+  <PLPH_PhantomBody.label>환영 신체</PLPH_PhantomBody.label>
+  <PLPH_PhantomBody.description>이 환영은 자기 몸이라는 개념에 집중하고 있습니다. 집중을 잃으면 사망합니다.</PLPH_PhantomBody.description>
+  <PLPH_PhantomBody.labelNoun>환영 신체</PLPH_PhantomBody.labelNoun>
+  <PLPH_Manifestation.label>환영 팔다리</PLPH_Manifestation.label>
+  <PLPH_Manifestation.description>환영이 잃은 팔다리를 대신해 투영한 팔다리입니다.</PLPH_Manifestation.description>
+  <PLPH_Manifestation.labelNoun>환영 팔다리</PLPH_Manifestation.labelNoun>
+  <PLPH_EyeManifestation.label>환영 눈</PLPH_EyeManifestation.label>
+  <PLPH_EyeManifestation.description>환영이 잃은 눈을 대신해 투영한 눈입니다.</PLPH_EyeManifestation.description>
+  <PLPH_EyeManifestation.labelNoun>환영 눈</PLPH_EyeManifestation.labelNoun>
+  <PLPH_PartManifestation.label>환영 부위</PLPH_PartManifestation.label>
+  <PLPH_PartManifestation.description>환영이 잃은 신체 부위를 대신해 투영한 신체 부위입니다.</PLPH_PartManifestation.description>
+  <PLPH_PartManifestation.labelNoun>환영 부위</PLPH_PartManifestation.labelNoun>
+  <PLPH_FeatureManifestation.label>환영 소부위</PLPH_FeatureManifestation.label>
+  <PLPH_FeatureManifestation.description>환영이 잃은 작은 부위를 대신해 투영한 것입니다.</PLPH_FeatureManifestation.description>
+  <PLPH_FeatureManifestation.labelNoun>환영 소부위</PLPH_FeatureManifestation.labelNoun>
+</LanguageData>

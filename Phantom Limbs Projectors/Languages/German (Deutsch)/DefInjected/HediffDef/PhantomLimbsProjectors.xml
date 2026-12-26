@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_HandCannon.label>Handkanone</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Ein Becken, das über eine Handprothese gesetzt wird. Taugt recht ordentlich zum Zuschlagen und zum Verschießen von Kugeln, ist aber für alles andere schlecht.</PLP_HandCannon.description>
+  <PLP_HandCannon.labelNoun>eine Handkanone</PLP_HandCannon.labelNoun>
+  <PLP_FocusAiming.label>fokussiertes Zielen</PLP_FocusAiming.label>
+  <PLP_FocusAiming.description>Eine Psyfokusreserve fürs Zielen. Schüsse werden schneller ausgerichtet, und Nahkampfschläge erholen sich früher. Wirkt nur, solange der Psyfokus über der angehobenen Unterhaltslinie bleibt.</PLP_FocusAiming.description>
+  <PLP_FocusAiming.stages.0.label>ausgehungert</PLP_FocusAiming.stages.0.label>
+  <PLP_FocusReloads.label>fokussiertes Nachladen</PLP_FocusReloads.label>
+  <PLP_FocusReloads.description>Eine Psyfokusreserve zwischen den Schüssen. Fernkampfwaffen sind schneller wieder bereit, Nahkampfschläge treffen härter. Wirkt nur, solange der Psyfokus über der angehobenen Unterhaltslinie bleibt.</PLP_FocusReloads.description>
+  <PLP_FocusReloads.stages.0.label>ausgehungert</PLP_FocusReloads.stages.0.label>
+  <PLP_FocusAccuracy.label>fokussierte Treffsicherheit</PLP_FocusAccuracy.label>
+  <PLP_FocusAccuracy.description>Eine Psyfokusreserve für den Treffer selbst. Schüsse und Nahkampfschläge treffen häufiger. Wirkt nur, solange der Psyfokus über der angehobenen Unterhaltslinie bleibt.</PLP_FocusAccuracy.description>
+  <PLP_FocusAccuracy.stages.0.label>ausgehungert</PLP_FocusAccuracy.stages.0.label>
+  <PLP_FocusRange.label>fokussierte Reichweite</PLP_FocusRange.label>
+  <PLP_FocusRange.description>Eine Psyfokusreserve für die Distanz. Fernkampfwaffen reichen weiter, Nahkämpfer laufen schneller. Wirkt nur, solange der Psyfokus über der angehobenen Unterhaltslinie bleibt.</PLP_FocusRange.description>
+  <PLP_FocusRange.stages.0.label>ausgehungert</PLP_FocusRange.stages.0.label>
+  <PLP_JadeGauntlet.label>Jade-Panzerhandschuh</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Eine Jadehand mit zwei ineinandergreifenden Gliedern an jedem Knöchel. Kann bei jedem implantiert werden, hängt aber bei allen außer einem Projektor schlaff herab; dieser kann sie beleben und damit mentale Energie formen.</PLP_JadeGauntlet.description>
+  <PLP_JadeGauntlet.labelNoun>ein Jade-Panzerhandschuh</PLP_JadeGauntlet.labelNoun>
+  <PLP_JadeGauntlet.stages.0.label>schlaff</PLP_JadeGauntlet.stages.0.label>
+  <PLP_JadeGauntlet.stages.1.label>schwach</PLP_JadeGauntlet.stages.1.label>
+  <PLP_JadeGauntlet.stages.2.label>schwach</PLP_JadeGauntlet.stages.2.label>
+  <PLP_JadeGauntlet.stages.3.label>schwach</PLP_JadeGauntlet.stages.3.label>
+  <PLP_JadeGauntlet.stages.4.label>funktionsfähig</PLP_JadeGauntlet.stages.4.label>
+  <PLP_JadeGauntlet.stages.5.label>funktionsfähig</PLP_JadeGauntlet.stages.5.label>
+  <PLP_JadeGauntlet.stages.6.label>gesund</PLP_JadeGauntlet.stages.6.label>
+  <PLP_JadeGauntlet.stages.7.label>stark</PLP_JadeGauntlet.stages.7.label>
+  <PLP_Projector.label>Psyprojektor</PLP_Projector.label>
+  <PLP_Projector.description>Eine Jadebrille mit nach innen gerichteten Spiegeln, die über den Augen getragen wird. Sie ist mit Nadeln versehen, die gerade so durch den Schädel dringen und auf der grauen Substanz des Gehirns ruhen. Mit dem nun visualisierten Nervensystem kann der Psywirker Phantome anstelle jeder verlorenen Gliedmaße und jedes verlorenen Teils projizieren. Der Träger ist dann ein Projektor, und seine Projektion ist nur so stabil wie sein Psyfokus und seine mentale Sensibilität.\n\nSie geht nie wieder ab. Wird sie je herausgerissen, stirbt der Träger mit ihr.</PLP_Projector.description>
+  <PLP_Projector.labelNoun>ein Psyprojektor</PLP_Projector.labelNoun>
+  <PLP_Manifestation.label>Phantomglied</PLP_Manifestation.label>
+  <PLP_Manifestation.description>Projizierter Ersatz für eine verlorene Gliedmaße. Kann verletzt werden. Stärke richtet sich nach Psyfokus und mentaler Sensibilität.</PLP_Manifestation.description>
+  <PLP_Manifestation.labelNoun>ein Phantomglied</PLP_Manifestation.labelNoun>
+  <PLP_Manifestation.stages.0.label>verschwunden</PLP_Manifestation.stages.0.label>
+  <PLP_Manifestation.stages.1.label>schwach</PLP_Manifestation.stages.1.label>
+  <PLP_Manifestation.stages.2.label>schwach</PLP_Manifestation.stages.2.label>
+  <PLP_Manifestation.stages.3.label>schwach</PLP_Manifestation.stages.3.label>
+  <PLP_Manifestation.stages.4.label>funktionsfähig</PLP_Manifestation.stages.4.label>
+  <PLP_Manifestation.stages.5.label>funktionsfähig</PLP_Manifestation.stages.5.label>
+  <PLP_Manifestation.stages.6.label>gesund</PLP_Manifestation.stages.6.label>
+  <PLP_Manifestation.stages.7.label>gesund</PLP_Manifestation.stages.7.label>
+  <PLP_Manifestation.stages.8.label>stark</PLP_Manifestation.stages.8.label>
+  <PLP_Manifestation.stages.9.label>stark</PLP_Manifestation.stages.9.label>
+  <PLP_Manifestation.stages.10.label>stark</PLP_Manifestation.stages.10.label>
+  <PLP_Manifestation.stages.11.label>stark</PLP_Manifestation.stages.11.label>
+  <PLP_Manifestation.stages.12.label>hyperreal</PLP_Manifestation.stages.12.label>
+  <PLP_Manifestation.stages.13.label>hyperreal</PLP_Manifestation.stages.13.label>
+  <PLP_EyeManifestation.label>Phantomauge</PLP_EyeManifestation.label>
+  <PLP_EyeManifestation.description>Ein Auge, das anstelle eines verlorenen projiziert wird. Es kann wie Fleisch verletzt werden und kostet im Unterhalt mehr Fokus als manche Gliedmaßen.</PLP_EyeManifestation.description>
+  <PLP_EyeManifestation.labelNoun>ein Phantomauge</PLP_EyeManifestation.labelNoun>
+  <PLP_EyeManifestation.stages.0.label>verschwunden</PLP_EyeManifestation.stages.0.label>
+  <PLP_EyeManifestation.stages.1.label>schwach</PLP_EyeManifestation.stages.1.label>
+  <PLP_EyeManifestation.stages.2.label>schwach</PLP_EyeManifestation.stages.2.label>
+  <PLP_EyeManifestation.stages.3.label>schwach</PLP_EyeManifestation.stages.3.label>
+  <PLP_EyeManifestation.stages.4.label>funktionsfähig</PLP_EyeManifestation.stages.4.label>
+  <PLP_EyeManifestation.stages.5.label>funktionsfähig</PLP_EyeManifestation.stages.5.label>
+  <PLP_EyeManifestation.stages.6.label>gesund</PLP_EyeManifestation.stages.6.label>
+  <PLP_EyeManifestation.stages.7.label>gesund</PLP_EyeManifestation.stages.7.label>
+  <PLP_EyeManifestation.stages.8.label>stark</PLP_EyeManifestation.stages.8.label>
+  <PLP_EyeManifestation.stages.9.label>stark</PLP_EyeManifestation.stages.9.label>
+  <PLP_EyeManifestation.stages.10.label>stark</PLP_EyeManifestation.stages.10.label>
+  <PLP_EyeManifestation.stages.11.label>stark</PLP_EyeManifestation.stages.11.label>
+  <PLP_EyeManifestation.stages.12.label>hyperreal</PLP_EyeManifestation.stages.12.label>
+  <PLP_EyeManifestation.stages.13.label>hyperreal</PLP_EyeManifestation.stages.13.label>
+  <PLP_PartManifestation.label>Phantomteil</PLP_PartManifestation.label>
+  <PLP_PartManifestation.description>Projizierter Ersatz für einen verlorenen Körperteil. Kann verletzt werden. Stärke richtet sich nach Psyfokus und mentaler Sensibilität.</PLP_PartManifestation.description>
+  <PLP_PartManifestation.labelNoun>ein Phantomteil</PLP_PartManifestation.labelNoun>
+  <PLP_PartManifestation.stages.0.label>verschwunden</PLP_PartManifestation.stages.0.label>
+  <PLP_PartManifestation.stages.1.label>schwach</PLP_PartManifestation.stages.1.label>
+  <PLP_PartManifestation.stages.2.label>schwach</PLP_PartManifestation.stages.2.label>
+  <PLP_PartManifestation.stages.3.label>schwach</PLP_PartManifestation.stages.3.label>
+  <PLP_PartManifestation.stages.4.label>funktionsfähig</PLP_PartManifestation.stages.4.label>
+  <PLP_PartManifestation.stages.5.label>funktionsfähig</PLP_PartManifestation.stages.5.label>
+  <PLP_PartManifestation.stages.6.label>gesund</PLP_PartManifestation.stages.6.label>
+  <PLP_PartManifestation.stages.7.label>gesund</PLP_PartManifestation.stages.7.label>
+  <PLP_PartManifestation.stages.8.label>stark</PLP_PartManifestation.stages.8.label>
+  <PLP_PartManifestation.stages.9.label>stark</PLP_PartManifestation.stages.9.label>
+  <PLP_PartManifestation.stages.10.label>stark</PLP_PartManifestation.stages.10.label>
+  <PLP_PartManifestation.stages.11.label>stark</PLP_PartManifestation.stages.11.label>
+  <PLP_PartManifestation.stages.12.label>hyperreal</PLP_PartManifestation.stages.12.label>
+  <PLP_PartManifestation.stages.13.label>hyperreal</PLP_PartManifestation.stages.13.label>
+  <PLP_FeatureManifestation.label>Phantom-Kleinteil</PLP_FeatureManifestation.label>
+  <PLP_FeatureManifestation.description>Ein kleiner Körperteil, der anstelle eines verlorenen projiziert wird. Er kann wie Fleisch verletzt werden und kostet wenig Konzentration.</PLP_FeatureManifestation.description>
+  <PLP_FeatureManifestation.labelNoun>ein Phantom-Kleinteil</PLP_FeatureManifestation.labelNoun>
+  <PLP_FeatureManifestation.stages.0.label>verschwunden</PLP_FeatureManifestation.stages.0.label>
+  <PLP_FeatureManifestation.stages.1.label>schwach</PLP_FeatureManifestation.stages.1.label>
+  <PLP_FeatureManifestation.stages.2.label>schwach</PLP_FeatureManifestation.stages.2.label>
+  <PLP_FeatureManifestation.stages.3.label>schwach</PLP_FeatureManifestation.stages.3.label>
+  <PLP_FeatureManifestation.stages.4.label>funktionsfähig</PLP_FeatureManifestation.stages.4.label>
+  <PLP_FeatureManifestation.stages.5.label>funktionsfähig</PLP_FeatureManifestation.stages.5.label>
+  <PLP_FeatureManifestation.stages.6.label>gesund</PLP_FeatureManifestation.stages.6.label>
+  <PLP_FeatureManifestation.stages.7.label>gesund</PLP_FeatureManifestation.stages.7.label>
+  <PLP_FeatureManifestation.stages.8.label>stark</PLP_FeatureManifestation.stages.8.label>
+  <PLP_FeatureManifestation.stages.9.label>stark</PLP_FeatureManifestation.stages.9.label>
+  <PLP_FeatureManifestation.stages.10.label>stark</PLP_FeatureManifestation.stages.10.label>
+  <PLP_FeatureManifestation.stages.11.label>stark</PLP_FeatureManifestation.stages.11.label>
+  <PLP_FeatureManifestation.stages.12.label>hyperreal</PLP_FeatureManifestation.stages.12.label>
+  <PLP_FeatureManifestation.stages.13.label>hyperreal</PLP_FeatureManifestation.stages.13.label>
+  <PLP_OverlayManifestation.label>Phantomüberlagerung</PLP_OverlayManifestation.label>
+  <PLP_OverlayManifestation.description>Eine mit mentaler Energie verstärkte Prothese. Du kannst nun körperlichen Schmerz von der Prothese spüren, aber ihre Effizienz ist erhöht. Kostet Unterhalt wie jedes andere Phantom.</PLP_OverlayManifestation.description>
+  <PLP_OverlayManifestation.labelNoun>eine Phantomüberlagerung</PLP_OverlayManifestation.labelNoun>
+  <PLP_OverlayManifestation.stages.0.label>verschwunden</PLP_OverlayManifestation.stages.0.label>
+  <PLP_OverlayManifestation.stages.1.label>schwach</PLP_OverlayManifestation.stages.1.label>
+  <PLP_OverlayManifestation.stages.2.label>schwach</PLP_OverlayManifestation.stages.2.label>
+  <PLP_OverlayManifestation.stages.3.label>schwach</PLP_OverlayManifestation.stages.3.label>
+  <PLP_OverlayManifestation.stages.4.label>funktionsfähig</PLP_OverlayManifestation.stages.4.label>
+  <PLP_OverlayManifestation.stages.5.label>funktionsfähig</PLP_OverlayManifestation.stages.5.label>
+  <PLP_OverlayManifestation.stages.6.label>gesund</PLP_OverlayManifestation.stages.6.label>
+  <PLP_OverlayManifestation.stages.7.label>gesund</PLP_OverlayManifestation.stages.7.label>
+  <PLP_OverlayManifestation.stages.8.label>stark</PLP_OverlayManifestation.stages.8.label>
+  <PLP_OverlayManifestation.stages.9.label>stark</PLP_OverlayManifestation.stages.9.label>
+  <PLP_OverlayManifestation.stages.10.label>stark</PLP_OverlayManifestation.stages.10.label>
+  <PLP_OverlayManifestation.stages.11.label>stark</PLP_OverlayManifestation.stages.11.label>
+  <PLP_OverlayManifestation.stages.12.label>hyperreal</PLP_OverlayManifestation.stages.12.label>
+  <PLP_OverlayManifestation.stages.13.label>hyperreal</PLP_OverlayManifestation.stages.13.label>
+  <PLP_WeaponOverlayManifestation.label>Phantom-Waffenüberlagerung</PLP_WeaponOverlayManifestation.label>
+  <PLP_WeaponOverlayManifestation.description>Ein Phantom über einer Waffe in der Hand eines Projektors. Die mentale Unterstützung steigt mit der Psylinkstufe. Kostet Unterhalt. Verschwindet, sobald die Waffe abgelegt wird oder der Träger kein Projektor mehr ist.</PLP_WeaponOverlayManifestation.description>
+  <PLP_WeaponOverlayManifestation.labelNoun>eine Phantom-Waffenüberlagerung</PLP_WeaponOverlayManifestation.labelNoun>
+  <PLP_WeaponOverlayManifestation.stages.0.label>verschwunden</PLP_WeaponOverlayManifestation.stages.0.label>
+  <PLP_WeaponOverlayManifestation.stages.1.label>schwach</PLP_WeaponOverlayManifestation.stages.1.label>
+  <PLP_WeaponOverlayManifestation.stages.2.label>schwach</PLP_WeaponOverlayManifestation.stages.2.label>
+  <PLP_WeaponOverlayManifestation.stages.3.label>schwach</PLP_WeaponOverlayManifestation.stages.3.label>
+  <PLP_WeaponOverlayManifestation.stages.4.label>funktionsfähig</PLP_WeaponOverlayManifestation.stages.4.label>
+  <PLP_WeaponOverlayManifestation.stages.5.label>funktionsfähig</PLP_WeaponOverlayManifestation.stages.5.label>
+  <PLP_WeaponOverlayManifestation.stages.6.label>gesund</PLP_WeaponOverlayManifestation.stages.6.label>
+  <PLP_WeaponOverlayManifestation.stages.7.label>gesund</PLP_WeaponOverlayManifestation.stages.7.label>
+  <PLP_WeaponOverlayManifestation.stages.8.label>stark</PLP_WeaponOverlayManifestation.stages.8.label>
+  <PLP_WeaponOverlayManifestation.stages.9.label>stark</PLP_WeaponOverlayManifestation.stages.9.label>
+  <PLP_WeaponOverlayManifestation.stages.10.label>stark</PLP_WeaponOverlayManifestation.stages.10.label>
+  <PLP_WeaponOverlayManifestation.stages.11.label>stark</PLP_WeaponOverlayManifestation.stages.11.label>
+  <PLP_WeaponOverlayManifestation.stages.12.label>hyperreal</PLP_WeaponOverlayManifestation.stages.12.label>
+  <PLP_WeaponOverlayManifestation.stages.13.label>hyperreal</PLP_WeaponOverlayManifestation.stages.13.label>
+</LanguageData>

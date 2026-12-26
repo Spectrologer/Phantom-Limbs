@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Nervejolt.label>ナーヴジョルト</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>最も近い電力網で最も多くの電力を引き込んでいる機器を無効化します.その消費電力に等しいニューラルヒートがかかります.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>エピジョー</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>触れたポーンから特性を1つコピーします.前回コピーした特性と置き換わります.</PLPH_Epijaw.description>
+  <PLPH_Cementite.label>セメンタイト</PLPH_Cementite.label>
+  <PLPH_Cementite.description>最もひどい傷からの出血を止めます.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>スプロインギー跳躍</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>体を縮めて一気に伸ばし,遠くの地点へ跳躍します.</PLPH_Sproingy.description>
+  <PLPH_Sproingy.verbProperties.label>ジャンプ</PLPH_Sproingy.verbProperties.label>
+  <PLPH_JadeLung.label>ヒスイ肺</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>ヒスイ肺からサイフォーカスを補充します.空の場合はニューラルヒートをそこへ排出します.</PLPH_JadeLung.description>
+  <PLPH_LlabraAcid.label>酸吐き</PLPH_LlabraAcid.label>
+  <PLPH_LlabraAcid.description>範囲に酸を吐きかけます.</PLPH_LlabraAcid.description>
+  <PLPH_LlabraFire.label>火吐き</PLPH_LlabraFire.label>
+  <PLPH_LlabraFire.description>燃える胆汁を直線状に吐きます.</PLPH_LlabraFire.description>
+  <PLPH_LlabraWater.label>水吐き</PLPH_LlabraWater.label>
+  <PLPH_LlabraWater.description>範囲に難燃性の液体を吐きかけます.</PLPH_LlabraWater.description>
+  <PLPH_PopBody.label>ボディポップ</PLPH_PopBody.label>
+  <PLPH_PopBody.description>頭部と脊髄を体から射出し,20マス以内の任意の距離まで飛ばします.壁を突き破り,ドアをこじ開け,進路上にいる者を何人でも行動不能にできるほどの威力があります.距離,障害物,サイフォーカスの量に応じて脳に損傷を負うことがありますが,ヘルメットを被っていればこれを完全に防げます...\n\nこれは馬鹿げた恐ろしいことに思えるかもしれませんが,ファントムから余分な肉を取り除く最も簡単な方法であり,ファントムボディがもたらすサイキックな自由の約束に比べれば何でもありません.その場でこの能力を使えば,脳や中枢神経系への損傷の恐れなく,より品位ある方法で体を脱ぎ捨てることもいつでも選べます.</PLPH_PopBody.description>
+  <PLPH_PopBody.verbProperties.label>ボディポップ</PLPH_PopBody.verbProperties.label>
+</LanguageData>

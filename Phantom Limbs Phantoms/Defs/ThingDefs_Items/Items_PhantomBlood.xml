@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PLPH_PhantomBlood</defName>
+    <label>phantom blood</label>
+    <description>Turn a pawn into a Phantom, allowing them to pull their psyfocus inward. They can no longer receive any prosthesis or implant that does not fit into their skull once their phantom body forms, but as long as their head survives, they can create phantom limbs, parts, organs, and inhabit foreign bodies. Phantom blood is created from a psychically modified sanguophage xenogerm.
+
+If psyfocus drops below their total upkeep (30% or more), the phantom body will die and the Phantom with it. A Throne Phantom can't move instead. Phantoms receive double downed and resting psyfocus regen.</description>
+    <descriptionHyperlinks>
+      <HediffDef>PLPH_Phantom</HediffDef>
+    </descriptionHyperlinks>
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>10</stackLimit>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/PLPH/PhantomBlood</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Mass>0.5</Mass>
+      <Flammability>0.7</Flammability>
+      <MarketValue>1500</MarketValue>
+      <DeteriorationRate>2</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Use phantom blood</useLabel>
+        <useDuration>300</useDuration>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>PhantomLimbsPhantoms.CompUseEffect_BecomePhantom</compClass>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+</Defs>

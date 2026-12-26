@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>显化近战武器</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>从你的护手中投射出一把心灵武器。需要心灵维持，使用时还会消耗精神力、心灵熵和血液。随分级研究和启灵等级解锁新武器。</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>显化远程武器</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>以心灵之力从护手的食指射出细小的翡翠石子。比出手枪手势再自然不过了。需要心灵维持，射击时还会消耗精神力、心灵熵和血液。随分级研究和启灵等级解锁新的射击方式。</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>杰诺炮</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>将心灵力量集中到护手中，向目标发射出去。消耗大量精神力、心灵熵和血液。威力随启灵等级变化，5级时达到最大。护手在命中时爆炸。大多数人第一次都是不小心这么干的。</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>索玛手雷</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>燃烧食物、精神力和血液，向目标发射一团浓缩液体。威力与破片手榴弹相当，但只造成钝击或碾压伤害。区域会被弄湿。需要两只被驱动的护手和一名吃饱的投射者。那可是好多液体。</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>发射手炮</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>点燃炮盆，向目标发射一枚弹丸。使用背包中的火药和弹丸。后坐力会把射手向后推。射击技能低意味着更多哑火、烧伤和走火。</PLP_FireHandCannon.description>
+</LanguageData>

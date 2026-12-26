@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>PLP_Research</defName>
+    <label>phantom limbs</label>
+    <generalTitle>Phantom limbs</generalTitle>
+    <generalDescription>With the help of a psy projector, learn to project limbs that were once there.</generalDescription>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_Projection</defName>
+    <label>psy projection</label>
+    <description>Research methods for visualizing the inside of the body. Allows crafting the psy projector at a crafting spot.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>1000</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>0.50</researchViewX>
+    <researchViewY>2.20</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->phantom limbs</li>
+
+        <li>subject_story->moved something with a phantom finger</li>
+        <li>subject_story->learn to carve a psy projector</li>
+        <li>subject_story->studied ghost-sensations</li>
+
+        <li>subject_gerund->projecting phantom limbs</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_BallisticProjection</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
+    <label>ballistic projection</label>
+    <description>A jade hand designed for a Projector to manifest force through. Allows crafting the jade gauntlet, unlocking new abilities for a Projector.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.80</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->ballistic projection</li>
+
+        <li>subject_story->learned about jade gauntlets</li>
+        <li>subject_story->fired a real finger gun</li>
+
+        <li>subject_gerund->projecting ballistics</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_BodyCasings</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+      <li Class="PhantomLimbsProjectors.BetaArmorHidden" />
+    </modExtensions>
+    <label>body casings</label>
+    <description>Discover new methods to manifest force where objects and psychic energy meet the body. Allows crafting the phantom helmet and the body cage.</description>
+    <tab>PLP_Research</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>3.00</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->body casings</li>
+
+        <li>subject_story->learned how to disperse mental heat</li>
+        <li>subject_story->learned how to be more efficient with their psyfocus</li>
+
+        <li>subject_gerund->forging body casings</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>PLP_Masks</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
+    <label>phantom masks</label>
+    <description>A mask with internal mirrors that allow a Projector to concentrate easier on their phantom limbs, lowering phantom limb and part upkeep. Better quality mask, greater effect. Allows crafting the phantom mask. The design is rumored to originate with an ancient cult called the "Mimes".</description>
+    <tab>PLP_Research</tab>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <prerequisites>
+      <li>PLP_Projection</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>4.10</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->phantom masks</li>
+
+        <li>subject_story->made a spooky mask</li>
+        <li>subject_story->had an idea for a fake face</li>
+
+        <li>subject_gerund->carving phantom masks</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+</Defs>

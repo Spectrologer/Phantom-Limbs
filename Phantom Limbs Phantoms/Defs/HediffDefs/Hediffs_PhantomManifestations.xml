@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_Manifestation</defName>
+    <label>phantom limb</label>
+    <labelNoun>a phantom limb</labelNoun>
+    <description>A limb projected by a Phantom in place of a lost one.</description>
+    <addedPartProps>
+      <partEfficiency>0.8</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.13</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_EyeManifestation</defName>
+    <label>phantom eye</label>
+    <labelNoun>a phantom eye</labelNoun>
+    <description>An eye projected by a Phantom in place of a lost one.</description>
+    <addedPartProps>
+      <partEfficiency>0.8</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.08</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_NaturalPhantomEye</defName>
+    <label>phantom eye</label>
+    <labelNoun>a phantom eye</labelNoun>
+    <description>Phantom eyes created after damage caused by a dislodged psy projector. Costs no psyfocus.</description>
+    <addedPartProps>
+      <partEfficiency>1</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_PartManifestation</defName>
+    <label>phantom part</label>
+    <labelNoun>a phantom part</labelNoun>
+    <description>A body part projected by a Phantom in place of a lost one.</description>
+    <addedPartProps>
+      <partEfficiency>0.8</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.04</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+  <HediffDef ParentName="PhantomManifestationBase">
+    <defName>PLPH_FeatureManifestation</defName>
+    <label>phantom feature</label>
+    <labelNoun>a phantom feature</labelNoun>
+    <description>A small feature projected by a Phantom in place of a lost one.</description>
+    <addedPartProps>
+      <partEfficiency>0.8</partEfficiency>
+    </addedPartProps>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.PhantomPartExtension">
+        <psyfocusCost>0.02</psyfocusCost>
+      </li>
+    </modExtensions>
+  </HediffDef>
+
+</Defs>

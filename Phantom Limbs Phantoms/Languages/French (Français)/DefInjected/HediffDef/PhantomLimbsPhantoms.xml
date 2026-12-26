@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLPH_Rigidline.label>Rigidline</PLPH_Rigidline.label>
+  <PLPH_Rigidline.description>Un organe parfaitement géométrique qui vous rend plus résistant. Ce Fantôme bénéficie d'un bonus d'armure selon son niveau de lien psychique, même complètement nu. Au niveau un, vous obtenez l'équivalent d'une veste en cuir robuste. Au niveau 6, l'équivalent d'une armure de cataphracte.</PLPH_Rigidline.description>
+  <PLPH_Oenicle.label>Oenicle</PLPH_Oenicle.label>
+  <PLPH_Oenicle.description>Un minuscule bonhomme d'organe qui dort à votre place. Contrairement au délestage psychique d'un alternateur de cycle circadien, l'Oenicle n'entraîne aucune pénalité de conscience et ne demande que 10% d'entretien en concentration psychique supplémentaire. L'entretien diminue de 1% par niveau de lien psychique. Ne jamais dormir a tendance à nuire à l'état mental d'une personne. Peut-être faudrait-il le remplacer toutes les semaines ou toutes les deux semaines ? Qui sait ce qui pourrait arriver quand un Fantôme ou l'Oenicle craque.</PLPH_Oenicle.description>
+  <PLPH_KidneyBean.label>Kidney Bean</PLPH_KidneyBean.label>
+  <PLPH_KidneyBean.description>Un petit organe en forme de haricot rouge pour remplacer votre vieux rein tout nul. Ce Fantôme ne peut pas faire de trous noirs dus à l'alcool ni d'overdoses dues aux drogues. Amusez-vous. Soyez prudent. Cumulez les bonus.</PLPH_KidneyBean.description>
+  <PLPH_Shadelites.label>Shadelites</PLPH_Shadelites.label>
+  <PLPH_Shadelites.description>Réfléchir intensément à cet organe en forme de lunettes de soleil qui altère la réalité vous rend plus cool. Les personnes gagnent un bonus d'humeur en interagissant avec ce Fantôme, de 1 à 15, selon le niveau de lien psychique, sur une échelle de 1 à 6. Cet organe reconceptualise automatiquement et entièrement tout ce que fait la personne, si bien que ses actions ne provoqueront jamais de pensée négative. C'est tellement facile d'être cool maintenant.</PLPH_Shadelites.description>
+  <PLPH_Shabrirach.label>Shabrirach</PLPH_Shabrirach.label>
+  <PLPH_Shabrirach.description>Un organe qui ressemble à une grappe de délicieux raisins dorés. Cette personne bénéficie d'un bonus d'efficacité optique de 10% à 25% selon le niveau de lien psychique. De plus, si elle venait à perdre un œil, elle perd un de ses raisins à la place. Bizarrement, on n'a droit qu'à un seul raisin. Ce n'est pas une science. Se réinitialise chaque jour. Les coups à la tête touchent le torse à la place.</PLPH_Shabrirach.description>
+  <PLPH_Indorilite.label>Indorilite</PLPH_Indorilite.label>
+  <PLPH_Indorilite.description>Ce bonhomme d'organe bleu vous immunise contre les infections, le poison, l'âge et les maladies, et confère un bonus de combat universel contre les mécanoïdes. Mais il déteste tout le monde. Les personnes qui interagissent avec vous subissent -15 d'humeur, diminuant jusqu'à -5 selon le niveau de lien psychique.</PLPH_Indorilite.description>
+  <PLPH_Jungushmore.label>Jungushmore</PLPH_Jungushmore.label>
+  <PLPH_Jungushmore.description>Un organe en forme de sandwich qui rend la nourriture plus savoureuse et plus nourrissante. Recevez des pensées positives et jusqu'à +12 de satiété supplémentaire selon le niveau de lien psychique (de 1 à 6) en mangeant à peu près n'importe quoi. Le cannibalisme cause toujours des pensées négatives, mais seulement parce que c'est difficile à imaginer comme ça. Un psychopathe, un cannibale, ou simplement le fait d'avoir une éthique utile pourrait quand même permettre ce bonus.</PLPH_Jungushmore.description>
+  <PLPH_Yesterfilm.label>Yesterfilm</PLPH_Yesterfilm.label>
+  <PLPH_Yesterfilm.description>Un remplacement de votre peau qui interagit mieux avec les vêtements. Comme tout vous va parfaitement maintenant, tous les vêtements et armures protègent mieux. Les vêtements en lambeaux ne vous dérangent pas. Tout semble de qualité légendaire selon votre niveau de lien psychique. Naturellement, cela rend les armures plus efficaces sur toute la ligne.</PLPH_Yesterfilm.description>
+  <PLPH_JadeLung.label>Jade Lung</PLPH_JadeLung.label>
+  <PLPH_JadeLung.description>Un organe en forme de batterie, comiquement grand, qui peut stocker de la concentration psychique. Activez cette réserve pour remplir votre concentration psychique jusqu'à 100%, selon le niveau de lien psychique de 1 à 6. Utilisable n'importe quand, mais il faut le charger en concentration psychique, ce qui est représenté par une ligne verte en surbrillance sur votre barre d'entretien psychique. Sinon, le poumon peut être utilisé vide comme dissipateur thermique, vous soulageant jusqu'à votre capacité d'échauffement actuelle. L'évacuation a un temps de recharge de 3 heures.</PLPH_JadeLung.description>
+  <PLPH_GoldHeart.label>Gold Heart</PLPH_GoldHeart.label>
+  <PLPH_GoldHeart.description>Un cœur meilleur et plus luxueux. Grossit selon votre humeur, accordant une meilleure efficacité de la partie jusqu'à 150%, ainsi que des bonus de stats universels. Contrairement aux autres organes, ce bonus ne dépend pas de votre niveau de lien psychique, mais de votre équilibre, jusqu'à 100% d'humeur.</PLPH_GoldHeart.description>
+  <PLPH_Expanden.label>Expanden</PLPH_Expanden.label>
+  <PLPH_Expanden.description>Imaginer cet organe en forme de ballon vous rend plus grand. Ce Fantôme est 15% plus grand, ses attaques au corps à corps frappent plus fort, mais il est aussi 10% plus facile à toucher. -1% de probabilité d'accepter ces coups, jusqu'à 6 selon le niveau de lien psychique.</PLPH_Expanden.description>
+  <PLPH_Hypestraw.label>Hypestraw</PLPH_Hypestraw.label>
+  <PLPH_Hypestraw.description>Un organe glissant en forme de paille qui augmente la vitesse de déplacement de la personne quand elle est blessée. Ce Fantôme est aussi immunisé contre les ralentissements de désengagement, ce qui fait même du bagarreur le plus médiocre un contrôleur et un flanqueur utile dans les mêlées confuses.</PLPH_Hypestraw.description>
+  <PLPH_Hellcone.label>Hellcone</PLPH_Hellcone.label>
+  <PLPH_Hellcone.description>Un organe en forme de cône qui produit des substances stimulantes en période de stress. Ce Fantôme peut désormais descendre 20% sous son entretien en concentration psychique et rester en vie. Et quand il s'approche à moins de 30% de cette limite, il gagne un bonus de 10% pour tenir le coup. Une seconde chance, ça ne se refuse pas, alors vous voudrez sûrement cet organe. Se recharge une fois par jour.</PLPH_Hellcone.description>
+  <PLPH_Voidorb.label>Voidorb</PLPH_Voidorb.label>
+  <PLPH_Voidorb.description>Une bulle creuse contenant une réserve d'oxygène. Quand la personne est prise sans protection dans le vide spatial, cet organe se déploie autour de sa tête et elle bénéficie de 2 heures de protection d'urgence. Se réinitialise une fois par jour. Cette capacité pulmonaire accrue confère aussi un bonus de vitesse de déplacement, selon le niveau de concentration psychique, et facilite les déplacements dans l'eau.</PLPH_Voidorb.description>
+  <PLPH_VoidorbBubble.label>bulle de voidorb</PLPH_VoidorbBubble.label>
+  <PLPH_VoidorbBubble.description>Protection contre le vide fournie par un Voidorb.</PLPH_VoidorbBubble.description>
+  <PLPH_Stoicline.label>Stoicline</PLPH_Stoicline.label>
+  <PLPH_Stoicline.description>Un organe rigide et monolithique qui vous immunise contre les insultes. Quand on vous insulte, les insultes rebondissent comme sur du caoutchouc et retombent sur la personne qui insulte, collant à elle comme de la glu. Ça l'énerve encore plus. Fonctionne avec un Orcear, mais attention : si tout le monde à la base vous déteste, vous pourriez déclencher une spirale catastrophique de crises de colère. De plus, si vous possédez une chambre, toutes vos crises nerveuses consistent à vous cacher dans votre chambre. Les deux choses n'ont aucun rapport.</PLPH_Stoicline.description>
+  <PLPH_Orcear.label>Orcear</PLPH_Orcear.label>
+  <PLPH_Orcear.description>Des oreilles en forme d'engrenage qui vous rendent plus attentif. Ce Fantôme peut entendre chaque personne sur la carte, y compris celles non découvertes derrière les murs. C'est génial pour les incursions, mais terrible pour votre santé mentale en dehors des activités strictement martiales, car les personnes qui disent du mal de vous peuvent provoquer des pensées négatives. Le niveau à bulle intégré confère aussi une immunité contre la nausée. Peut être activé et désactivé sans se reconcentrer, heureusement.</PLPH_Orcear.description>
+  <PLPH_Nervejolt.label>Nervejolt</PLPH_Nervejolt.label>
+  <PLPH_Nervejolt.description>Faites quelque chose de ce système nerveux qui pend mollement de votre cou et ne sert qu'à vous donner l'air d'une méduse. Cet organe en forme de prise électrique vous permet de vous connecter à un câble électrique et de ravager n'importe quel appareil relié à ce réseau. Cible toujours l'appareil le plus puissant. Peu importe que vous ayez revendiqué le système ou que vous sachiez exactement où il se trouve. Si vous êtes assez près d'un câble, vous pouvez étirer ces vrilles du système nerveux central et vous brancher. Possible uniquement avec un corps fantôme, en raison du contrôle précis requis. Seulement limité par la quantité d'échauffement neuronal que vous pouvez encaisser.</PLPH_Nervejolt.description>
+  <PLPH_Epijaw.label>Epijaw</PLPH_Epijaw.label>
+  <PLPH_Epijaw.description>Une mâchoire bien plus digne que l'ancienne. Grâce aux machines imaginaires qu'elle contient, vous pouvez consommer une partie d'une personne pour obtenir l'un de ses traits. Vous pouvez obtenir un nouveau trait une fois par jour, mais il remplace l'ancien. Ne provoque pas de pensées négatives chez la cible, parce que vous pouvez juste manger un peu de ses cheveux, ou un truc du genre. Ce n'est pas bien grave. Au niveau de lien psychique 5, obtenez deux traits au lieu d'un.</PLPH_Epijaw.description>
+  <PLPH_Llabra.label>Llabra</PLPH_Llabra.label>
+  <PLPH_Llabra.description>Un combo gorge-estomac plus profilé qui vous permet de brasser vos propres liquides maison, bricolés avec les moyens du bord. Vous permet de cracher de l'acide gastrique, du feu ou de la mousse extinctrice, une fois chacun par jour.</PLPH_Llabra.description>
+  <PLPH_Cementite.label>Cementite</PLPH_Cementite.label>
+  <PLPH_Cementite.description>Un organe épais comme de la mélasse qui fait coaguler le sang. Une fois activé, il purge et fait suinter un hémogène-pensée de ciment dans tout le système vésiculaire. Cela arrête le saignement de jusqu'à 4 sources selon le niveau de lien psychique, de 1 à 6. Une fois par jour.</PLPH_Cementite.description>
+  <PLPH_Sproingy.label>Sproingy</PLPH_Sproingy.label>
+  <PLPH_Sproingy.description>Un organe en forme de ressort slinky aussi grand que votre torse. Utilisable uniquement avec l'élasticité potentielle d'un corps fantôme. Vous permet d'effectuer de grands bonds pour un coût en concentration psychique, moins cher selon votre niveau de lien psychique. Accorde un bonus d'armure fixe équivalent au port d'une veste renforcée. À cause de tous les ressorts.</PLPH_Sproingy.description>
+  <PLPH_Memecede.label>Memecede</PLPH_Memecede.label>
+  <PLPH_Memecede.description>Un organe rouge vif en forme d'ankh où résident désormais vos pensées. Si vous veniez à mourir, vous écraseriez plutôt la conscience de votre agresseur. L'énergie nécessaire est tirée de ce qui reste de votre ancien corps de chair, qui est détruit au passage. Si vous mourez à cause de quelque chose qui n'était pas une autre personne, eh bien, tant pis, j'imagine. Malheureusement (ou heureusement owo ?), cela fonctionne aussi sur les animaux.</PLPH_Memecede.description>
+  <PLPH_MemecedeHost.label>écrasé</PLPH_MemecedeHost.label>
+  <PLPH_MemecedeHost.description>Écrasé par le Memecede d'un Fantôme.</PLPH_MemecedeHost.description>
+  <PLPH_Phantom.label>sang fantôme</PLPH_Phantom.label>
+  <PLPH_Phantom.description>Ce Projecteur a du sang fantôme. Ses gantelets de jade et ses armes manifestées ne fonctionnent plus, et une fois son corps fantôme formé, il ne peut plus recevoir de prothèse ni d'implant qui ne tienne pas dans son crâne ; mais tant que sa tête survit, il peut créer des organes fantômes. La capacité unique de ce Fantôme à visualiser son intérieur lui a permis de détourner le xénogerme sanguophage de son corps pour tourner plutôt sa concentration psychique vers l'intérieur. Trancher la tête transforme le Fantôme en ce qui est essentiellement une méduse de système nerveux central.
+
+Si la concentration psychique tombe sous son entretien total (30% ou plus), le corps fantôme meurt, et le Fantôme avec lui. Les Fantômes reçoivent le double de régénération de concentration psychique lorsqu'ils sont à terre ou au repos.</PLPH_Phantom.description>
+  <PLPH_OrganManifestation.label>organe fantôme</PLPH_OrganManifestation.label>
+  <PLPH_OrganManifestation.description>Un organe projeté par un Fantôme à la place d'un organe perdu.</PLPH_OrganManifestation.description>
+  <PLPH_OrganManifestation.labelNoun>un organe fantôme</PLPH_OrganManifestation.labelNoun>
+  <PLPH_PhantomBody.label>corps fantôme</PLPH_PhantomBody.label>
+  <PLPH_PhantomBody.description>Ce Fantôme se concentre sur l'idée de son corps. S'il perd sa concentration, il mourra.</PLPH_PhantomBody.description>
+  <PLPH_PhantomBody.labelNoun>un corps fantôme</PLPH_PhantomBody.labelNoun>
+  <PLPH_Manifestation.label>membre fantôme</PLPH_Manifestation.label>
+  <PLPH_Manifestation.description>Un membre projeté par un Fantôme à la place d'un membre perdu.</PLPH_Manifestation.description>
+  <PLPH_Manifestation.labelNoun>un membre fantôme</PLPH_Manifestation.labelNoun>
+  <PLPH_EyeManifestation.label>œil fantôme</PLPH_EyeManifestation.label>
+  <PLPH_EyeManifestation.description>Un œil projeté par un Fantôme à la place d'un œil perdu.</PLPH_EyeManifestation.description>
+  <PLPH_EyeManifestation.labelNoun>un œil fantôme</PLPH_EyeManifestation.labelNoun>
+  <PLPH_PartManifestation.label>partie fantôme</PLPH_PartManifestation.label>
+  <PLPH_PartManifestation.description>Une partie du corps projetée par un Fantôme à la place d'une partie perdue.</PLPH_PartManifestation.description>
+  <PLPH_PartManifestation.labelNoun>une partie fantôme</PLPH_PartManifestation.labelNoun>
+  <PLPH_FeatureManifestation.label>appendice fantôme</PLPH_FeatureManifestation.label>
+  <PLPH_FeatureManifestation.description>Un petit appendice projeté par un Fantôme à la place d'un appendice perdu.</PLPH_FeatureManifestation.description>
+  <PLPH_FeatureManifestation.labelNoun>un appendice fantôme</PLPH_FeatureManifestation.labelNoun>
+</LanguageData>

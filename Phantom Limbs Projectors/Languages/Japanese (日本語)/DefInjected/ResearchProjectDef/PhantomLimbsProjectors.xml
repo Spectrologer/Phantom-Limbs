@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>サイ投影</PLP_Projection.label>
+  <PLP_Projection.description>体内を視覚化する方法を研究します.工芸作業場でサイプロジェクターを製作できるようになります.</PLP_Projection.description>
+  <PLP_BallisticProjection.label>弾道投影</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>プロジェクターが力を具現化するために設計されたヒスイの手です.ヒスイガントレットを製作できるようになり,プロジェクターの新たな能力が解放されます.</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>身体外装</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>物体とサイキックエネルギーが身体と交わる場所で力を具現化する,新たな方法を発見します.ファントムヘルメットとボディケージを製作できるようになります.</PLP_BodyCasings.description>
+  <PLP_Masks.label>ファントムマスク</PLP_Masks.label>
+  <PLP_Masks.description>内部に鏡を備えた仮面で,プロジェクターがファントムリムに集中しやすくなり,ファントムリムとパーツの維持コストを下げます.マスクの品質が高いほど効果が大きくなります.ファントムマスクを製作できるようになります.この設計は「マイム」と呼ばれる古代のカルトに由来すると噂されています.</PLP_Masks.description>
+</LanguageData>

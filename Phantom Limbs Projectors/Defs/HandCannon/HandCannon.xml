@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>PLP_HandCannon</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
+    <label>hand cannon</label>
+    <description>A basin set over a wooden claw that replaces a hand. Stuff it with powder and a ball, light it, and point.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>PLP_InstallHandCannon</RecipeDef>
+      <HediffDef>PLP_HandCannon</HediffDef>
+      <AbilityDef>PLP_FireHandCannon</AbilityDef>
+      <ThingDef>PLP_HandCannonBall</ThingDef>
+    </descriptionHyperlinks>
+    <techLevel>Medieval</techLevel>
+    <thingCategories>
+      <li>BodyPartsProsthetic</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/HandCannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>60</Steel>
+      <WoodLog>15</WoodLog>
+    </costList>
+    <tradeTags>
+      <li>Prosthetic</li>
+    </tradeTags>
+    <statBases>
+      <MarketValue>260</MarketValue>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <researchPrerequisite>Smithing</researchPrerequisite>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>FueledSmithy</li>
+        <li>ElectricSmithy</li>
+      </recipeUsers>
+      <displayPriority>304</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>PLP_HandCannonBall</defName>
+    <label>hand cannon ball</label>
+    <description>A steel ball with its own powder charge. Ammunition for the hand cannon.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_HandCannon</ThingDef>
+      <AbilityDef>PLP_FireHandCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <techLevel>Medieval</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/PhantomLimbs/HandCannonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>25</stackLimit>
+    <costList>
+      <Steel>15</Steel>
+      <Chemfuel>2</Chemfuel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+      <WorkToMake>900</WorkToMake>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>PLP_InstallHandCannon</defName>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.SimpleModeHidden" />
+    </modExtensions>
+    <label>install hand cannon</label>
+    <description>Install a hand cannon in place of a hand.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_HandCannon</ThingDef>
+      <HediffDef>PLP_HandCannon</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing hand cannon.</jobString>
+    <workAmount>2000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PLP_HandCannon</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PLP_HandCannon</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Hand</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PLP_HandCannon</addsHediff>
+  </RecipeDef>
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PLP_HandCannon</defName>
+    <label>hand cannon</label>
+    <labelNoun>a hand cannon</labelNoun>
+    <description>A basin placed over a prosthetic hand. Does a reasonable job at bashing and firing balls, but it's bad for anything else.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PLP_HandCannon</ThingDef>
+      <AbilityDef>PLP_FireHandCannon</AbilityDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PLP_HandCannon</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.7</partEfficiency>
+      <betterThanNatural>false</betterThanNatural>
+    </addedPartProps>
+    <abilities>
+      <li>PLP_FireHandCannon</li>
+    </abilities>
+    <stages>
+      <li>
+        <statOffsets>
+          <GeneralLaborSpeed>-0.3</GeneralLaborSpeed>
+          <MedicalSurgerySuccessChance>-0.15</MedicalSurgerySuccessChance>
+          <MedicalTendQuality>-0.1</MedicalTendQuality>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>basin</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>12</power>
+            <cooldownTime>2</cooldownTime>
+          </li>
+        </tools>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <AbilityDef>
+    <defName>PLP_FireHandCannon</defName>
+    <label>fire hand cannon</label>
+    <description>Light the basin and fire a ball at a target. Uses powder and a ball from the inventory. The recoil throws the firer backward. Low shooting skill means more fizzles, burns and backfires.</description>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_FireHandCannon</iconPath>
+    <hostile>true</hostile>
+    <aiCanUse>true</aiCanUse>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>600</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>19.9</range>
+      <warmupTime>1.5</warmupTime>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawAimPie>true</drawAimPie>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityHandCannon">
+        <projectileDef>PLP_Proj_HandCannonBall</projectileDef>
+
+        <hitChanceByShooting>
+          <points>
+            <li>(0, 0.35)</li>
+            <li>(10, 0.70)</li>
+            <li>(20, 0.95)</li>
+          </points>
+        </hitChanceByShooting>
+        <missRadiusByShooting>
+          <points>
+            <li>(0, 3.9)</li>
+            <li>(10, 2.4)</li>
+            <li>(20, 1.4)</li>
+          </points>
+        </missRadiusByShooting>
+
+        <dudChanceByShooting>
+          <points>
+            <li>(0, 0.25)</li>
+            <li>(10, 0.12)</li>
+            <li>(20, 0.05)</li>
+          </points>
+        </dudChanceByShooting>
+        <scorchChanceByShooting>
+          <points>
+            <li>(0, 0.15)</li>
+            <li>(10, 0.08)</li>
+            <li>(20, 0.03)</li>
+          </points>
+        </scorchChanceByShooting>
+        <backfireChanceByShooting>
+          <points>
+            <li>(0, 0.08)</li>
+            <li>(10, 0.04)</li>
+            <li>(20, 0.01)</li>
+          </points>
+        </backfireChanceByShooting>
+
+        <scorchDamage>6</scorchDamage>
+        <backfireDamage>12</backfireDamage>
+        <backfireFaceChance>0.5</backfireFaceChance>
+        <backfireFaceDamage>4</backfireFaceDamage>
+
+        <recoilFlyer>PLP_PawnFlyer_Recoil</recoilFlyer>
+        <backfireFlyer>PLP_PawnFlyer_Backfire</backfireFlyer>
+        <recoilCells>2~4</recoilCells>
+        <wallSlamDamage>6</wallSlamDamage>
+        <wallSlamStunTicks>90~180</wallSlamStunTicks>
+
+        <fireSound>Mortar_LaunchA</fireSound>
+        <backfireSound>Explosion_Bomb</backfireSound>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PLP_Proj_HandCannonBall</defName>
+    <label>cannonball</label>
+    <thingClass>PhantomLimbsProjectors.Projectile_HandCannonBall</thingClass>
+    <modExtensions>
+      <li Class="PhantomLimbsProjectors.HandCannonBallExtension">
+        <knockbackFlyer>PLP_PawnFlyer_Knockback</knockbackFlyer>
+        <knockbackCells>1~2</knockbackCells>
+        <wallSlamDamage>6</wallSlamDamage>
+        <wallSlamStunTicks>60~120</wallSlamStunTicks>
+      </li>
+    </modExtensions>
+    <graphicData>
+      <texPath>Things/Projectile/PhantomLimbs/HandCannonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>35</damageAmountBase>
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <stoppingPower>3</stoppingPower>
+      <speed>30</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PLP_PawnFlyer_Recoil</defName>
+    <pawnFlyer>
+      <flightDurationMin>0.5</flightDurationMin>
+      <flightSpeed>10</flightSpeed>
+      <stunDurationTicksRange>60~150</stunDurationTicksRange>
+    </pawnFlyer>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PLP_PawnFlyer_Knockback</defName>
+    <pawnFlyer>
+      <flightDurationMin>0.4</flightDurationMin>
+      <flightSpeed>12</flightSpeed>
+      <stunDurationTicksRange>60~120</stunDurationTicksRange>
+    </pawnFlyer>
+  </ThingDef>
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PLP_PawnFlyer_Backfire</defName>
+    <pawnFlyer>
+      <flightDurationMin>0.6</flightDurationMin>
+      <flightSpeed>9</flightSpeed>
+      <stunDurationTicksRange>180~300</stunDurationTicksRange>
+    </pawnFlyer>
+  </ThingDef>
+
+</Defs>

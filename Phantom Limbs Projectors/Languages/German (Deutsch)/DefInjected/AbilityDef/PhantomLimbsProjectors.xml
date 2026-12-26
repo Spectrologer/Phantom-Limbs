@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>Nahkampfwaffe manifestieren</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>Projiziere eine Psycho-Waffe aus deinem Panzerhandschuh. Kostet mentalen Unterhalt sowie Fokus, Hitze und Blut beim Einsatz. Schalte neue Waffen mit gestufter Forschung und Psylinkstufen frei.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>Fernkampfwaffe manifestieren</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>Schieße mit mentaler Kraft winzige Jadekiesel aus dem Zeigefinger deines Panzerhandschuhs. Eine Fingerpistole zu formen, fühlt sich einfach natürlich an. Kostet mentalen Unterhalt sowie Fokus, Hitze und Blut beim Schießen. Schalte neue Schussarten mit gestufter Forschung und Psylinkstufen frei.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>Jeno-Kanone</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>Bündle mentale Kraft in deinem Panzerhandschuh und feuere ihn auf ein Ziel. Kostet viel Fokus, Hitze und Blut. Die Stärke hängt von der Psylinkstufe ab und erreicht auf Stufe 5 ihr Maximum. Der Panzerhandschuh explodiert beim Aufprall. Die meisten tun das beim ersten Mal aus Versehen.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>Soma-Granate</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>Verbrenne Nahrung, Fokus und Blut, um eine Masse verdichteter Flüssigkeit auf ein Ziel zu feuern. Etwa so stark wie eine Splittergranate, verursacht aber nur stumpfen oder quetschenden Schaden. Das Gebiet bleibt nass zurück. Benötigt zwei belebte Panzerhandschuhe und einen gut genährten Projektor. Das ist eine Menge Flüssigkeit.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>Handkanone abfeuern</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>Zünde das Becken an und feuere eine Kugel auf ein Ziel. Verbraucht Pulver und eine Kugel aus dem Inventar. Der Rückstoß wirft den Schützen nach hinten. Geringe Schießfertigkeit bedeutet mehr Versager, Verbrennungen und Rückschläge.</PLP_FireHandCannon.description>
+</LanguageData>

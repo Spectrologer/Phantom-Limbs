@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Proj_SomaGrenade.label>granata soma</PLP_Proj_SomaGrenade.label>
+  <PLP_HandCannon.label>cannone a mano</PLP_HandCannon.label>
+  <PLP_HandCannon.description>Un bacile montato su un artiglio di legno che sostituisce una mano. Riempilo di polvere e di una palla, accendilo e punta.</PLP_HandCannon.description>
+  <PLP_HandCannonBall.label>palla per cannone a mano</PLP_HandCannonBall.label>
+  <PLP_HandCannonBall.description>Una palla d'acciaio con la propria carica di polvere. Munizione per il cannone a mano.</PLP_HandCannonBall.description>
+  <PLP_Proj_HandCannonBall.label>palla di cannone</PLP_Proj_HandCannonBall.label>
+  <PLP_JadeGauntlet.label>guanto di giada</PLP_JadeGauntlet.label>
+  <PLP_JadeGauntlet.description>Una mano di giada. Può essere installata su chiunque, ma è inutile su chiunque non sia un Proiettore, che può animarla e usarla per controllare meglio l'energia psichica.</PLP_JadeGauntlet.description>
+  <PLP_Projector.label>proiettore psichico</PLP_Projector.label>
+  <PLP_Projector.description>Occhiali di giada. Il lato interno è dotato di specchi e di aghi che trapanano l'osso appena quanto basta. Una volta indossati, proiettano un fantasma al posto di qualsiasi arto o parte perduti.\n\nNon possono più essere tolti. Rimuoverli uccide chi li indossa.</PLP_Projector.description>
+  <PLP_BodyCage.label>gabbia corporea</PLP_BodyCage.label>
+  <PLP_BodyCage.description>Placche, fili o altri materiali assemblati in una gabbia attorno al corpo. Ognuna è unica. Permette a chi la indossa di dissipare il calore psichico attraverso il corpo e di contenerne di più. Difficile da indossare, e non offre la stessa protezione di altre armature a piastre. La sua natura esposta la rende più vulnerabile agli attacchi perforanti, anche se, abbinata a un elmo psichico, questa minaccia viene in parte mitigata.</PLP_BodyCage.description>
+  <PLP_Helmet.label>elmo fantasma</PLP_Helmet.label>
+  <PLP_Helmet.description>Placche, fili o altri materiali assemblati in una gabbia attorno al cranio. Ognuno è unico. Su chi lo indossa e ha un proiettore psichico, un colpo che finirebbe sulla testa o sul torso può essere deviato su un arto; più spesso quanto meglio è fatto.</PLP_Helmet.description>
+  <PLP_Mask.label>maschera fantasma</PLP_Mask.label>
+  <PLP_Mask.description>Una maschera rigida di metallo e giada con specchi interni che stabilizza un proiettore psichico e riduce il mantenimento dei fantasmi. Maggiore qualità, maggiore effetto.</PLP_Mask.description>
+  <PLP_PsychicIkwa.label>ikwa psichica</PLP_PsychicIkwa.label>
+  <PLP_PsychicIkwa.description>Ikwa manifestata. Perforante. Ignora l'armatura. Ogni colpo costa un po' di psyfocus. Si dissolve quando lascia la mano o quando il portatore non può più pagare.</PLP_PsychicIkwa.description>
+  <PLP_PsychicIkwa.tools.0.label>testa</PLP_PsychicIkwa.tools.0.label>
+  <PLP_PsychicMace.label>martello psichico</PLP_PsychicMace.label>
+  <PLP_PsychicMace.description>Martello manifestato. Contundente. Ignora l'armatura. Ogni colpo costa un po' di psyfocus. Si dissolve quando lascia la mano o quando il portatore non può più pagare.</PLP_PsychicMace.description>
+  <PLP_PsychicMace.tools.0.label>testa</PLP_PsychicMace.tools.0.label>
+  <PLP_PsychicGladius.label>bipenne psichica</PLP_PsychicGladius.label>
+  <PLP_PsychicGladius.description>Bipenne manifestata. Tagliente. Ignora l'armatura. Ogni colpo costa un po' di psyfocus. Si dissolve quando lascia la mano o quando il portatore non può più pagare.</PLP_PsychicGladius.description>
+  <PLP_PsychicGladius.tools.0.label>lama</PLP_PsychicGladius.tools.0.label>
+  <PLP_PsychicMonosword.label>monosword psichica</PLP_PsychicMonosword.label>
+  <PLP_PsychicMonosword.description>Monosword manifestata. Tagliente e perforante. Ignora l'armatura. Ogni colpo costa un po' di psyfocus. Si dissolve quando lascia la mano o quando il portatore non può più pagare.</PLP_PsychicMonosword.description>
+  <PLP_PsychicMonosword.tools.0.label>manico</PLP_PsychicMonosword.tools.0.label>
+  <PLP_PsychicMonosword.tools.1.label>punta</PLP_PsychicMonosword.tools.1.label>
+  <PLP_PsychicMonosword.tools.2.label>lama</PLP_PsychicMonosword.tools.2.label>
+  <PLP_PsychicZeushammer.label>gran chakram</PLP_PsychicZeushammer.label>
+  <PLP_PsychicZeushammer.description>Chakram manifestato. Tagliente. Pesante e lento. Ignora l'armatura. Ogni colpo costa un po' di psyfocus. Si dissolve quando lascia la mano o quando il portatore non può più pagare.</PLP_PsychicZeushammer.description>
+  <PLP_PsychicZeushammer.tools.0.label>manico</PLP_PsychicZeushammer.tools.0.label>
+  <PLP_PsychicZeushammer.tools.1.label>testa</PLP_PsychicZeushammer.tools.1.label>
+  <PLP_FingerPistol.label>pistola a dito</PLP_FingerPistol.label>
+  <PLP_FingerPistol.description>Una pistola a dito: un dito puntato contro un bersaglio, che spara dardi di forza manifestata che ignorano l'armatura, a metà della gittata di una pistola. Ogni colpo costa psyfocus, parecchio calore neurale e una goccia di sangue. Si dissolve quando il portatore non può più pagare o quando lascia la sua mano. Cresce con lo psylink del portatore: una pistola scadente al livello 1, una raffica di tre colpi al 3, i dardi di un fucile a carica al 5. Fare la pistola con le dita viene del tutto naturale.</PLP_FingerPistol.description>
+  <PLP_FingerPistol.tools.0.label>mano</PLP_FingerPistol.tools.0.label>
+  <PLP_FingerSmg.label>pistola a dito (raffica)</PLP_FingerSmg.label>
+  <PLP_FingerSmg.description>Una pistola a dito con psylink di livello 3: tre dardi di forza manifestata in raffica, che ignorano l'armatura, a metà della gittata di una pistola. Ogni colpo costa psyfocus, parecchio calore neurale e una goccia di sangue. Si dissolve quando il portatore non può più pagare o quando lascia la sua mano. Il rinculo è immaginario, ma molto reale.</PLP_FingerSmg.description>
+  <PLP_FingerSmg.tools.0.label>mano</PLP_FingerSmg.tools.0.label>
+  <PLP_FingerShotgun.label>pistola a dito (pallettoni)</PLP_FingerShotgun.label>
+  <PLP_FingerShotgun.description>Una pistola a dito con psylink di livello 3: una singola rosata pesante di forza manifestata, che ignora l'armatura, solo a distanza ravvicinata. Ogni colpo costa psyfocus, parecchio calore neurale e una goccia di sangue. Si dissolve quando il portatore non può più pagare o quando lascia la sua mano. Il proiettore deve mimare la forma di un fucile a pompa, quindi servono due guanti per usarla.</PLP_FingerShotgun.description>
+  <PLP_FingerShotgun.tools.0.label>mano</PLP_FingerShotgun.tools.0.label>
+  <PLP_FingerSniper.label>pistola a dito (carica)</PLP_FingerSniper.label>
+  <PLP_FingerSniper.description>Una pistola a dito con psylink di livello 4: un singolo dardo pesante di forza manifestata a lunga gittata, che ignora l'armatura, dopo una lunga mira. Ogni colpo costa psyfocus, parecchio calore neurale e una goccia di sangue. Si dissolve quando il portatore non può più pagare o quando lascia la sua mano. Il proiettore deve mimare la forma di un fucile, quindi servono due guanti per usarla.</PLP_FingerSniper.description>
+  <PLP_FingerSniper.tools.0.label>mano</PLP_FingerSniper.tools.0.label>
+  <PLP_FingerMinigun.label>pistola a dito (tempesta)</PLP_FingerMinigun.label>
+  <PLP_FingerMinigun.description>Una pistola a dito con psylink di livello 5: venti deboli dardi di forza manifestata in un'unica lunga raffica, che ignorano l'armatura. Ogni colpo costa psyfocus, calore neurale e sangue, un po' ciascuno. Si dissolve quando il portatore non può più pagare o quando lascia la sua mano. Il proiettore deve mimare la forma di una minigun, quindi servono due guanti per usarla.</PLP_FingerMinigun.description>
+  <PLP_FingerMinigun.tools.0.label>mano</PLP_FingerMinigun.tools.0.label>
+  <PLP_Bullet_Finger.label>dardo di pistola a dito</PLP_Bullet_Finger.label>
+  <PLP_Bullet_Sniper.label>dardo a dito carico</PLP_Bullet_Sniper.label>
+  <PLP_Bullet_Shot.label>rosata di pistola a dito</PLP_Bullet_Shot.label>
+  <PLP_Bullet_Spray.label>scintilla di pistola a dito</PLP_Bullet_Spray.label>
+  <PLP_Proj_JenoCannon.label>colpo di cannone jeno</PLP_Proj_JenoCannon.label>
+  <PLP_Proj_JenoCannonThree.label>colpo di cannone jeno</PLP_Proj_JenoCannonThree.label>
+  <PLP_Proj_JenoCannonFive.label>colpo di cannone jeno</PLP_Proj_JenoCannonFive.label>
+</LanguageData>

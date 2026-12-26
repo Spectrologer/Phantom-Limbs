@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PLPH_LetterLabelBecamePhantom>Sangue fantasma</PLPH_LetterLabelBecamePhantom>
+  <PLPH_LetterBecamePhantom>La capacità unica di questo Fantasma di visualizzare il proprio interno gli ha permesso di dirottare gli archite del sanguofago. Il tuo Proiettore {PAWN_labelShort} ora ha sangue fantasma. I suoi guanti di giada e le armi manifestate non funzionano più e, una volta formato il corpo fantasma, non può più ricevere protesi o impianti che non entrino nella testa o nel cranio; ma finché la sua testa sopravvive, può creare organi fantasma. La nuova combinazione di controllo psichico e sfruttamento della tecnologia archite gli concede un potere di distorsione della realtà iperlocale. Non potrà mai essere un sanguofago.</PLPH_LetterBecamePhantom>
+
+  <PLPH_LetterLabelBodyManifested>Corpo fisico perduto</PLPH_LetterLabelBodyManifested>
+  <PLPH_LetterBodyManifested>{PAWN_labelShort} ha perso il proprio corpo fisico. Assicurati di mantenerne lo psyfocus e di proteggerne la testa, o potrebbe morire.</PLPH_LetterBodyManifested>
+
+  <PLPH_LetterLabelBodyFading>Corpo fantasma in dissolvenza.</PLPH_LetterLabelBodyFading>
+  <PLPH_LetterBodyFading>Gestisci lo psyfocus per mantenere in vita questa persona. Disattiva la psicorigenerazione o inizia a meditare.</PLPH_LetterBodyFading>
+
+  <PLPH_NeoOrgans_Gizmo>Generazione di neo-organi</PLPH_NeoOrgans_Gizmo>
+  <PLPH_NeoOrgans_GizmoDesc>Gestisci i neo-organi. Il Fantasma ha il potenziale di controllare tutto ciò che si trova entro i confini del proprio corpo. Inizia il processo ideando nuovi organi. Richiede qualche ora, mentre il fantasma ne immagina forma e funzione.</PLPH_NeoOrgans_GizmoDesc>
+  <PLPH_NeoOrgans_Slots>Organi: {0} / {1}</PLPH_NeoOrgans_Slots>
+  <PLPH_NeoOrgans_Cooldown>Prossima rimozione tra {0}</PLPH_NeoOrgans_Cooldown>
+  <PLPH_NeoOrgans_Full>Ha già {0} organi.</PLPH_NeoOrgans_Full>
+  <PLPH_NeoOrgans_NeedsBody>Richiede un corpo fantasma.</PLPH_NeoOrgans_NeedsBody>
+  <PLPH_NeoOrgans_Grow>Fai crescere</PLPH_NeoOrgans_Grow>
+  <PLPH_NeoOrgans_Remove>Rimuovi</PLPH_NeoOrgans_Remove>
+  <PLPH_NeoOrgan_ReadyIn>Pronto tra {0}</PLPH_NeoOrgan_ReadyIn>
+
+  <PLPH_NeoOrgans_GrowDesc>Fai crescere questo organo. Richiede tre ore di meditazione sul concetto e poi sui meccanismi del suo funzionamento.</PLPH_NeoOrgans_GrowDesc>
+  <PLPH_NeoOrgans_Busy>Sta già facendo crescere {0}.</PLPH_NeoOrgans_Busy>
+  <PLPH_NeoOrgans_Cancel>Annulla</PLPH_NeoOrgans_Cancel>
+  <PLPH_NeoOrgans_Installed>Installato</PLPH_NeoOrgans_Installed>
+  <PLPH_NeoOrgans_Growing>Crescita di {0}: {1}. Avanza durante la meditazione.</PLPH_NeoOrgans_Growing>
+  <PLPH_NeoOrgans_GrowingShort>(in crescita: {0})</PLPH_NeoOrgans_GrowingShort>
+  <PLPH_NeoOrgans_Grown>{PAWN_labelShort} ha fatto crescere: {1}.</PLPH_NeoOrgans_Grown>
+  <PLPH_NeoOrgan_HearDesc>Segna sulla mappa le persone nascoste.</PLPH_NeoOrgan_HearDesc>
+  <PLPH_NeoOrgan_MoveSpeed>Neo-organi</PLPH_NeoOrgan_MoveSpeed>
+
+  <PLPH_Ability_PsyfocusCost>Costo di psyfocus: {0}</PLPH_Ability_PsyfocusCost>
+  <PLPH_Ability_NoPsyfocus>Richiede {0} di psyfocus.</PLPH_Ability_NoPsyfocus>
+  <PLPH_Nervejolt_OutOfReach>Nessuna rete elettrica a portata. Il condotto più vicino è segnalato.</PLPH_Nervejolt_OutOfReach>
+  <PLPH_Nervejolt_NoConduit>Nessuna rete elettrica su questa mappa.</PLPH_Nervejolt_NoConduit>
+  <PLPH_Nervejolt_Hit>{0} è stato disattivato.</PLPH_Nervejolt_Hit>
+  <PLPH_Epijaw_NoTraits>Nessun tratto da copiare.</PLPH_Epijaw_NoTraits>
+  <PLPH_Cementite_NotBleeding>Non sta sanguinando.</PLPH_Cementite_NotBleeding>
+  <PLPH_Memecede_Overwrote>{PAWN_labelShort} ora è il proprio assassino.</PLPH_Memecede_Overwrote>
+  <PLPH_JadeLung_PsyfocusFull>Lo psyfocus è già al massimo.</PLPH_JadeLung_PsyfocusFull>
+  <PLPH_JadeLung_NoHeat>Vuoto, e non c'è calore neurale da sfogare.</PLPH_JadeLung_NoHeat>
+
+  <PLPH_Setting_AllowAllInstalls>Consenti protesi ovunque sui Fantasmi</PLPH_Setting_AllowAllInstalls>
+  <PLPH_Setting_AllowAllInstallsDesc>Se attivo, i Fantasmi possono ricevere protesi, parti del corpo naturali e impianti su qualsiasi parte del corpo, non solo nella testa.</PLPH_Setting_AllowAllInstallsDesc>
+  <PLPH_Setting_SimpleMode>Modalità semplice</PLPH_Setting_SimpleMode>
+  <PLPH_Setting_SimpleModeDesc>Se attiva, i Fantasmi non possono far crescere neo-organi e non ottengono Stappa corpo. La proiezione di organi e arti e il corpo fantasma restano invariati.</PLPH_Setting_SimpleModeDesc>
+  <PLPH_Setting_VanillaIcons>Icone vanilla per gli organi</PLPH_Setting_VanillaIcons>
+  <PLPH_Setting_VanillaIconsDesc>Se attivo, i neo-organi, le loro capacità e il pulsante di generazione degli organi usano icone vanilla colorate invece di quelle disegnate.</PLPH_Setting_VanillaIconsDesc>
+
+  <PLPH_NeoOrgans_InstalledHeader>Organi installati</PLPH_NeoOrgans_InstalledHeader>
+  <PLPH_NeoOrgans_AvailableHeader>Organi</PLPH_NeoOrgans_AvailableHeader>
+  <PLPH_NeoOrgans_EmptySlot>Vuoto</PLPH_NeoOrgans_EmptySlot>
+
+  <PLPH_Summary_Rigidline>Ti rende più resistente.</PLPH_Summary_Rigidline>
+  <PLPH_Summary_Oenicle>Elimina il bisogno di sonno. Va sostituito a cicli per sicurezza.</PLPH_Summary_Oenicle>
+  <PLPH_Summary_KidneyBean>Immune all'overdose.</PLPH_Summary_KidneyBean>
+  <PLPH_Summary_Shadelites>Le tue azioni non turbano mai nessuno.</PLPH_Summary_Shadelites>
+  <PLPH_Summary_Shabrirach>Vista migliorata, protezione degli occhi e della testa.</PLPH_Summary_Shabrirach>
+  <PLPH_Summary_Indorilite>Immune a età, veleno e malattie. Ti rende fastidioso da frequentare.</PLPH_Summary_Indorilite>
+  <PLPH_Summary_Jungushmore>Rende il cibo più gustoso e più nutriente.</PLPH_Summary_Jungushmore>
+  <PLPH_Summary_Yesterfilm>I vestiti calzano e proteggono meglio.</PLPH_Summary_Yesterfilm>
+  <PLPH_Summary_JadeLung>Conserva psyfocus per dopo. Scarica il calore.</PLPH_Summary_JadeLung>
+  <PLPH_Summary_GoldHeart>Bonus universali alle statistiche quando l'umore è buono.</PLPH_Summary_GoldHeart>
+  <PLPH_Summary_Expanden>Diventa più grande, colpisci più forte.</PLPH_Summary_Expanden>
+  <PLPH_Summary_Hypestraw>Immune allo stordimento.</PLPH_Summary_Hypestraw>
+  <PLPH_Summary_Hellcone>Pulsante antipanico.</PLPH_Summary_Hellcone>
+  <PLPH_Summary_Voidorb>Protezione spaziale.</PLPH_Summary_Voidorb>
+  <PLPH_Summary_Stoicline>Immune agli insulti.</PLPH_Summary_Stoicline>
+  <PLPH_Summary_Orcear>Senti chiunque sulla mappa.</PLPH_Summary_Orcear>
+  <PLPH_Summary_Nervejolt>Disattiva il dispositivo che consuma più energia su una rete. Costa calore neurale pari al consumo del dispositivo disattivato.</PLPH_Summary_Nervejolt>
+  <PLPH_Summary_Epijaw>Ottieni un tratto da una persona bersaglio.</PLPH_Summary_Epijaw>
+  <PLPH_Summary_Llabra>Sputa acido, schiuma antincendio e fuoco, una volta al giorno.</PLPH_Summary_Llabra>
+  <PLPH_Summary_Cementite>Ferma il sanguinamento, una volta al giorno.</PLPH_Summary_Cementite>
+  <PLPH_Summary_Sproingy>Salta in cambio di psyfocus.</PLPH_Summary_Sproingy>
+  <PLPH_Summary_Memecede>Diventa il tuo assassino.</PLPH_Summary_Memecede>
+
+</LanguageData>

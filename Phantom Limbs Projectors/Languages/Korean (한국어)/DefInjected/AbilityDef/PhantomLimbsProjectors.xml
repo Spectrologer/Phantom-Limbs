@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_ManifestKnife.label>근접 무기 구현</PLP_ManifestKnife.label>
+  <PLP_ManifestKnife.description>건틀릿에서 정신 무기를 투영합니다. 정신 유지비와 함께, 사용할 때마다 집중, 열, 혈액을 소모합니다. 단계별 연구와 정신력 증폭 단계로 새 무기를 해금합니다.</PLP_ManifestKnife.description>
+  <PLP_ManifestFinger.label>원거리 무기 구현</PLP_ManifestFinger.label>
+  <PLP_ManifestFinger.description>건틀릿의 검지에서 정신력으로 작은 비취옥 조약돌을 발사합니다. 손가락 총을 만드는 건 그저 자연스럽게 느껴집니다. 정신 유지비와 함께, 사격할 때마다 집중, 열, 혈액을 소모합니다. 단계별 연구와 정신력 증폭 단계로 새 사격 방식을 해금합니다.</PLP_ManifestFinger.description>
+  <PLP_JenoCannon.label>제노 캐논</PLP_JenoCannon.label>
+  <PLP_JenoCannon.description>건틀릿에 정신력을 집중시켜 대상에게 발사합니다. 집중, 열, 혈액을 많이 소모합니다. 위력은 정신력 증폭 단계에 따라 달라지며 5단계에서 최대가 됩니다. 건틀릿은 충돌 시 폭발합니다. 대부분은 처음에 실수로 이렇게 합니다.</PLP_JenoCannon.description>
+  <PLP_SunGrenade.label>소마 수류탄</PLP_SunGrenade.label>
+  <PLP_SunGrenade.description>음식, 집중, 혈액을 태워 응축된 액체 덩어리를 대상에게 발사합니다. 파편 수류탄만큼 강하지만 둔기 또는 분쇄 피해만 줍니다. 해당 지역은 젖은 채로 남습니다. 움직이는 건틀릿 두 개와 배부른 투영자가 필요합니다. 엄청난 양의 액체니까요.</PLP_SunGrenade.description>
+  <PLP_FireHandCannon.label>손 대포 발사</PLP_FireHandCannon.label>
+  <PLP_FireHandCannon.description>대야에 불을 붙여 대상에게 탄을 발사합니다. 소지품의 화약과 탄을 사용합니다. 반동으로 사수가 뒤로 튕겨 나갑니다. 사격 기술이 낮을수록 불발, 그을림, 역화가 늘어납니다.</PLP_FireHandCannon.description>
+</LanguageData>

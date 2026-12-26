@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_ManifestKnife</defName>
+    <label>manifest melee weapon</label>
+    <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
+    <description>Project a psychic weapon from your gauntlet. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new weapons with tiered research and psylink levels.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_ManifestMelee</iconPath>
+    <hostile>false</hostile>
+    <targetRequired>false</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>120</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>5</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityManifestWeapon">
+        <weaponDef>PLP_PsychicIkwa</weaponDef>
+        <maxLevel>9</maxLevel>
+        <tiers>
+          <li><minLevel>2</minLevel><def>PLP_PsychicMace</def></li>
+          <li><minLevel>3</minLevel><def>PLP_PsychicGladius</def></li>
+          <li><minLevel>7</minLevel><def>PLP_PsychicMonosword</def></li>
+          <li><minLevel>9</minLevel><requiresPair>true</requiresPair><def>PLP_PsychicZeushammer</def></li>
+        </tiers>
+      </li>
+
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.03</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_ManifestFinger</defName>
+    <label>manifest ranged weapon</label>
+    <abilityClass>PhantomLimbsProjectors.Psycast_ManifestWeapon</abilityClass>
+    <description>Project tiny jade pebbles from the forefinger of your gauntlet with psychic force. Making a finger gun only feels natural. Costs psychic maintenance, as well as focus, heat, and blood to fire. Unlock new shot styles with tiered research and psylink levels.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_ManifestRanged</iconPath>
+    <hostile>false</hostile>
+    <targetRequired>false</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>120</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>5</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>false</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityManifestWeapon">
+        <weaponDef>PLP_FingerPistol</weaponDef>
+        <maxLevel>5</maxLevel>
+
+        <tiers>
+          <li><minLevel>2</minLevel><requiresPair>true</requiresPair><def>PLP_FingerSmg</def></li>
+          <li><minLevel>3</minLevel><requiresPair>true</requiresPair><def>PLP_FingerShotgun</def></li>
+          <li><minLevel>4</minLevel><requiresPair>true</requiresPair><def>PLP_FingerSniper</def></li>
+          <li><minLevel>5</minLevel><requiresPair>true</requiresPair><def>PLP_FingerMinigun</def></li>
+        </tiers>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.03</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_JenoCannon</defName>
+    <label>jeno cannon</label>
+    <description>Concentrate psychic power into your gauntlet and fire it at a target. Costs lots of focus, heat, and blood. Varying power depending on psylink level, maxing out at level 5. The gauntlet explodes on impact. Most people do this by accident their first time.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_JenoCannon</iconPath>
+    <hostile>true</hostile>
+    <targetRequired>true</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>900</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>30</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.15</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <range>23.9</range>
+      <warmupTime>1.2</warmupTime>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawAimPie>true</drawAimPie>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityTieredProjectile">
+        <projectileDef>PLP_Proj_JenoCannon</projectileDef>
+        <maxLevel>5</maxLevel>
+
+        <detachGauntlet>true</detachGauntlet>
+        <tiers>
+          <li><minLevel>3</minLevel><def>PLP_Proj_JenoCannonThree</def></li>
+          <li><minLevel>5</minLevel><def>PLP_Proj_JenoCannonFive</def></li>
+        </tiers>
+      </li>
+
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.15</bloodLoss>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef ParentName="PsycastBase">
+    <defName>PLP_SunGrenade</defName>
+    <label>soma grenade</label>
+    <description>Burn food, focus and blood to fire a mass of condensed liquid at a target. About as strong as a frag grenade, but only deals blunt or crushing damage. The area is left wet. Needs two animated gauntlets and a well-fed Projector. That's a lot of fluid.</description>
+    <level>0</level>
+    <iconPath>UI/Abilities/PhantomLimbs/Ability_SomaGrenade</iconPath>
+    <hostile>true</hostile>
+    <targetRequired>true</targetRequired>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <statBases>
+      <Ability_EntropyGain>0</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.20</Ability_PsyfocusCost>
+      <Ability_Duration>0</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastPsycast</verbClass>
+      <range>12.9</range>
+      <warmupTime>1.5</warmupTime>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawAimPie>true</drawAimPie>
+      <targetParams>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetAnimals>true</canTargetAnimals>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityHungerCost">
+        <foodCost>0.75</foodCost>
+        <minFood>0.70</minFood>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilityBloodCost">
+        <bloodLoss>0.20</bloodLoss>
+      </li>
+      <li Class="PhantomLimbsProjectors.CompProperties_AbilitySomaGrenade">
+        <projectileDef>PLP_Proj_SomaGrenade</projectileDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <DamageDef ParentName="Bomb">
+    <defName>PLP_SunBlast</defName>
+    <label>soma blast</label>
+    <deathMessage>{0} has died in a soma blast.</deathMessage>
+    <hediff>Crush</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <armorCategory>Blunt</armorCategory>
+    <defaultDamage>45</defaultDamage>
+    <defaultArmorPenetration>0.10</defaultArmorPenetration>
+    <explosionHeatEnergyPerCell>0</explosionHeatEnergyPerCell>
+    <explosionColorCenter>(1, 0.95, 0.6)</explosionColorCenter>
+    <explosionColorEdge>(1, 0.8, 0.45)</explosionColorEdge>
+  </DamageDef>
+
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>PLP_Proj_SomaGrenade</defName>
+    <label>soma grenade</label>
+    <thingClass>PhantomLimbsProjectors.Projectile_SomaGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/PhantomLimbs/HandCannonBall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,230,120)</color>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>PLP_SunBlast</damageDef>
+      <damageAmountBase>45</damageAmountBase>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>14</speed>
+      <postExplosionSpawnThingDef>Filth_Water</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>1</postExplosionSpawnChance>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+    </projectile>
+  </ThingDef>
+
+</Defs>

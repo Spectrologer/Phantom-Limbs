@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <AbilityDef>
+    <defName>PLPH_Nervejolt</defName>
+    <label>nervejolt</label>
+    <description>Fry the device drawing the most power on the nearest power network. Costs neural heat for its power use, less at higher psy level. Devices that can't break down are switched off instead.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Nervejolt</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <warmupTime>1</warmupTime>
+      <violent>false</violent>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityNervejolt">
+        <radius>6</radius>
+        <neuralHeatPerWattPerLevel><li>0.143</li><li>0.122</li><li>0.101</li><li>0.080</li><li>0.059</li><li>0.037</li></neuralHeatPerWattPerLevel>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_Epijaw</defName>
+    <label>epijaw</label>
+    <description>Copy a trait from the touched pawn. Replaces the trait copied last time.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Epijaw</iconPath>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <jobDef>CastAbilityOnThingMelee</jobDef>
+    <verbProperties>
+      <verbClass>Verb_CastAbilityTouch</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <range>-1</range>
+      <warmupTime>1</warmupTime>
+      <violent>false</violent>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityEpijaw">
+        <twoTraitsLevel>5</twoTraitsLevel>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_Cementite</defName>
+    <abilityClass>PhantomLimbsPhantoms.Ability_NeoOrganInstant</abilityClass>
+    <label>cementite</label>
+    <description>Stop bleeding from the worst wounds.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Cementite</iconPath>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <warmupTime>0.5</warmupTime>
+      <violent>false</violent>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityCementite">
+        <woundsPerLevel><li>1</li><li>2</li><li>2</li><li>3</li><li>3</li><li>4</li></woundsPerLevel>
+        <tendQuality>0.5</tendQuality>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_Sproingy</defName>
+    <label>sproingy leap</label>
+    <description>Contract and rapidly expand your body, leaping to a distant location.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Sproingy</iconPath>
+    <cooldownTicksRange>60</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <jobDef>CastJump</jobDef>
+    <verbProperties>
+      <verbClass>Verb_CastAbilityJump</verbClass>
+      <label>jump</label>
+      <violent>false</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>0.5</warmupTime>
+      <range>19.9</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityPsyfocusCost">
+        <costPerLevel><li>0.10</li><li>0.09</li><li>0.08</li><li>0.07</li><li>0.06</li><li>0.05</li></costPerLevel>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_Hellcone</defName>
+    <label>hellcone</label>
+    <description>Retired.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Hellcone</iconPath>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <targetable>false</targetable>
+    </verbProperties>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_Expanden</defName>
+    <label>expanden</label>
+    <description>Knock adjacent pawns away, 1 to 6 tiles depending on psy level.</description>
+    <iconPath>UI/PLPH/NeoOrgans/Expanden</iconPath>
+    <cooldownTicksRange>2500</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <warmupTime>0.5</warmupTime>
+      <violent>false</violent>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityKnockback">
+        <tilesPerLevel><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></tilesPerLevel>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>PLPH_JadeLung</defName>
+    <abilityClass>PhantomLimbsPhantoms.Ability_NeoOrganInstant</abilityClass>
+    <label>jade lung</label>
+    <description>Refill psyfocus from your jade lung, or vent neural heat into it if it's empty.</description>
+    <iconPath>UI/PLPH/NeoOrgans/JadeLung</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <violent>false</violent>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="PhantomLimbsPhantoms.CompProperties_AbilityJadeLung">
+        <ventCooldownTicks>7500</ventCooldownTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>PLPH_LlabraAcid</defName>
+    <label>spit acid</label>
+    <description>Spit acid at an area.</description>
+    <iconPath>UI/Abilities/AcidSpray</iconPath>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <aiCanUse>true</aiCanUse>
+    <sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+    <warmupStartSound>AcidSpray_Warmup</warmupStartSound>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>8.9</range>
+      <warmupTime>0.5</warmupTime>
+      <soundCast>AcidSpray_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilitySprayLiquid">
+        <projectileDef>Proj_Acid</projectileDef>
+        <numCellsToHit>9</numCellsToHit>
+        <sprayEffecter>AcidSpray_Directional</sprayEffecter>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>PLPH_LlabraFire</defName>
+    <label>spit fire</label>
+    <description>Spit burning bile in a line.</description>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <aiCanUse>true</aiCanUse>
+    <ai_IsIncendiary>true</ai_IsIncendiary>
+    <sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+    <warmupStartSound>FireSpew_Warmup</warmupStartSound>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>7.9</range>
+      <warmupTime>1</warmupTime>
+      <soundCast>FireSpew_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityFireSpew">
+        <range>7.9</range>
+        <lineWidthEnd>3</lineWidthEnd>
+        <filthDef>Filth_FlammableBile</filthDef>
+        <effecterDef>Fire_Spew</effecterDef>
+        <canHitFilledCells>true</canHitFilledCells>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <AbilityDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>PLPH_LlabraWater</defName>
+    <label>spit foam</label>
+    <description>Spit fire foam at an area.</description>
+    <iconPath>UI/Icons/Genes/Gene_FoamSpray</iconPath>
+    <cooldownTicksRange>60000</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <warmupStartSound>FoamSpray_Warmup</warmupStartSound>
+    <hostile>false</hostile>
+    <sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>4.9</range>
+      <warmupTime>1</warmupTime>
+      <soundCast>FoamSpray_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilitySprayLiquid">
+        <projectileDef>Proj_Foam_Ability</projectileDef>
+        <numCellsToHit>9</numCellsToHit>
+        <sprayEffecter>FoamSpray_Directional</sprayEffecter>
+      </li>
+    </comps>
+  </AbilityDef>
+
+</Defs>

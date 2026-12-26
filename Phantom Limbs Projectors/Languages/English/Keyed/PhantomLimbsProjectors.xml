@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <PLP_PhantomUpkeep>Psyfocus upkeep</PLP_PhantomUpkeep>
+  <PLP_Efficiency>Efficiency</PLP_Efficiency>
+  <PLP_OverlayBonus>Efficiency bonus</PLP_OverlayBonus>
+  <PLP_OverlayOver>over {0}</PLP_OverlayOver>
+  <PLP_WeaponOverlayPsylink>Psylink level {0}: reads {1} higher on the ladder</PLP_WeaponOverlayPsylink>
+  <PLP_MaskStatExplanation>{0}: {1}</PLP_MaskStatExplanation>
+  <PLP_PhantomsCount>{0} phantoms</PLP_PhantomsCount>
+  <PLP_PhantomCountOne>1 phantom</PLP_PhantomCountOne>
+
+  <PLP_GizmoLabel>Phantom upkeep</PLP_GizmoLabel>
+  <PLP_GizmoNoPhantoms>No phantoms</PLP_GizmoNoPhantoms>
+  <PLP_GizmoRegen>Regen</PLP_GizmoRegen>
+  <PLP_GizmoRegenTip>Regenerate phantom injuries.\n\nWhile on, wounds on phantoms heal on their own, but every point healed costs psyfocus. Healing pauses when psyfocus is empty. Turn it off to keep focus for psycasts.</PLP_GizmoRegenTip>
+  <PLP_GizmoState>{0} ({1})</PLP_GizmoState>
+  <PLP_GizmoRecovering>Recovering — stands at {0}</PLP_GizmoRecovering>
+  <PLP_GizmoTipRecovering>\n\nRecovering: the phantoms faded and are held dark until psyfocus reaches {0}, so this pawn gets up once instead of collapsing repeatedly. Downed pawns regain focus faster than in bed.</PLP_GizmoTipRecovering>
+  <PLP_GizmoTip>Psyfocus holds this pawn's phantoms together.\n\nPsyfocus: {0}\nUpkeep of current phantoms: {1}\nProjection: {2} ({3} efficiency)\nMax: {4}\n\nBelow upkeep, every phantom weakens towards 0%. Above it, they strengthen towards the maximum. Damage drains psyfocus; meditation restores it, and resting in bed or lying downed restores a trickle.</PLP_GizmoTip>
+
+  <PLP_Helmet_DivertStat>Diverted hits</PLP_Helmet_DivertStat>
+  <PLP_Helmet_DivertStatDesc>Chance that a hit landing on the head or torso of a wearer with a psy projector goes into a limb instead. Follows quality.</PLP_Helmet_DivertStatDesc>
+
+  <PLP_Weapon_Dissipates>{PAWN_nameDef}'s {0} dissipates.</PLP_Weapon_Dissipates>
+  <PLP_Weapon_CostTip>Each use: {0} psyfocus, {1} neural heat, {2} blood.</PLP_Weapon_CostTip>
+  <PLP_Ability_BloodCost>Costs {0} blood per cast.</PLP_Ability_BloodCost>
+  <PLP_Blood_Float>-{0} blood</PLP_Blood_Float>
+  <PLP_Manifest_PickCurrent>{0} (current)</PLP_Manifest_PickCurrent>
+  <PLP_Manifest_Tier>Manifests: {0} (psylink level {1} of {2}).</PLP_Manifest_Tier>
+  <PLP_HandCannon_Tip>Bursts for {0} over {1} cells (psylink level {2} of {3}).</PLP_HandCannon_Tip>
+  <PLP_JenoCannon_Detached>{PAWN_nameDef}'s jade gauntlet flies off with the shot.</PLP_JenoCannon_Detached>
+  <PLP_Manifest_Already>already in hand</PLP_Manifest_Already>
+  <PLP_Manifest_NoHands>no hands to hold it</PLP_Manifest_NoHands>
+  <PLP_Manifest_NoTech>nothing to manifest at {0} tech</PLP_Manifest_NoTech>
+  <PLP_Manifest_TechLocked>{0}: needs {1} research.</PLP_Manifest_TechLocked>
+  <PLP_Manifest_LevelLocked>{0}: needs psylink level {1}.</PLP_Manifest_LevelLocked>
+  <PLP_Manifest_PairLocked>{0}: needs two animated gauntlets.</PLP_Manifest_PairLocked>
+
+  <PLP_Settings_UpkeepScale>Upkeep multiplier: {0}</PLP_Settings_UpkeepScale>
+  <PLP_Settings_UpkeepScaleDesc>Scales every phantom upkeep: limbs, parts, overlays, jade limbs and manifested weapons. 100% is the default.</PLP_Settings_UpkeepScaleDesc>
+  <PLP_Settings_Reset>Reset to default</PLP_Settings_Reset>
+  <PLP_Settings_ShowProjector>Show psy projector on pawns</PLP_Settings_ShowProjector>
+  <PLP_Settings_ClassicHelmet>Classic phantom helmet look</PLP_Settings_ClassicHelmet>
+  <PLP_Settings_BetaArmors>Beta armors</PLP_Settings_BetaArmors>
+  <PLP_Settings_BetaArmorsDesc>Add some beta phantom armors that didn't make it in to the final.</PLP_Settings_BetaArmorsDesc>
+  <PLP_Settings_SimpleMode>Simple mode</PLP_Settings_SimpleMode>
+  <PLP_Settings_SimpleModeDesc>Only the psy projector, phantom limbs and overlays. Hides the jade gauntlet and its psycasts, manifested weapons, body cage, helmet and mask, along with their research.</PLP_Settings_SimpleModeDesc>
+  <PLP_Settings_RestartNeeded>Restart the game to apply.</PLP_Settings_RestartNeeded>
+
+  <PLP_Focus_Label>Focus: {0}</PLP_Focus_Label>
+  <PLP_Focus_None>none</PLP_Focus_None>
+  <PLP_Focus_Desc>Dedicates a {0} psyfocus reserve to one bonus. Left click cycles, right click picks. The bonus applies only while psyfocus stays above the raised upkeep line.</PLP_Focus_Desc>
+  <PLP_Focus_Starved>focus starved</PLP_Focus_Starved>
+  <PLP_Ability_TooHungry>Needs at least {0} food.</PLP_Ability_TooHungry>
+  <PLP_Ability_HungerCost>Costs {0} of the food bar. Needs at least {1} to cast.</PLP_Ability_HungerCost>
+  <PLP_HandCannon_NoAmmo>Needs {0} in inventory.</PLP_HandCannon_NoAmmo>
+  <PLP_HandCannonImplant_Tip>Uses {0} from inventory.\nFizzle: {1}. Scorch: {2}. Backfire: {3}.</PLP_HandCannonImplant_Tip>
+  <PLP_HandCannonImplant_TipNoAmmo>Fizzle: {0}. Scorch: {1}. Backfire: {2}.</PLP_HandCannonImplant_TipNoAmmo>
+  <PLP_HandCannon_HitChance>Hit chance: {0}.</PLP_HandCannon_HitChance>
+  <PLP_HandCannon_Dud>fizzle</PLP_HandCannon_Dud>
+  <PLP_HandCannon_Scorch>scorched</PLP_HandCannon_Scorch>
+  <PLP_HandCannon_Backfire>backfire!</PLP_HandCannon_Backfire>
+  <PLP_HandCannon_WallSlam>slam</PLP_HandCannon_WallSlam>
+  <PLP_HandCannon_BackfireMsg>{PAWN_nameDef}'s hand cannon backfired.</PLP_HandCannon_BackfireMsg>
+  <PLP_GizmoTipFocus>\n\nFocus: {0}, reserving {1} psyfocus.</PLP_GizmoTipFocus>
+
+  <PLP_AlertFadingLabel>Phantoms fading</PLP_AlertFadingLabel>
+  <PLP_AlertFadingDesc>These colonists no longer hold enough psyfocus to keep their phantoms at full strength. A faded phantom organ is a failed organ.\n\nGet them meditating, tended and resting.</PLP_AlertFadingDesc>
+
+  <PLP_JadeArm_Limp>Limp: nobody is animating it.</PLP_JadeArm_Limp>
+
+  <PLP_PsychicAmmo_Toggle>Psychic bullets on?</PLP_PsychicAmmo_Toggle>
+  <PLP_PsychicAmmo_ToggleDesc>When on, the magazine is kept full of psychic rounds. Real rounds in it go back into the pack.\n\nEach round fired costs {0} psyfocus, {1} neural heat and {2} blood loss. The gun stops firing when any of these runs out, and never takes blood loss past {3}.</PLP_PsychicAmmo_ToggleDesc>
+  <PLP_PsychicAmmo_CostFactor>{0} rounds: costs ×{1}.</PLP_PsychicAmmo_CostFactor>
+  <PLP_PsychicAmmo_BadWeapon>This weapon takes no magazine. Psychic rounds need a magazine weapon that is not a grenade or launcher.</PLP_PsychicAmmo_BadWeapon>
+  <PLP_CaptorHoldsBuilding>{CAPTOR_labelShort} is still alive.</PLP_CaptorHoldsBuilding>
+
+</LanguageData>

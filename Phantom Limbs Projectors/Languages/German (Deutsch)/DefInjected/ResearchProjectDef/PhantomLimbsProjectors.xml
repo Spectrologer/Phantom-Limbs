@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_Projection.label>Psyprojektion</PLP_Projection.label>
+  <PLP_Projection.description>Erforsche Methoden, das Innere des Körpers zu visualisieren. Ermöglicht die Herstellung des Psyprojektors an einem Arbeitsplatz.</PLP_Projection.description>
+  <PLP_BallisticProjection.label>ballistische Projektion</PLP_BallisticProjection.label>
+  <PLP_BallisticProjection.description>Eine Jadehand, durch die ein Projektor Kraft manifestieren kann. Ermöglicht die Herstellung des Jade-Panzerhandschuhs und schaltet neue Fähigkeiten für einen Projektor frei.</PLP_BallisticProjection.description>
+  <PLP_BodyCasings.label>Körperhüllen</PLP_BodyCasings.label>
+  <PLP_BodyCasings.description>Entdecke neue Methoden, Kraft dort zu manifestieren, wo Gegenstände und mentale Energie auf den Körper treffen. Ermöglicht die Herstellung des Phantomhelms und des Körperkäfigs.</PLP_BodyCasings.description>
+  <PLP_Masks.label>Phantommasken</PLP_Masks.label>
+  <PLP_Masks.description>Eine Maske mit inneren Spiegeln, die es einem Projektor erleichtert, sich auf seine Phantomglieder zu konzentrieren, und so den Unterhalt von Phantomgliedern und -teilen senkt. Bessere Maskenqualität, stärkere Wirkung. Ermöglicht die Herstellung der Phantommaske. Gerüchten zufolge stammt das Design von einem uralten Kult namens „die Mimen“.</PLP_Masks.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_InstallHandCannon.label>ハンドキャノン 移植</PLP_InstallHandCannon.label>
+  <PLP_InstallHandCannon.description>手の代わりにハンドキャノンを移植します.</PLP_InstallHandCannon.description>
+  <PLP_InstallHandCannon.jobString>ハンドキャノンを移植中</PLP_InstallHandCannon.jobString>
+  <PLP_AmputateLimb.label>四肢切断</PLP_AmputateLimb.label>
+  <PLP_AmputateLimb.description>健康な腕または脚を切断します.</PLP_AmputateLimb.description>
+  <PLP_AmputateLimb.jobString>四肢を切断中</PLP_AmputateLimb.jobString>
+  <PLP_InstallJadeGauntlet.label>ヒスイガントレット 移植</PLP_InstallJadeGauntlet.label>
+  <PLP_InstallJadeGauntlet.description>手の代わりにヒスイガントレットを移植します.プロジェクターが必要です.手術で取り外すことはできませんが,他の手段で取り戻せる可能性があります.</PLP_InstallJadeGauntlet.description>
+  <PLP_InstallJadeGauntlet.jobString>ヒスイガントレットを移植中</PLP_InstallJadeGauntlet.jobString>
+  <PLP_InstallProjector.label>サイプロジェクター 移植</PLP_InstallProjector.label>
+  <PLP_InstallProjector.description>脳にサイプロジェクターを移植します.</PLP_InstallProjector.description>
+  <PLP_InstallProjector.jobString>サイプロジェクターを移植中</PLP_InstallProjector.jobString>
+</LanguageData>

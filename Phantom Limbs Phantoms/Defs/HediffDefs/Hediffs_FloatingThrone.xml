@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef>
+    <defName>PLPH_FloatingThroneInstalled</defName>
+    <label>floating throne</label>
+    <description>A floating throne to hold a Phantom pawn. It is fitted with an internal reservoir to hold the spinal cord and central nervous system bundle. It is fitted with a turbine to power the floating mechanism with psychic energy. This costs about as much as a phantom body does. A Throne Phantom will not die at low psyfocus, but they won't be able to move either. Hits below the head damage the throne; if it breaks, the Phantom dies. Only head apparel can be worn. Silver, jade and gold thrones increase neural heat recovery, more for more valuable materials.</description>
+    <hediffClass>PhantomLimbsPhantoms.Hediff_FloatingThrone</hediffClass>
+    <defaultLabelColor>(0.59, 0.27, 0.86)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="PhantomLimbsPhantoms.FloatingThroneExtension">
+        <hoverHeight>0.03</hoverHeight>
+        <hoverPeriodTicks>180</hoverPeriodTicks>
+        <settlePuffCount>3</settlePuffCount>
+        <settlePuffSize>0.6</settlePuffSize>
+        <humSound>BulletShield_Ambience</humSound>
+        <humVolume>1</humVolume>
+        <metalHumPitch>0.9</metalHumPitch>
+        <stoneHumPitch>0.8</stoneHumPitch>
+        <metalHoverPeriodFactor>1.25</metalHoverPeriodFactor>
+        <metalHoverHeightFactor>0.8</metalHoverHeightFactor>
+        <metalHoverTremble>0.004</metalHoverTremble>
+        <stoneHoverPeriodFactor>1.5</stoneHoverPeriodFactor>
+        <stoneHoverHeightFactor>0.6</stoneHoverHeightFactor>
+        <stoneHoverTremble>0.007</stoneHoverTremble>
+        <passiveMeditationFactor>0.5</passiveMeditationFactor>
+        <downedDrop>0.2</downedDrop>
+        <restLowerTicks>90</restLowerTicks>
+        <downedWobbleDegrees>8</downedWobbleDegrees>
+        <downedWobblePeriodTicks>100</downedWobblePeriodTicks>
+        <throneDamageFactor>1</throneDamageFactor>
+        <breakDeathChance>1</breakDeathChance>
+        <destroyedMaterialFraction>0.25~0.5</destroyedMaterialFraction>
+        <oceanMovementDifficulty>1</oceanMovementDifficulty>
+        <metalThroneMoveSpeedFactor>0.93</metalThroneMoveSpeedFactor>
+        <stoneThroneMoveSpeedFactor>0.85</stoneThroneMoveSpeedFactor>
+        <preciousStuff>
+          <li>Silver</li>
+          <li>Jade</li>
+          <li>Gold</li>
+        </preciousStuff>
+        <heatRecoveryByMarketValue>
+          <points>
+            <li>(1, 1.1)</li>
+            <li>(5, 1.25)</li>
+            <li>(10, 1.4)</li>
+          </points>
+        </heatRecoveryByMarketValue>
+        <coldInsulationFactor>0.8</coldInsulationFactor>
+        <heatInsulationFactor>0.3</heatInsulationFactor>
+        <metalThroneHitPointFactor>1.25</metalThroneHitPointFactor>
+        <stoneThroneHitPointFactor>1.5</stoneThroneHitPointFactor>
+      </li>
+    </modExtensions>
+    <renderNodeProperties>
+      <li Class="PhantomLimbsPhantoms.PawnRenderNodeProperties_FloatingThrone">
+        <nodeClass>PhantomLimbsPhantoms.PawnRenderNode_FloatingThrone</nodeClass>
+        <workerClass>PhantomLimbsPhantoms.PawnRenderNodeWorker_FloatingThrone</workerClass>
+        <sideScale>0.9</sideScale>
+        <texPath>Things/PLPH/FloatingThrone/FloatingThrone</texPath>
+        <parentTagDef>Body</parentTagDef>
+        <drawSize>(1.4, 1.4)</drawSize>
+        <drawData>
+          <dataSouth>
+            <offset>(0, 0, 0.14)</offset>
+            <layer>45</layer>
+          </dataSouth>
+          <dataEast>
+            <offset>(-0.05, 0, 0.14)</offset>
+            <layer>45</layer>
+          </dataEast>
+          <dataWest>
+            <offset>(0.05, 0, 0.14)</offset>
+            <layer>45</layer>
+          </dataWest>
+          <dataNorth>
+            <offset>(0, 0, 0.14)</offset>
+            <layer>80</layer>
+          </dataNorth>
+        </drawData>
+      </li>
+      <li Class="PhantomLimbsPhantoms.PawnRenderNodeProperties_FloatingThrone">
+        <nodeClass>PhantomLimbsPhantoms.PawnRenderNode_FloatingThrone</nodeClass>
+        <workerClass>PhantomLimbsPhantoms.PawnRenderNodeWorker_FloatingThrone</workerClass>
+        <sideScale>0.9</sideScale>
+        <texPath>Things/PLPH/FloatingThrone/FloatingThroneFront</texPath>
+        <parentTagDef>Body</parentTagDef>
+        <drawSize>(1.4, 1.4)</drawSize>
+        <drawData>
+          <dataSouth>
+            <offset>(0, 0, 0.14)</offset>
+            <layer>66</layer>
+          </dataSouth>
+          <dataEast>
+            <offset>(-0.05, 0, 0.14)</offset>
+            <layer>66</layer>
+          </dataEast>
+          <dataWest>
+            <offset>(0.05, 0, 0.14)</offset>
+            <layer>66</layer>
+          </dataWest>
+          <dataNorth>
+            <offset>(0, 0, 0.14)</offset>
+            <layer>66</layer>
+          </dataNorth>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>PLPH_ThroneDrained</defName>
+    <label>drained throne</label>
+    <description>The Phantom does not have the power to move this throne. Wait until psyfocus is restored.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.59, 0.27, 0.86)</defaultLabelColor>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <preventsCrawling>true</preventsCrawling>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <setMax>0</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>PLPH_InstallFloatingThrone</defName>
+    <label>install floating throne</label>
+    <description>Install a floating throne. The spinal cord and nerves are tucked into a reservoir inside of the throne. The Phantom powers a turbine with psychic energy to float over terrain. A Throne Phantom will not die at low psyfocus, but they will not be able to move. They can still manipulate objects using empowered nerve tendrils. Can be unbundled from the Phantom, returning their phantom body.</description>
+    <workerClass>PhantomLimbsPhantoms.Recipe_InstallFloatingThrone</workerClass>
+    <jobString>Installing floating throne.</jobString>
+    <workAmount>4500</workAmount>
+    <targetsBodyPart>false</targetsBodyPart>
+    <hideBodyPartNames>true</hideBodyPartNames>
+    <anesthetize>true</anesthetize>
+    <skillRequirements>
+      <Medicine>5</Medicine>
+    </skillRequirements>
+    <recipeUsers>
+      <li>Human</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PLPH_FloatingThrone</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+      <thingDefs>
+        <li>PLPH_FloatingThrone</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <descriptionHyperlinks>
+      <ThingDef>PLPH_FloatingThrone</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>PLPH_RemoveFloatingThrone</defName>
+    <label>unbundle throne</label>
+    <description>Remove the Phantom from the floating throne. The CNS and spinal cord are unbundled within the reserve and the Phantom body is restored.</description>
+    <workerClass>PhantomLimbsPhantoms.Recipe_RemoveFloatingThrone</workerClass>
+    <jobString>Unbundling throne.</jobString>
+    <workAmount>3000</workAmount>
+    <targetsBodyPart>false</targetsBodyPart>
+    <hideBodyPartNames>true</hideBodyPartNames>
+    <anesthetize>true</anesthetize>
+    <skillRequirements>
+      <Medicine>5</Medicine>
+    </skillRequirements>
+    <recipeUsers>
+      <li>Human</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>

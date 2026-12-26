@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_TheProjector.label>プロジェクター</PLP_TheProjector.label>
+  <PLP_TheProjector.description>あなたは物心ついた頃からずっと,電波や音や映像を浴びせられてきた.知っているのはこの小さな部屋と,あなたを捕らえている者だけだ.ある日,テレビが「脱出」しろと告げる.できるはずだが,出ていく前に,捕らえている者の不意を突き,警備タレットを安全に無力化する必要がある.そう考えたちょうどそのとき,手にナイフが現れた.これは何かのしるしだろうか?\n\nあなたは一人の原住民だ.</PLP_TheProjector.description>
+  <PLP_TheProjector.scenario.name>プロジェクター</PLP_TheProjector.scenario.name>
+  <PLP_TheProjector.scenario.summary>サイプロジェクターとヒスイガントレット2つを移植された原住民のポーン1人で開始します.捕らえている者から脱出し,その後どうするかを決めましょう.</PLP_TheProjector.scenario.summary>
+  <PLP_TheProjector.scenario.description>あなたは物心ついた頃からずっと,電波や音や映像を浴びせられてきた.知っているのはこの小さな部屋と,あなたを捕らえている者だけだ.ある日,テレビが「脱出」しろと告げる.できるはずだが,出ていく前に,捕らえている者の不意を突き,警備タレットを安全に無力化する必要がある.そう考えたちょうどそのとき,手にナイフが現れた.これは何かのしるしだろうか?\n\nあなたは一人の原住民だ.</PLP_TheProjector.scenario.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PLP_TheProjector.label>El Proyector</PLP_TheProjector.label>
+  <PLP_TheProjector.description>Desde que tienes memoria te han bombardeado con ondas de radio, sonidos e imágenes. Solo has conocido esta pequeña habitación, a tu captor y nada más. Un día, la tele te dice que deberías "escapar". Deberías poder hacerlo, pero tendrás que pillar desprevenido a tu captor y desactivar las torretas de seguridad sin riesgos antes de poder irte. Justo cuando lo piensas, aparece un cuchillo en tu mano. ¿Será una señal?\n\nEres un tribal.</PLP_TheProjector.description>
+  <PLP_TheProjector.scenario.name>El Proyector</PLP_TheProjector.scenario.name>
+  <PLP_TheProjector.scenario.summary>Empieza con un personaje tribal con un psiproyector y dos guanteletes de jade implantados. Escapa de tu captor y decide qué hacer a partir de ahí.</PLP_TheProjector.scenario.summary>
+  <PLP_TheProjector.scenario.description>Desde que tienes memoria te han bombardeado con ondas de radio, sonidos e imágenes. Solo has conocido esta pequeña habitación, a tu captor y nada más. Un día, la tele te dice que deberías "escapar". Deberías poder hacerlo, pero tendrás que pillar desprevenido a tu captor y desactivar las torretas de seguridad sin riesgos antes de poder irte. Justo cuando lo piensas, aparece un cuchillo en tu mano. ¿Será una señal?\n\nEres un tribal.</PLP_TheProjector.scenario.description>
+</LanguageData>

@@ -32,3 +32,7 @@ Body and Head templates/templates/finals/DIAGNOSTIC_*.png
 
 # Left behind when a memory-mapped dll is swapped while the game runs
 *.dll.old*
+
+# RimWorld texture cache, regenerated from the .png files
+Assets.zip
+Assets.zip.*
